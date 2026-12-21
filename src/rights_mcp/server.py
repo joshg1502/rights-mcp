@@ -491,6 +491,44 @@ async def discogs_search(
     return DiscogsSearchOutput(query=query, results=results, sources=sources)
 
 
+# ---------------------------------------------------------------------------
+# Prompt
+# ---------------------------------------------------------------------------
+
+
+@mcp.prompt
+def clean_my_catalogue(
+    catalogue_csv_path: Annotated[str, Field(description="Path to the catalogue CSV.")],
+    splits_csv_path: Annotated[
+        str | None, Field(description="Path to a split-sheet CSV, if you have one.")
+    ] = None,
+) -> str:
+    """Check a catalogue (and optionally its split sheet) and explain the results in plain
+    English for a rights administrator."""
+    splits_step = (
+        f"2. Call check_splits with csv_path={splits_csv_path!r}."
+        if splits_csv_path
+        else "2. If I have a split sheet, ask me for its path and call check_splits on it; "
+        "otherwise skip this step."
+    )
+    return f"""Please clean up my music catalogue.
+
+1. Call reconcile_catalogue with csv_path={catalogue_csv_path!r}.
+{splits_step}
+3. Summarise the results for a rights administrator who is not technical:
+   - Start with the overall picture: how many rows matched cleanly, how many need attention.
+   - List the problems by type (missing ISWCs, conflicting ISWCs, title or artist
+     differences, duration differences, invalid codes, split totals that are not 100%),
+     naming the affected tracks and works.
+   - Give the suggested fills (for example ISWCs found in MusicBrainz) as a short table.
+   - Say plainly that 'not found' means MusicBrainz has no record, not that the data is
+     wrong, and that suggested fills should be checked against the society or publisher
+     before anyone relies on them.
+   - Cite the MusicBrainz links from the results.
+   - End with where the full report CSV was saved.
+Use plain British English and no jargon."""
+
+
 def main() -> None:
     """Console-script entry point: run the server on stdio."""
     mcp.run(show_banner=False)

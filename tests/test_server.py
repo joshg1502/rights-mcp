@@ -224,3 +224,35 @@ async def test_search_recordings_tool_empty_and_errors(
             "search_recordings", {"title": "x", "limit": 26}, raise_on_error=False
         )
         assert result.is_error
+
+
+async def test_clean_my_catalogue_prompt() -> None:
+    async with Client(mcp) as client:
+        prompts = {p.name for p in await client.list_prompts()}
+        assert "clean_my_catalogue" in prompts
+        with_splits = await client.get_prompt(
+            "clean_my_catalogue", {"catalogue_csv_path": "/x/cat.csv", "splits_csv_path": "s.csv"}
+        )
+        without = await client.get_prompt("clean_my_catalogue", {"catalogue_csv_path": "c.csv"})
+    text = str(with_splits.messages[0].content)
+    assert "reconcile_catalogue" in text and "check_splits with csv_path='s.csv'" in text
+    assert "ask me for its path" in str(without.messages[0].content)
+
+
+async def test_tool_listing() -> None:
+    """Every tool is listed with a description and an object input schema."""
+    expected = {
+        "validate_identifiers", "lookup_isrc", "lookup_iswc", "get_work", "search_recordings",
+        "check_splits", "reconcile_catalogue", "discogs_search",
+    }  # fmt: skip
+    async with Client(mcp) as client:
+        tools = {t.name: t for t in await client.list_tools()}
+    assert set(tools) == expected
+    for tool in tools.values():
+        assert tool.description and len(tool.description) > 80, tool.name
+        assert tool.input_schema["type"] == "object"
+        assert tool.output_schema is not None, tool.name
+        assert tool.annotations is not None and tool.annotations.read_only_hint is not None
+    assert tools["lookup_isrc"].input_schema["required"] == ["isrc"]
+    assert tools["search_recordings"].input_schema["properties"]["limit"]["maximum"] == 25
+    assert "ctx" not in tools["reconcile_catalogue"].input_schema["properties"]
