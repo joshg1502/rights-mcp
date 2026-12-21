@@ -81,3 +81,46 @@ class ValidateIdentifiersOutput(ToolOutput):
     results: list[IdentifierResult] = Field(default_factory=list)
     valid_count: int = 0
     invalid_count: int = 0
+
+
+# ---------------------------------------------------------------------------
+# check_splits
+# ---------------------------------------------------------------------------
+
+
+class SplitRow(Model):
+    work_id: str = Field(description="Your identifier for the work or recording (any string).")
+    work_title: str | None = None
+    party_name: str
+    role: str = Field(
+        description=(
+            "e.g. composer, lyricist, writer, publisher, administrator, artist, label, producer. "
+            "CWR codes such as C, A, CA, E, SE are understood."
+        )
+    )
+    share: float = Field(description="Share in the units given by share_scale.")
+    ipi: str | None = Field(default=None, description="IPI name number of the party, if known.")
+    right_type: Literal["publishing", "master"] = "publishing"
+
+
+Severity = Literal["error", "warning"]
+
+
+class SplitIssue(Model):
+    severity: Severity
+    work_id: str
+    right_type: Literal["publishing", "master"]
+    message: str
+    rows_affected: list[int] = Field(description="1-based positions of the rows in the input.")
+
+
+class SplitSummary(Model):
+    works_checked: int
+    works_with_errors: int
+    works_with_warnings: int
+    rows_checked: int
+
+
+class CheckSplitsOutput(ToolOutput):
+    issues: list[SplitIssue] = Field(default_factory=list)
+    summary: SplitSummary | None = None

@@ -1,0 +1,20 @@
+work_id,work_title,party_name,role,share,ipi,right_type
+W001,Northern Lights,Alice Moreton,composer,50,00523879412,publishing
+W001,Northern Lights,Ben Okafor,lyricist,25,00498123667,publishing
+W001,Northern Lights,Lantern Songs Ltd,publisher,25,00611234508,publishing
+W002,Harbour Wall,Alice Moreton,composer,40,00523879412,publishing
+W002,Harbour Wall,Chris Dunmore,composer,40,,publishing
+W002,Harbour Wall,Lantern Songs Ltd,publisher,25,00611234508,publishing
+W003,Paper Kites,Dana Whitfield,writer,50,00377711209,publishing
+W003,Paper Kites,Dana Whitfield,writer,50,00377711209,publishing
+W004,Slow Tide,Ellis Grant,composer,60,1234,publishing
+W004,Slow Tide,Lantern Songs Ltd,publisher,40,00611234508,publishing
+W005,Glasshouse,Lantern Songs Ltd,publisher,100,00611234508,publishing
+W006,Copper Sky,Faye Lindqvist,composer,100.0,00455500017,publishing
+W006,Copper Sky,Faye Lindqvist,artist,80,,master
+W006,Copper Sky,Kiln Records,label,20,,master
+W007,Long Way Round,Gil Santos,artist,70,,master
+W007,Long Way Round,Kiln Records,label,30.005,,master
+W008,Undertow,Hana Price,composer,100,00512345678,publishing
+W008,Undertow,Hana Price,artist,0,,master
+W008,Undertow,Kiln Records,label,100,,master
