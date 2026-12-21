@@ -1,0 +1,81 @@
+{
+ "note": "SYNTHETIC: hand-written from the documented Discogs search response shape (https://www.discogs.com/developers#page:database,header:database-search). Replace by running scripts/record_fixtures.py --discogs with a DISCOGS_TOKEN.",
+ "url": "https://api.discogs.com/database/search?page=1&per_page=3&q=Queen+A+Night+At+The+Opera&type=release",
+ "status": 200,
+ "body": {
+  "pagination": {
+   "page": 1,
+   "pages": 40,
+   "per_page": 3,
+   "items": 120,
+   "urls": {}
+  },
+  "results": [
+   {
+    "id": 1191545,
+    "type": "release",
+    "title": "Queen - A Night At The Opera",
+    "year": "1975",
+    "country": "UK",
+    "format": [
+     "Vinyl",
+     "LP",
+     "Album",
+     "Stereo"
+    ],
+    "label": [
+     "EMI",
+     "EMI"
+    ],
+    "catno": "EMTC 103",
+    "barcode": [
+     "5 099906 400417",
+     "EMTC 103 A1"
+    ],
+    "genre": [
+     "Rock"
+    ],
+    "uri": "/release/1191545-Queen-A-Night-At-The-Opera",
+    "master_id": 15209,
+    "resource_url": "https://api.discogs.com/releases/1191545"
+   },
+   {
+    "id": 2233561,
+    "type": "release",
+    "title": "Queen - A Night At The Opera",
+    "year": "2011",
+    "country": "Europe",
+    "format": [
+     "CD",
+     "Album",
+     "Remastered"
+    ],
+    "label": [
+     "Island Records"
+    ],
+    "catno": "2764344",
+    "barcode": [
+     "602527643444"
+    ],
+    "uri": "/release/2233561-Queen-A-Night-At-The-Opera",
+    "master_id": 15209,
+    "resource_url": "https://api.discogs.com/releases/2233561"
+   },
+   {
+    "id": 4400101,
+    "type": "release",
+    "title": "Queen - A Night At The Opera",
+    "year": "",
+    "format": [
+     "File",
+     "FLAC"
+    ],
+    "label": [],
+    "catno": "none",
+    "barcode": [],
+    "uri": "/release/4400101-Queen-A-Night-At-The-Opera",
+    "resource_url": "https://api.discogs.com/releases/4400101"
+   }
+  ]
+ }
+}

@@ -310,3 +310,28 @@ class ReconcileOutput(ToolOutput):
     rows: list[ReconciledRow] = Field(default_factory=list)
     report_path: str | None = None
     sources: list[Source] = Field(default_factory=list)
+
+
+# ---------------------------------------------------------------------------
+# discogs_search
+# ---------------------------------------------------------------------------
+
+
+class DiscogsResult(Model):
+    id: int
+    type: Literal["release", "master"]
+    title: str
+    year: str | None = None
+    label: str | None = Field(default=None, description="First label listed.")
+    labels: list[str] = Field(default_factory=list)
+    catalogue_number: str | None = None
+    barcodes: list[str] = Field(default_factory=list)
+    format: str | None = Field(default=None, description="e.g. 'Vinyl, LP, Album'.")
+    country: str | None = None
+    discogs_url: str
+
+
+class DiscogsSearchOutput(ToolOutput):
+    query: str | None = None
+    results: list[DiscogsResult] = Field(default_factory=list)
+    sources: list[Source] = Field(default_factory=list)

@@ -1,0 +1,37 @@
+{
+ "note": "SYNTHETIC: hand-written from the documented Discogs search response shape (https://www.discogs.com/developers#page:database,header:database-search). Replace by running scripts/record_fixtures.py --discogs with a DISCOGS_TOKEN.",
+ "url": "https://api.discogs.com/database/search?page=1&per_page=2&q=Nirvana+Nevermind&type=master",
+ "status": 200,
+ "body": {
+  "pagination": {
+   "page": 1,
+   "pages": 1,
+   "per_page": 2,
+   "items": 1,
+   "urls": {}
+  },
+  "results": [
+   {
+    "id": 13814,
+    "type": "master",
+    "title": "Nirvana - Nevermind",
+    "year": "1991",
+    "format": [
+     "Vinyl",
+     "LP",
+     "Album"
+    ],
+    "label": [
+     "DGC"
+    ],
+    "catno": "DGC-24425",
+    "barcode": [
+     "7 2064-24425-1 0"
+    ],
+    "country": "US",
+    "uri": "/master/13814-Nirvana-Nevermind",
+    "resource_url": "https://api.discogs.com/masters/13814"
+   }
+  ]
+ }
+}

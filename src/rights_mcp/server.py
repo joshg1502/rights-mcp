@@ -17,11 +17,13 @@ from fastmcp.server.context import Context
 from pydantic import Field
 
 from rights_mcp import __version__, identifiers, reconcile, splits
+from rights_mcp.clients.discogs import TOKEN_SETTINGS_URL, DiscogsClient
 from rights_mcp.clients.http import NotFoundError, UpstreamError
 from rights_mcp.clients.musicbrainz import MusicBrainzClient
 from rights_mcp.config import load_settings
 from rights_mcp.models import (
     CheckSplitsOutput,
+    DiscogsSearchOutput,
     ErrorInfo,
     GetWorkOutput,
     IdentifierResult,
@@ -431,6 +433,62 @@ async def reconcile_catalogue(
         report_path=str(report),
         sources=run.sources,
     )
+
+
+# ---------------------------------------------------------------------------
+# discogs_search
+# ---------------------------------------------------------------------------
+
+DISCOGS_NOT_CONFIGURED = ErrorInfo(
+    code="not_configured",
+    message="Discogs search is not enabled because the DISCOGS_TOKEN environment variable is "
+    "not set.",
+    hint=(
+        f"Create a free personal access token at {TOKEN_SETTINGS_URL}, then add "
+        '"DISCOGS_TOKEN": "<token>" to the "env" section of the rights-mcp entry in your MCP '
+        "client config and restart the client. MusicBrainz tools work without it."
+    ),
+)
+
+
+@mcp.tool(annotations=ONLINE)
+async def discogs_search(
+    query: Annotated[
+        str, Field(min_length=1, description="Free text, e.g. 'Queen A Night At The Opera'.")
+    ],
+    type: Annotated[  # shadows the builtin, but the PRD names this parameter 'type'
+        Literal["release", "master"],
+        Field(description="'release' for a specific pressing/edition, 'master' for the album."),
+    ] = "release",
+    limit: Annotated[int, Field(ge=1, le=25, description="Number of results (1-25).")] = 5,
+) -> DiscogsSearchOutput:
+    """Search Discogs for releases or master releases (optional; needs DISCOGS_TOKEN).
+
+    Returns the Discogs ID, title, year, label, catalogue number, barcodes, format, country
+    and a link. Use it to find catalogue numbers and barcodes (UPC/EAN) for physical and
+    digital releases, which MusicBrainz may lack. It does not return ISRCs, ISWCs or
+    writer information. Without DISCOGS_TOKEN it returns a 'not_configured' error that
+    explains how to enable it.
+    """
+    client = DiscogsClient.from_settings(load_settings())
+    if client is None:
+        return DiscogsSearchOutput(query=query, error=DISCOGS_NOT_CONFIGURED)
+    try:
+        results, sources = await client.search(query, type, limit)
+    except UpstreamError as exc:
+        info = upstream_error_info(exc)
+        if exc.status == 401:
+            info = ErrorInfo(
+                code="not_configured",
+                message="Discogs rejected the token (HTTP 401).",
+                hint=f"Check DISCOGS_TOKEN, or create a new token at {TOKEN_SETTINGS_URL}.",
+            )
+        elif info.code == "rate_limited":
+            info = info.model_copy(
+                update={"hint": "Discogs allows 60 requests a minute. Wait a minute and retry."}
+            )
+        return DiscogsSearchOutput(query=query, error=info)
+    return DiscogsSearchOutput(query=query, results=results, sources=sources)
 
 
 def main() -> None:
