@@ -138,6 +138,7 @@ async def test_lookup_isrc_tool_not_found(mb_server: FixtureServer) -> None:
     assert data["found"] is False
     assert "doesn't mean the ISRC is invalid" in data["hint"]
     assert data["error"] is None
+    assert data["sources"][0]["url"] == "https://musicbrainz.org/isrc/ZZZZZ9999999"
 
 
 async def test_lookup_isrc_tool_rate_limited(
@@ -170,6 +171,7 @@ async def test_lookup_iswc_tool_bad_check_digit(mb_server: FixtureServer) -> Non
 async def test_lookup_iswc_tool_not_found(mb_server: FixtureServer) -> None:
     data = await call("lookup_iswc", {"iswc": "T-900.000.000-0"})
     assert data["found"] is False
+    assert data["sources"][0]["url"] == "https://musicbrainz.org/iswc/T-900.000.000-0"
 
 
 async def test_lookup_iswc_tool_upstream_error(
@@ -197,6 +199,7 @@ async def test_get_work_tool_errors(respx_mock: respx.MockRouter, no_sleep: Fake
     route.mock(return_value=httpx.Response(404))
     data = await call("get_work", {"mbid": "00000000-0000-0000-0000-000000000000"})
     assert data["found"] is False
+    assert data["sources"][0]["url"].endswith("/work/00000000-0000-0000-0000-000000000000")
     route.mock(return_value=httpx.Response(502))
     data = await call("get_work", {"mbid": "00000000-0000-0000-0000-000000000000"})
     assert data["error"]["code"] == "upstream_error"

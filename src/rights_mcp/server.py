@@ -19,7 +19,7 @@ from pydantic import Field
 from rights_mcp import __version__, identifiers, reconcile, splits
 from rights_mcp.clients.discogs import TOKEN_SETTINGS_URL, DiscogsClient
 from rights_mcp.clients.http import NotFoundError, UpstreamError
-from rights_mcp.clients.musicbrainz import MusicBrainzClient
+from rights_mcp.clients.musicbrainz import MusicBrainzClient, web_url
 from rights_mcp.config import load_settings
 from rights_mcp.models import (
     CheckSplitsOutput,
@@ -32,6 +32,7 @@ from rights_mcp.models import (
     ReconciledRow,
     ReconcileOutput,
     SearchRecordingsOutput,
+    Source,
     SplitRow,
     ValidateIdentifiersOutput,
     WorkDetail,
@@ -218,7 +219,7 @@ async def lookup_isrc(
     try:
         recordings, sources = await musicbrainz().lookup_isrc(code)
     except NotFoundError:
-        recordings, sources = [], []
+        recordings, sources = [], [Source.now("MusicBrainz", web_url("isrc", code))]
     except UpstreamError as exc:
         return LookupIsrcOutput(isrc=code, error=upstream_error_info(exc))
     if not recordings:
@@ -260,7 +261,7 @@ async def lookup_iswc(
     try:
         works, sources = await musicbrainz().lookup_iswc(code)
     except NotFoundError:
-        works, sources = [], []
+        works, sources = [], [Source.now("MusicBrainz", web_url("iswc", code))]
     except UpstreamError as exc:
         return LookupIswcOutput(iswc=code, error=upstream_error_info(exc))
     if not works:
@@ -290,6 +291,7 @@ async def get_work(
         return GetWorkOutput(
             found=False,
             hint="No MusicBrainz work has this ID. Check it is a work ID, not a recording ID.",
+            sources=[Source.now("MusicBrainz", web_url("work", checked.normalised))],
         )
     except UpstreamError as exc:
         return GetWorkOutput(error=upstream_error_info(exc))
