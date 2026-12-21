@@ -90,3 +90,6 @@ branch = true
 [tool.uv]
 # Only rebuild the editable install when packaging metadata or the version changes.
 cache-keys = [{ file = "pyproject.toml" }, { file = "src/rights_mcp/__init__.py" }]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["PRD.md", ".github", ".python-version", ".fixture-cache"]

@@ -192,6 +192,8 @@ def get_cache(settings: Settings) -> ResponseCache | None:
     path = settings.cache_dir / "http_cache.sqlite3"
     cache = _caches.get(path)
     if cache is None or cache.ttl_seconds != settings.cache_ttl_seconds:
+        if cache is not None:
+            cache.close()
         cache = _caches[path] = ResponseCache(path, settings.cache_ttl_seconds)
     return cache
 

@@ -124,8 +124,11 @@ async def test_invalid_json(fake_clock: FakeClock) -> None:
 
 
 @respx.mock
-async def test_cache_hit_skips_network_and_limiter(fake_clock: FakeClock, tmp_path: Path) -> None:
+async def test_cache_hit_skips_network_and_limiter(
+    fake_clock: FakeClock, tmp_path: Path, request: pytest.FixtureRequest
+) -> None:
     cache = ResponseCache(tmp_path / "c.sqlite3", ttl_seconds=60)
+    request.addfinalizer(cache.close)
     route = respx.get(URL).mock(return_value=httpx.Response(200, json={"n": 1}))
     client = make_client(fake_clock, cache)
     assert not client.is_cached("isrc/GBAYE0601498", {"fmt": "json"})
@@ -139,8 +142,11 @@ async def test_cache_hit_skips_network_and_limiter(fake_clock: FakeClock, tmp_pa
 
 
 @respx.mock
-async def test_errors_are_not_cached(fake_clock: FakeClock, tmp_path: Path) -> None:
+async def test_errors_are_not_cached(
+    fake_clock: FakeClock, tmp_path: Path, request: pytest.FixtureRequest
+) -> None:
     cache = ResponseCache(tmp_path / "c.sqlite3", ttl_seconds=60)
+    request.addfinalizer(cache.close)
     respx.get(URL).mock(return_value=httpx.Response(404))
     with pytest.raises(NotFoundError):
         await make_client(fake_clock, cache).get_json("isrc/GBAYE0601498", {"fmt": "json"})
@@ -155,6 +161,7 @@ def test_cache_ttl_expiry(tmp_path: Path) -> None:
     now[0] += 11
     assert cache.get("u") is None
     assert not cache.has_fresh("u")
+    cache.close()
 
 
 def test_get_cache_respects_settings(monkeypatch: pytest.MonkeyPatch) -> None:
