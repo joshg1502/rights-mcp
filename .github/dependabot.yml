@@ -9,3 +9,15 @@ updates:
     groups:
       github-actions:
         patterns: ["*"]
+
+  - package-ecosystem: "uv"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "deps"
+    groups:
+      # Minor and patch updates arrive together; major updates get their own pull request.
+      python-minor-and-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
