@@ -185,3 +185,20 @@ async def test_remaining_header_slows_down(fake_clock: FakeClock) -> None:
     await client.get_json("isrc/GBAYE0601498", {"fmt": "json"})
     assert fake_clock.sleeps[-1] >= 4.9
     await client.get_json("isrc/GBAYE0601498", {"fmt": "json"})
+
+
+@respx.mock
+async def test_timeout_is_retried(fake_clock: FakeClock) -> None:
+    route = respx.get(URL).mock(
+        side_effect=[httpx.ReadTimeout("slow"), httpx.Response(200, json={"ok": 1})]
+    )
+    result = await make_client(fake_clock).get_json("isrc/GBAYE0601498", {"fmt": "json"})
+    assert result.data == {"ok": 1}
+    assert route.call_count == 2
+
+
+@respx.mock
+async def test_repeated_timeouts_give_upstream_error(fake_clock: FakeClock) -> None:
+    respx.get(URL).mock(side_effect=httpx.ReadTimeout("slow"))
+    with pytest.raises(UpstreamError, match="did not respond in time"):
+        await make_client(fake_clock).get_json("isrc/GBAYE0601498", {"fmt": "json"})

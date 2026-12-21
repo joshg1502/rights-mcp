@@ -4,7 +4,7 @@ Every request to an upstream service goes through :class:`HttpClient.get_json`, 
 
 1. returns a fresh cached response if there is one (no rate-limit token used);
 2. otherwise waits for a token from the upstream's shared :class:`RateLimiter`;
-3. retries HTTP 503 and 429 with exponential backoff (1 s, 2 s, 4 s), each retry
+3. retries HTTP 503 and 429, and timeouts, with exponential backoff (1 s, 2 s, 4 s), each retry
    also waiting for a token, so retries can never push the rate above the limit;
 4. caches successful responses.
 """
@@ -282,6 +282,15 @@ class HttpClient:
                 await self.limiter.acquire()
                 try:
                     response = await client.get(url)
+                except httpx.TimeoutException as exc:
+                    if attempt < attempts - 1:
+                        await (self.backoff_sleep or sleep)(BACKOFF_SECONDS[attempt])
+                        continue
+                    raise UpstreamError(
+                        f"{self.name} did not respond in time after {attempts} attempts.",
+                        None,
+                        url,
+                    ) from exc
                 except httpx.HTTPError as exc:
                     detail = str(exc) or type(exc).__name__
                     raise UpstreamError(
