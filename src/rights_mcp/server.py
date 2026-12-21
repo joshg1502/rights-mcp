@@ -6,9 +6,13 @@ Tool functions here are thin wrappers. Domain logic lives in ``identifiers``,
 
 from __future__ import annotations
 
-from fastmcp import FastMCP
+from typing import Annotated
 
-from rights_mcp import __version__
+from fastmcp import FastMCP
+from pydantic import Field
+
+from rights_mcp import __version__, identifiers
+from rights_mcp.models import ValidateIdentifiersOutput
 
 mcp = FastMCP(
     name="rights-mcp",
@@ -20,6 +24,36 @@ mcp = FastMCP(
         "'Not found in MusicBrainz' never means an identifier is wrong."
     ),
 )
+
+OFFLINE = {"readOnlyHint": True, "idempotentHint": True, "openWorldHint": False}
+ONLINE = {"readOnlyHint": True, "idempotentHint": True, "openWorldHint": True}
+
+
+@mcp.tool(annotations=OFFLINE)
+def validate_identifiers(
+    codes: Annotated[
+        list[str],
+        Field(
+            min_length=1,
+            max_length=1000,
+            description="Up to 1000 codes of any supported type, in any common formatting.",
+        ),
+    ],
+) -> ValidateIdentifiersOutput:
+    """Validate a batch of music identifiers offline and say what type each one is.
+
+    Recognises ISRC (recordings), ISWC (musical works), UPC-A and EAN-13 (product
+    barcodes), IPI name numbers (writers and publishers) and MusicBrainz IDs (UUIDs).
+    Checks format and check digits (ISWC, UPC, EAN-13) and returns a normalised form.
+    Use this before looking codes up, or to audit a column of codes.
+    It does not check whether a code is registered anywhere: use lookup_isrc or
+    lookup_iswc for that. IPI check digits are not verified in this version.
+    """
+    results = identifiers.validate_codes(codes)
+    valid = sum(r.valid for r in results)
+    return ValidateIdentifiersOutput(
+        results=results, valid_count=valid, invalid_count=len(results) - valid
+    )
 
 
 def main() -> None:
