@@ -1,0 +1,1253 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/560062d0-e122-46be-9d89-0f3b44077fdf?fmt=json&inc=artist-credits%2Breleases%2Bisrcs%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "relations": [
+   {
+    "source-credit": "",
+    "type": "performance",
+    "end": null,
+    "target-credit": "",
+    "work": {
+     "id": "6f2e8ed5-9f20-3a34-93d6-cd61e38b7d07",
+     "type": "Song",
+     "iswcs": [],
+     "attributes": [],
+     "title": "Mr. Brightside",
+     "language": "eng",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "disambiguation": "",
+     "languages": [
+      "eng"
+     ]
+    },
+    "attributes": [],
+    "attribute-ids": {},
+    "ended": false,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "direction": "forward",
+    "attribute-values": {},
+    "begin": null,
+    "target-type": "work"
+   }
+  ],
+  "first-release-date": "2003-09-29",
+  "length": 223000,
+  "id": "560062d0-e122-46be-9d89-0f3b44077fdf",
+  "disambiguation": "",
+  "releases": [
+   {
+    "artist-credit": [
+     {
+      "name": "The Killers",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "The Killers",
+       "disambiguation": "American rock band",
+       "country": "US",
+       "type": "Group",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "5060073770038",
+    "country": "GB",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "sort-name": "United Kingdom",
+       "type-id": null,
+       "name": "United Kingdom",
+       "disambiguation": ""
+      },
+      "date": "2003-09-29"
+     }
+    ],
+    "title": "Mr. Brightside",
+    "quality": "normal",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "date": "2003-09-29",
+    "status": "Official",
+    "id": "43df5384-8b94-4da8-b2a2-926d3788dabc",
+    "packaging-id": null,
+    "packaging": null
+   },
+   {
+    "barcode": "5060073770083",
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "GB",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "The Killers",
+      "artist": {
+       "sort-name": "Killers, The",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "type": "Group",
+       "disambiguation": "American rock band",
+       "country": "US",
+       "name": "The Killers",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      }
+     }
+    ],
+    "release-events": [
+     {
+      "date": "2004-05-24",
+      "area": {
+       "type-id": null,
+       "name": "United Kingdom",
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "sort-name": "United Kingdom"
+      }
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "title": "Mr Brightside",
+    "packaging": "Cardboard/Paper Sleeve",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "date": "2004-05-24",
+    "status": "Official",
+    "id": "82685e7d-41d5-4a6d-933c-31a789dc9106"
+   },
+   {
+    "quality": "normal",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "title": "Hot Fuss",
+    "packaging-id": null,
+    "packaging": null,
+    "status": "Official",
+    "id": "c8d0b1fe-2099-40ba-8770-94e554c27e41",
+    "date": "2004-06-07",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "GB",
+    "disambiguation": "",
+    "barcode": "5060073770106",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type": "Group",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The",
+       "name": "The Killers",
+       "country": "US",
+       "disambiguation": "American rock band",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      },
+      "name": "The Killers"
+     }
+    ],
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "United Kingdom",
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "sort-name": "United Kingdom",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ]
+      },
+      "date": "2004-06-07"
+     }
+    ]
+   },
+   {
+    "packaging": null,
+    "packaging-id": null,
+    "id": "3127c6af-617f-4d82-9002-6cc74ab8648d",
+    "status": "Official",
+    "date": "2004-06-07",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "title": "Hot Fuss",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "name": "United Kingdom",
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "sort-name": "United Kingdom",
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed"
+      },
+      "date": "2004-06-07"
+     }
+    ],
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "GB",
+    "barcode": "5060073770069",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Group",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The",
+       "name": "The Killers",
+       "country": "US",
+       "disambiguation": "American rock band",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      },
+      "name": "The Killers",
+      "joinphrase": ""
+     }
+    ]
+   },
+   {
+    "date": "2004-06-07",
+    "id": "f5ee7a25-0121-432b-8ac2-0cdf3e714c2a",
+    "status": "Official",
+    "packaging-id": null,
+    "packaging": null,
+    "title": "Hot Fuss",
+    "quality": "normal",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "release-events": [
+     {
+      "date": "2004-06-07",
+      "area": {
+       "type-id": null,
+       "name": "Europe",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type": null,
+       "sort-name": "Europe",
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a"
+      }
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Group",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "The Killers",
+       "country": "US",
+       "disambiguation": "American rock band"
+      },
+      "name": "The Killers",
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "602498635247",
+    "country": "XE",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": ""
+   },
+   {
+    "title": "The Newbreed",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "date": "2004-06-07",
+    "id": "fb0ff65c-7403-408f-bf47-1f06c7a48234",
+    "status": "Official",
+    "packaging": null,
+    "packaging-id": null,
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "Various Artists",
+       "country": null,
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "sort-name": "Various Artists"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "0602498200919",
+    "disambiguation": "",
+    "country": "GB",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "date": "2004-06-07",
+      "area": {
+       "sort-name": "United Kingdom",
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "type-id": null,
+       "disambiguation": "",
+       "name": "United Kingdom"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Hot Fuss",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "quality": "normal",
+    "id": "91ffb31b-783a-404c-9256-ef59d5b310c5",
+    "status": "Official",
+    "date": "2004-06-15",
+    "packaging": "Jewel Case",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "artist-credit": [
+     {
+      "name": "The Killers",
+      "artist": {
+       "name": "The Killers",
+       "disambiguation": "American rock band",
+       "country": "US",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "sort-name": "Killers, The",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "disambiguation": "BMG music club",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "US",
+    "barcode": "",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "disambiguation": "",
+       "name": "United States",
+       "type-id": null
+      },
+      "date": "2004-06-15"
+     }
+    ]
+   },
+   {
+    "release-events": [
+     {
+      "date": "2004-06-15",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "CA"
+       ],
+       "sort-name": "Canada",
+       "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+       "type-id": null,
+       "name": "Canada",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "barcode": "602498622773",
+    "country": "CA",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type": "Group",
+       "sort-name": "Killers, The",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "The Killers",
+       "disambiguation": "American rock band",
+       "country": "US"
+      },
+      "name": "The Killers"
+     }
+    ],
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "packaging": "Jewel Case",
+    "date": "2004-06-15",
+    "id": "046dbf3b-4ec6-4b3d-90da-1cec12aecea2",
+    "status": "Official",
+    "quality": "normal",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "title": "Hot Fuss"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type-id": null,
+       "name": "United States",
+       "disambiguation": ""
+      },
+      "date": "2004-06-15"
+     }
+    ],
+    "barcode": "602498622773",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "US",
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "name": "The Killers",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "The Killers",
+       "disambiguation": "American rock band",
+       "country": "US",
+       "type": "Group",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "packaging-id": null,
+    "packaging": null,
+    "date": "2004-06-15",
+    "id": "40c922b2-c9b9-4681-8c0d-849194791227",
+    "status": "Official",
+    "quality": "high",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "title": "Hot Fuss"
+   },
+   {
+    "title": "Hot Fuss",
+    "quality": "normal",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "id": "8ce105a8-5695-3603-84c9-a1d03d0d06da",
+    "date": "2004-08-02",
+    "packaging-id": null,
+    "packaging": null,
+    "artist-credit": [
+     {
+      "name": "The Killers",
+      "artist": {
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "disambiguation": "American rock band",
+       "country": "US",
+       "name": "The Killers"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "country": "AU",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "disambiguation": "",
+    "barcode": "0602498630273",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Australia",
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "type": null,
+       "iso-3166-1-codes": [
+        "AU"
+       ],
+       "disambiguation": "",
+       "name": "Australia",
+       "type-id": null
+      },
+      "date": "2004-08-02"
+     }
+    ]
+   },
+   {
+    "release-events": [
+     {
+      "date": "2004-08-11",
+      "area": {
+       "name": "[Worldwide]",
+       "disambiguation": "",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "sort-name": "[Worldwide]",
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f"
+      }
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "country": null,
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "sort-name": "Various Artists",
+       "type": "Other"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "disambiguation": "",
+    "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+    "country": "XW",
+    "barcode": "",
+    "status": "Bootleg",
+    "id": "6a050ab2-ad8e-40c7-9b08-9c42c76cecb8",
+    "date": "2004-08-11",
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "title": "Alternative Times, Volume 51",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "quality": "normal"
+   },
+   {
+    "release-events": [
+     {
+      "date": "2004-09-22",
+      "area": {
+       "id": "08310658-51eb-3801-80de-5a0739207115",
+       "sort-name": "France",
+       "type": null,
+       "iso-3166-1-codes": [
+        "FR"
+       ],
+       "disambiguation": "",
+       "name": "France",
+       "type-id": null
+      }
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "type": "Other",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "name": "Various Artists",
+       "country": null,
+       "disambiguation": "add compilations to this artist"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "barcode": null,
+    "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+    "country": "FR",
+    "disambiguation": "",
+    "date": "2004-09-22",
+    "id": "e7bbbb40-148f-4b01-8cc2-ceb2a7eeebdc",
+    "status": "Promotion",
+    "packaging-id": null,
+    "packaging": null,
+    "title": "Une rentrée 2004, vol. 2",
+    "quality": "normal",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    }
+   },
+   {
+    "release-events": [
+     {
+      "date": "2004-10-21",
+      "area": {
+       "type-id": null,
+       "name": "Japan",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "type": null,
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "sort-name": "Japan"
+      }
+     }
+    ],
+    "barcode": "4988005373120",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "JP",
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "The Killers",
+       "disambiguation": "American rock band",
+       "country": "US",
+       "type": "Group",
+       "sort-name": "Killers, The",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b"
+      },
+      "name": "The Killers"
+     }
+    ],
+    "packaging-id": null,
+    "packaging": null,
+    "date": "2004-10-21",
+    "id": "7e16ad30-fcf1-43fa-aa30-24b2756c863a",
+    "status": "Official",
+    "quality": "normal",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "title": "Hot Fuss"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type": null,
+       "sort-name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type-id": null,
+       "name": "United States",
+       "disambiguation": ""
+      },
+      "date": "2004-10"
+     }
+    ],
+    "country": "US",
+    "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+    "disambiguation": "",
+    "barcode": null,
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "country": null,
+       "name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "sort-name": "Various Artists",
+       "type": "Other"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "packaging": "Jewel Case",
+    "id": "310d8809-e5b5-4904-8941-6b2dd4b6c735",
+    "status": "Promotion",
+    "date": "2004-10",
+    "quality": "normal",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "title": "Promo Only: Modern Rock Radio, October 2004"
+   },
+   {
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "quality": "normal",
+    "title": "Promo Only: Mainstream Radio, December 2004",
+    "packaging": null,
+    "packaging-id": null,
+    "status": "Promotion",
+    "id": "a661710a-f4b0-43df-b17b-aacc968bae7d",
+    "date": "2004-11",
+    "disambiguation": "",
+    "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+    "country": "US",
+    "barcode": null,
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "country": null,
+       "name": "Various Artists"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "release-events": [
+     {
+      "date": "2004-11",
+      "area": {
+       "disambiguation": "",
+       "name": "United States",
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type": null
+      }
+     }
+    ]
+   },
+   {
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "The Killers",
+      "artist": {
+       "type": "Group",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The",
+       "name": "The Killers",
+       "country": "US",
+       "disambiguation": "American rock band",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      }
+     }
+    ],
+    "barcode": "075021033627",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "AU",
+    "disambiguation": "",
+    "release-events": [
+     {
+      "date": "2004-12-06",
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Australia",
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "sort-name": "Australia",
+       "iso-3166-1-codes": [
+        "AU"
+       ],
+       "type": null
+      }
+     }
+    ],
+    "title": "Mr. Brightside",
+    "quality": "normal",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "date": "2004-12-06",
+    "id": "6ca71c2f-3c42-43ca-9ff7-8dcafe02a23a",
+    "status": "Official",
+    "packaging-id": "36327bc2-f691-3d66-80e5-bd03cec6060a",
+    "packaging": "Slim Jewel Case"
+   },
+   {
+    "release-events": [
+     {
+      "date": "2004-12-27",
+      "area": {
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "type": null,
+       "sort-name": "United Kingdom",
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type-id": null,
+       "name": "United Kingdom",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "barcode": "724386485229",
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "GB",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Various Artists",
+      "artist": {
+       "type": "Other",
+       "sort-name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "country": null,
+       "disambiguation": "add compilations to this artist",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86"
+      }
+     }
+    ],
+    "packaging": "Jewel Case",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "date": "2004-12-27",
+    "status": "Official",
+    "id": "a57cc6ac-fd0a-46e8-b21b-002a9d3edb10",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "quality": "normal",
+    "title": "The Bands 05"
+   },
+   {
+    "packaging": "Jewel Case",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "date": "2004-12",
+    "id": "8b24d0bf-684d-43ff-80f4-e2004eef8ffb",
+    "status": "Promotion",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "title": "Q: Best of 2004",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "United Kingdom",
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "sort-name": "United Kingdom",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ]
+      },
+      "date": "2004-12"
+     }
+    ],
+    "barcode": "",
+    "disambiguation": "",
+    "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+    "country": "GB",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "country": null,
+       "name": "Various Artists",
+       "sort-name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "type": "Other"
+      },
+      "joinphrase": ""
+     }
+    ]
+   },
+   {
+    "artist-credit": [
+     {
+      "name": "The Killers",
+      "artist": {
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "disambiguation": "American rock band",
+       "country": "US",
+       "name": "The Killers"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "6009143102439",
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "ZA",
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "ZA"
+       ],
+       "type": null,
+       "id": "50cc7852-862e-30ae-aa82-385fe7135b7f",
+       "sort-name": "South Africa",
+       "name": "South Africa",
+       "disambiguation": "",
+       "type-id": null
+      },
+      "date": "2004"
+     }
+    ],
+    "title": "Hot Fuss",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "date": "2004",
+    "id": "fa748fd2-bf72-48cd-90c2-ae3238dca23b",
+    "status": "Official",
+    "packaging": "Jewel Case",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "disambiguation": "",
+       "name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type": null
+      },
+      "date": "2004"
+     }
+    ],
+    "artist-credit": [
+     {
+      "name": "The Killers",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "disambiguation": "American rock band",
+       "country": "US",
+       "name": "The Killers",
+       "sort-name": "Killers, The",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "type": "Group"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "US",
+    "barcode": "602498622773",
+    "id": "83401e3d-5da6-42ba-a711-bb521fd75141",
+    "status": "Official",
+    "date": "2004",
+    "packaging": null,
+    "packaging-id": null,
+    "title": "Hot Fuss",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal"
+   },
+   {
+    "id": "f0228f89-2ea2-4ad0-8955-334a23fdf0d4",
+    "status": "Official",
+    "date": "2004",
+    "packaging": "Jewel Case",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "title": "Hot Fuss",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "release-events": [
+     {
+      "date": "2004",
+      "area": {
+       "name": "Europe",
+       "disambiguation": "",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "sort-name": "Europe",
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a"
+      }
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "name": "The Killers",
+       "disambiguation": "American rock band",
+       "country": "US",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The"
+      },
+      "name": "The Killers",
+      "joinphrase": ""
+     }
+    ],
+    "disambiguation": "",
+    "country": "XE",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "barcode": "602498805015"
+   },
+   {
+    "artist-credit": [
+     {
+      "name": "The Killers",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "US",
+       "disambiguation": "American rock band",
+       "name": "The Killers",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The",
+       "type": "Group"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "0602498804186",
+    "disambiguation": "",
+    "country": "XE",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "date": "2004",
+      "area": {
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "type": null,
+       "sort-name": "Europe",
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type-id": null,
+       "name": "Europe",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "title": "Mr Brightside",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "quality": "normal",
+    "date": "2004",
+    "id": "2925ac40-d936-4e6b-b763-8c3189e83972",
+    "status": "Official",
+    "packaging": null,
+    "packaging-id": null
+   },
+   {
+    "title": "Triple J: Hottest 100 of 2004",
+    "text-representation": {
+     "language": "eng",
+     "script": null
+    },
+    "quality": "normal",
+    "status": "Official",
+    "id": "621b53f9-0ee8-48c1-9214-47d692db8ff6",
+    "date": "2005-01-26",
+    "packaging": null,
+    "packaging-id": null,
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "country": null,
+       "type": "Other",
+       "sort-name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "AU",
+    "barcode": "",
+    "release-events": [
+     {
+      "date": "2005-01-26",
+      "area": {
+       "iso-3166-1-codes": [
+        "AU"
+       ],
+       "type": null,
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "sort-name": "Australia",
+       "name": "Australia",
+       "disambiguation": "",
+       "type-id": null
+      }
+     }
+    ]
+   },
+   {
+    "quality": "normal",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "title": "Mr. Brightside",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "packaging": "None",
+    "id": "0d3ab18e-d48f-46c4-bb28-e5a45a82d4c8",
+    "status": "Official",
+    "date": "2005-02-21",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": null,
+    "disambiguation": "",
+    "barcode": "00602498804193",
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Killers, The",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "type": "Group",
+       "disambiguation": "American rock band",
+       "country": "US",
+       "name": "The Killers",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      },
+      "name": "The Killers",
+      "joinphrase": ""
+     }
+    ],
+    "release-events": [
+     {
+      "area": null,
+      "date": "2005-02-21"
+     }
+    ]
+   },
+   {
+    "quality": "normal",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "title": "Hot Fuss",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "packaging": "Jewel Case",
+    "id": "97daf855-76e4-47c0-bf9b-14da6c73b078",
+    "status": "Official",
+    "date": "2005-02-23",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "JP",
+    "disambiguation": "Deluxe Tour Edition",
+    "barcode": "4988005385864",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "The Killers",
+       "country": "US",
+       "disambiguation": "American rock band",
+       "type": "Group",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The"
+      },
+      "name": "The Killers"
+     }
+    ],
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Japan",
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "type": null,
+       "type-id": null,
+       "disambiguation": "",
+       "name": "Japan"
+      },
+      "date": "2005-02-23"
+     }
+    ]
+   }
+  ],
+  "video": false,
+  "artist-credit": [
+   {
+    "joinphrase": "",
+    "name": "The Killers",
+    "artist": {
+     "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+     "sort-name": "Killers, The",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "country": "US",
+     "disambiguation": "American rock band",
+     "name": "The Killers"
+    }
+   }
+  ],
+  "title": "Mr. Brightside",
+  "isrcs": [
+   "GBFFP0300052",
+   "USIR20400274",
+   "USIR20400750"
+  ]
+ }
+}

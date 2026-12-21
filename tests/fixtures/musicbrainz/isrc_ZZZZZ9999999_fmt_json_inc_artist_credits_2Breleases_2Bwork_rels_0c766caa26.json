@@ -1,0 +1,8 @@
+{
+ "url": "https://musicbrainz.org/ws/2/isrc/ZZZZZ9999999?fmt=json&inc=artist-credits%2Breleases%2Bwork-rels",
+ "status": 404,
+ "body": {
+  "help": "For usage, please see: https://musicbrainz.org/development/mmd",
+  "error": "Not Found"
+ }
+}

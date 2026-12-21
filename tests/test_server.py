@@ -1,9 +1,14 @@
 from pathlib import Path
+from typing import Any
 
+import httpx
 import pytest
+import respx
 from fastmcp import Client
 
 from rights_mcp.server import main, mcp
+from tests.conftest import FakeClock
+from tests.fixtures_util import FixtureServer
 
 
 async def test_server_connects() -> None:
@@ -85,3 +90,137 @@ async def test_check_splits_unreadable_file(tmp_path: Path) -> None:
         result = await client.call_tool("check_splits", {"csv_path": str(bad)})
         assert result.structured_content is not None
         assert result.structured_content["error"]["code"] == "file_error"
+
+
+# ---------------------------------------------------------------------------
+# MusicBrainz tools (served from recorded fixtures)
+# ---------------------------------------------------------------------------
+
+
+@pytest.fixture
+def mb_server(respx_mock: respx.MockRouter, no_sleep: FakeClock) -> FixtureServer:
+    server = FixtureServer("musicbrainz")
+    server.install(respx_mock, "https://musicbrainz.org/")
+    return server
+
+
+async def call(name: str, args: dict[str, Any]) -> dict[str, Any]:
+    async with Client(mcp) as client:
+        result = await client.call_tool(name, args)
+        assert result.structured_content is not None
+        return result.structured_content
+
+
+async def test_lookup_isrc_tool(mb_server: FixtureServer) -> None:
+    data = await call("lookup_isrc", {"isrc": "GB-UM7-10-29604"})
+    assert data["found"] is True
+    assert data["isrc"] == "GBUM71029604"
+    assert len(data["recordings"]) == 2
+    assert "2 different recordings" in data["hint"]
+    assert data["sources"][0]["url"] == "https://musicbrainz.org/isrc/GBUM71029604"
+
+
+async def test_lookup_isrc_single(mb_server: FixtureServer) -> None:
+    data = await call("lookup_isrc", {"isrc": "USIR20400274"})
+    assert data["found"] is True
+    assert data["hint"] is None
+    assert data["recordings"][0]["releases"]
+
+
+async def test_lookup_isrc_tool_invalid_makes_no_request(mb_server: FixtureServer) -> None:
+    data = await call("lookup_isrc", {"isrc": "GB-UM7"})
+    assert data["error"]["code"] == "invalid_identifier"
+    assert mb_server.hits == []
+
+
+async def test_lookup_isrc_tool_not_found(mb_server: FixtureServer) -> None:
+    data = await call("lookup_isrc", {"isrc": "ZZZZZ9999999"})
+    assert data["found"] is False
+    assert "doesn't mean the ISRC is invalid" in data["hint"]
+    assert data["error"] is None
+
+
+async def test_lookup_isrc_tool_rate_limited(
+    respx_mock: respx.MockRouter, no_sleep: FakeClock
+) -> None:
+    respx_mock.get(url__startswith="https://musicbrainz.org/").mock(
+        return_value=httpx.Response(503)
+    )
+    data = await call("lookup_isrc", {"isrc": "USIR20400274"})
+    assert data["error"]["code"] == "rate_limited"
+
+
+async def test_lookup_iswc_tool(mb_server: FixtureServer) -> None:
+    data = await call("lookup_iswc", {"iswc": "T0101545054"})
+    assert data["iswc"] == "T-010.154.505-4"
+    assert data["found"] is True
+    english = next(w for w in data["works"] if w["title"] == "Bohemian Rhapsody")
+    assert {w["role"] for w in english["writers"]} == {"composer", "lyricist"}
+    assert english["publishers"]
+    assert data["sources"]
+
+
+async def test_lookup_iswc_tool_bad_check_digit(mb_server: FixtureServer) -> None:
+    data = await call("lookup_iswc", {"iswc": "T-010.154.505-5"})
+    assert data["error"]["code"] == "invalid_identifier"
+    assert "should be 4" in data["error"]["message"]
+    assert mb_server.hits == []
+
+
+async def test_lookup_iswc_tool_not_found(mb_server: FixtureServer) -> None:
+    data = await call("lookup_iswc", {"iswc": "T-900.000.000-0"})
+    assert data["found"] is False
+
+
+async def test_lookup_iswc_tool_upstream_error(
+    respx_mock: respx.MockRouter, no_sleep: FakeClock
+) -> None:
+    respx_mock.get(url__startswith="https://musicbrainz.org/").mock(
+        return_value=httpx.Response(500)
+    )
+    data = await call("lookup_iswc", {"iswc": "T-010.154.505-4"})
+    assert data["error"]["code"] == "upstream_error"
+
+
+async def test_get_work_tool(mb_server: FixtureServer) -> None:
+    data = await call("get_work", {"mbid": "41C94A08-A551-3C86-BB17-D9A52E3A618B"})
+    assert data["found"] is True
+    assert data["work"]["title"] == "Bohemian Rhapsody"
+    assert data["work"]["recordings"]
+    assert len(data["sources"]) == 2
+
+
+async def test_get_work_tool_errors(respx_mock: respx.MockRouter, no_sleep: FakeClock) -> None:
+    data = await call("get_work", {"mbid": "not-a-uuid"})
+    assert data["error"]["code"] == "invalid_identifier"
+    route = respx_mock.get(url__startswith="https://musicbrainz.org/")
+    route.mock(return_value=httpx.Response(404))
+    data = await call("get_work", {"mbid": "00000000-0000-0000-0000-000000000000"})
+    assert data["found"] is False
+    route.mock(return_value=httpx.Response(502))
+    data = await call("get_work", {"mbid": "00000000-0000-0000-0000-000000000000"})
+    assert data["error"]["code"] == "upstream_error"
+
+
+async def test_search_recordings_tool(mb_server: FixtureServer) -> None:
+    data = await call("search_recordings", {"title": "Bohemian Rhapsody", "artist": "Queen"})
+    assert data["found"] is True
+    assert len(data["candidates"]) == 5
+    assert data["query"] == 'recording:"Bohemian Rhapsody" AND artist:"Queen"'
+
+
+async def test_search_recordings_tool_empty_and_errors(
+    respx_mock: respx.MockRouter, no_sleep: FakeClock
+) -> None:
+    route = respx_mock.get(url__startswith="https://musicbrainz.org/")
+    route.mock(return_value=httpx.Response(200, json={"recordings": []}))
+    data = await call("search_recordings", {"title": "zzzz"})
+    assert data["found"] is False and data["hint"]
+    route.mock(return_value=httpx.Response(503))
+    data = await call("search_recordings", {"title": "yyyy"})
+    assert data["error"]["code"] == "rate_limited"
+    async with Client(mcp) as client:
+        result = await client.call_tool(
+            "search_recordings", {"title": "x", "limit": 26}, raise_on_error=False
+        )
+        assert result.is_error

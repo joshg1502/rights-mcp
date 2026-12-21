@@ -1,0 +1,1274 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/b1a9c0e9-d987-4042-ae91-78d6a3267d69?fmt=json&inc=artist-credits%2Breleases%2Bisrcs%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "title": "Bohemian Rhapsody",
+  "disambiguation": "",
+  "relations": [
+   {
+    "work": {
+     "iswcs": [
+      "T-010.154.505-4",
+      "T-304.031.869-8",
+      "T-900.313.996-6"
+     ],
+     "id": "41c94a08-a551-3c86-bb17-d9a52e3a618b",
+     "disambiguation": "",
+     "title": "Bohemian Rhapsody",
+     "attributes": [],
+     "language": "eng",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "languages": [
+      "eng"
+     ],
+     "type": "Song"
+    },
+    "direction": "forward",
+    "target-type": "work",
+    "attribute-values": {},
+    "attribute-ids": {},
+    "source-credit": "",
+    "target-credit": "",
+    "ended": true,
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "type": "performance",
+    "attributes": [],
+    "begin": "1975-08-24",
+    "end": "1975-09-14"
+   }
+  ],
+  "releases": [
+   {
+    "id": "65263734-d3a6-49d7-af49-03480581ab1c",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": null,
+    "release-events": [
+     {
+      "date": "1975-11-21",
+      "area": {
+       "name": "Canada",
+       "disambiguation": "",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "CA"
+       ],
+       "sort-name": "Canada",
+       "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b"
+      }
+     }
+    ],
+    "status": "Official",
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "joinphrase": "",
+      "artist": {
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "disambiguation": "UK rock group",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "GB",
+       "sort-name": "Queen"
+      }
+     }
+    ],
+    "barcode": "",
+    "date": "1975-11-21",
+    "disambiguation": "",
+    "packaging-id": null,
+    "title": "A Night at the Opera",
+    "country": "CA",
+    "quality": "normal"
+   },
+   {
+    "release-events": [
+     {
+      "date": "1975-11-21",
+      "area": {
+       "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+       "type": null,
+       "iso-3166-1-codes": [
+        "NL"
+       ],
+       "type-id": null,
+       "sort-name": "Netherlands",
+       "name": "Netherlands",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": null,
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "id": "492511c2-bc58-4f0c-ba73-7de3befc9710",
+    "country": "NL",
+    "quality": "normal",
+    "packaging-id": null,
+    "disambiguation": "",
+    "date": "1975-11-21",
+    "title": "A Night at the Opera",
+    "barcode": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Queen",
+      "artist": {
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "disambiguation": "UK rock group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "country": "GB",
+       "sort-name": "Queen"
+      }
+     }
+    ]
+   },
+   {
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Queen",
+      "artist": {
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "GB",
+       "sort-name": "Queen",
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "disambiguation": "UK rock group"
+      }
+     }
+    ],
+    "barcode": "",
+    "country": "GB",
+    "quality": "normal",
+    "title": "A Night at the Opera",
+    "date": "1975-11-21",
+    "disambiguation": "",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "id": "6defd963-fe91-4550-b18e-82c685603c2b",
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "1975-11-21",
+      "area": {
+       "name": "United Kingdom",
+       "disambiguation": "",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "type": null,
+       "sort-name": "United Kingdom",
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed"
+      }
+     }
+    ],
+    "packaging": "Gatefold Cover",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "title": "A Night at the Opera",
+    "disambiguation": "",
+    "date": "1975-12-02",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "country": "US",
+    "quality": "normal",
+    "barcode": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Queen",
+      "artist": {
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "disambiguation": "UK rock group",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "Queen",
+       "country": "GB"
+      }
+     }
+    ],
+    "packaging": "Cardboard/Paper Sleeve",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "sort-name": "United States",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "disambiguation": "",
+       "name": "United States"
+      },
+      "date": "1975-12-02"
+     }
+    ],
+    "id": "1e14b2d6-8652-3dcc-b60b-4fb5fe79e024",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    }
+   },
+   {
+    "packaging": "Gatefold Cover",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "sort-name": "Japan",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "disambiguation": "",
+       "name": "Japan",
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c"
+      },
+      "date": "1975"
+     }
+    ],
+    "id": "c7b58f24-5758-41a2-a918-8fd793785b91",
+    "text-representation": {
+     "language": "rus",
+     "script": "Cyrl"
+    },
+    "title": "A Night at the Opera",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "date": "1975",
+    "disambiguation": "",
+    "quality": "normal",
+    "country": "JP",
+    "barcode": "",
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "joinphrase": "",
+      "artist": {
+       "country": "GB",
+       "sort-name": "Queen",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "disambiguation": "UK rock group",
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3"
+      }
+     }
+    ]
+   },
+   {
+    "id": "b31739ea-db2f-4fa2-aa22-9a99e1543376",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "packaging": "Cardboard/Paper Sleeve",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "name": "Italy",
+       "sort-name": "Italy",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "IT"
+       ],
+       "type": null,
+       "id": "c6500277-9a3d-349b-bf30-41afdbf42add"
+      },
+      "date": "1975"
+     }
+    ],
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "Queen",
+       "country": "GB",
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "disambiguation": "UK rock group"
+      },
+      "joinphrase": "",
+      "name": "Queen"
+     }
+    ],
+    "barcode": "",
+    "title": "A Night at the Opera",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "date": "1975",
+    "disambiguation": "",
+    "country": "IT",
+    "quality": "normal"
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "e3ca0eae-e42b-497a-b950-af94dca1b2bf",
+    "release-events": [
+     {
+      "date": "1975",
+      "area": {
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "sort-name": "Germany",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "name": "Germany"
+      }
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": "Gatefold Cover",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "GB",
+       "sort-name": "Queen",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "disambiguation": "UK rock group",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen"
+      },
+      "name": "Queen",
+      "joinphrase": ""
+     }
+    ],
+    "barcode": null,
+    "country": "DE",
+    "quality": "normal",
+    "date": "1975",
+    "disambiguation": "",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "title": "A Night at the Opera"
+   },
+   {
+    "packaging": "Cardboard/Paper Sleeve",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "1975",
+      "area": {
+       "sort-name": "United Kingdom",
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "type": null,
+       "type-id": null,
+       "disambiguation": "",
+       "name": "United Kingdom",
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed"
+      }
+     }
+    ],
+    "id": "3f8de1ad-8578-4378-8817-a192e974dfe3",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "title": "Bohemian Rhapsody",
+    "disambiguation": "",
+    "date": "1975",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "country": "GB",
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "disambiguation": "UK rock group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "country": "GB",
+       "sort-name": "Queen"
+      },
+      "joinphrase": "",
+      "name": "Queen"
+     }
+    ],
+    "barcode": ""
+   },
+   {
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "UK rock group",
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "sort-name": "Queen",
+       "country": "GB",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      },
+      "joinphrase": "",
+      "name": "Queen"
+     }
+    ],
+    "barcode": "",
+    "title": "Bohemian Rhapsody / I’m in Love With My Car",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "date": "1975",
+    "disambiguation": "",
+    "quality": "normal",
+    "country": "NL",
+    "id": "fecc857d-61fd-4ecf-8b3c-d101952c202d",
+    "text-representation": {
+     "script": null,
+     "language": "eng"
+    },
+    "packaging": "Cardboard/Paper Sleeve",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "1975",
+      "area": {
+       "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7",
+       "sort-name": "Netherlands",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "NL"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "name": "Netherlands"
+      }
+     }
+    ]
+   },
+   {
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "GB",
+       "sort-name": "Queen",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "disambiguation": "UK rock group",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen"
+      },
+      "joinphrase": "",
+      "name": "Queen"
+     }
+    ],
+    "barcode": null,
+    "quality": "normal",
+    "country": "ES",
+    "packaging-id": null,
+    "date": "1976",
+    "disambiguation": "",
+    "title": "A Night at the Opera",
+    "text-representation": {
+     "language": "spa",
+     "script": "Latn"
+    },
+    "id": "b22b40a4-5841-4338-b81c-db7bb662c393",
+    "release-events": [
+     {
+      "area": {
+       "id": "471c46a7-afc5-31c4-923c-d0444f5053a4",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "ES"
+       ],
+       "type": null,
+       "sort-name": "Spain",
+       "name": "Spain",
+       "disambiguation": ""
+      },
+      "date": "1976"
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": null
+   },
+   {
+    "release-events": [
+     {
+      "date": "1976",
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "type": null,
+       "sort-name": "Germany",
+       "name": "Germany",
+       "disambiguation": "",
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad"
+      }
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": "Gatefold Cover",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "id": "87b923fe-454e-4144-b406-d58d55174e48",
+    "country": "DE",
+    "quality": "normal",
+    "date": "1976",
+    "disambiguation": "",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "title": "A Night at the Opera",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Queen",
+      "artist": {
+       "sort-name": "Queen",
+       "country": "GB",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "disambiguation": "UK rock group",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen"
+      }
+     }
+    ],
+    "barcode": ""
+   },
+   {
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "1978-07",
+      "area": {
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "sort-name": "United Kingdom",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "type-id": null,
+       "disambiguation": "",
+       "name": "United Kingdom"
+      }
+     }
+    ],
+    "packaging": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "id": "10117d2c-8ab6-3e09-977c-1ebd5b68bde2",
+    "quality": "normal",
+    "country": "GB",
+    "title": "Bohemian Rhapsody",
+    "packaging-id": null,
+    "disambiguation": "",
+    "date": "1978-07",
+    "barcode": null,
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "UK rock group",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "sort-name": "Queen",
+       "country": "GB",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group"
+      },
+      "name": "Queen",
+      "joinphrase": ""
+     }
+    ]
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "bab57bb1-67a7-460a-a5c4-15c9a1df7d2d",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "sort-name": "United States",
+       "name": "United States",
+       "disambiguation": "",
+       "id": "489ce91b-6658-3307-9877-795b68554c98"
+      },
+      "date": "1981-11-03"
+     }
+    ],
+    "packaging": "Cardboard/Paper Sleeve",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "barcode": "",
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Queen",
+       "country": "GB",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "disambiguation": "UK rock group",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen"
+      }
+     }
+    ],
+    "country": "US",
+    "quality": "normal",
+    "title": "Greatest Hits",
+    "disambiguation": "",
+    "date": "1981-11-03",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f"
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": null,
+    "release-events": [
+     {
+      "area": {
+       "id": "471c46a7-afc5-31c4-923c-d0444f5053a4",
+       "name": "Spain",
+       "disambiguation": "",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "ES"
+       ],
+       "type": null,
+       "sort-name": "Spain"
+      },
+      "date": "1981"
+     }
+    ],
+    "status": "Official",
+    "id": "1b166d8a-bbb9-46ef-8004-ba0e016dbfa4",
+    "text-representation": {
+     "language": "spa",
+     "script": "Latn"
+    },
+    "packaging-id": null,
+    "date": "1981",
+    "disambiguation": "",
+    "title": "Greatest Hits",
+    "quality": "normal",
+    "country": "ES",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Queen",
+      "artist": {
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "GB",
+       "sort-name": "Queen",
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "disambiguation": "UK rock group"
+      }
+     }
+    ],
+    "barcode": ""
+   },
+   {
+    "barcode": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Queen",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "country": "GB",
+       "sort-name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "disambiguation": "UK rock group"
+      }
+     }
+    ],
+    "date": "1981",
+    "disambiguation": "",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "title": "Greatest Hits",
+    "country": "DE",
+    "quality": "normal",
+    "id": "fcb78d0d-8067-4b93-ae58-1e4347e20216",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": "Cardboard/Paper Sleeve",
+    "release-events": [
+     {
+      "date": "1981",
+      "area": {
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "disambiguation": "",
+       "name": "Germany",
+       "sort-name": "Germany",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "DE"
+       ]
+      }
+     }
+    ],
+    "status": "Official"
+   },
+   {
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "country": "GB",
+       "sort-name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "disambiguation": "UK rock group"
+      },
+      "joinphrase": "",
+      "name": "Queen"
+     }
+    ],
+    "barcode": "",
+    "country": "JP",
+    "quality": "normal",
+    "title": "Greatest Hits",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "disambiguation": "",
+    "date": "1981",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "cd250ffb-19b8-43b5-b4e9-b23ac5db5d5b",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "type": null,
+       "type-id": null,
+       "sort-name": "Japan",
+       "name": "Japan",
+       "disambiguation": "",
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c"
+      },
+      "date": "1981"
+     }
+    ],
+    "packaging": "Cardboard/Paper Sleeve",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "1981",
+      "area": {
+       "sort-name": "Japan",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "disambiguation": "",
+       "name": "Japan",
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c"
+      }
+     }
+    ],
+    "packaging": "Cardboard/Paper Sleeve",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "0668d85b-9d8f-4d8e-9b74-3b1420b605be",
+    "country": "JP",
+    "quality": "normal",
+    "title": "Greatest Hits",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "date": "1981",
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "sort-name": "Queen",
+       "country": "GB",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "disambiguation": "UK rock group"
+      }
+     }
+    ],
+    "barcode": ""
+   },
+   {
+    "title": "Greatest Hits",
+    "packaging-id": null,
+    "disambiguation": "",
+    "date": "1981",
+    "country": "FR",
+    "quality": "normal",
+    "barcode": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "Queen",
+       "country": "GB",
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "disambiguation": "UK rock group"
+      },
+      "name": "Queen",
+      "joinphrase": ""
+     }
+    ],
+    "packaging": null,
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "id": "08310658-51eb-3801-80de-5a0739207115",
+       "name": "France",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "FR"
+       ],
+       "type": null,
+       "type-id": null,
+       "sort-name": "France"
+      },
+      "date": "1981"
+     }
+    ],
+    "id": "46912201-fced-366f-8121-8ed884887b0e",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    }
+   },
+   {
+    "packaging": "Cassette Case",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "area": {
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "disambiguation": "",
+       "name": "United States",
+       "sort-name": "United States",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type": null,
+       "type-id": null
+      },
+      "date": "1981"
+     }
+    ],
+    "id": "1eeecbde-a411-451f-9360-7f92e9878485",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "title": "Greatest Hits",
+    "packaging-id": "c70b737a-0114-39a9-88f7-82843e54f906",
+    "date": "1981",
+    "disambiguation": "",
+    "quality": "normal",
+    "country": "US",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "sort-name": "Queen",
+       "country": "GB",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "disambiguation": "UK rock group"
+      },
+      "joinphrase": "",
+      "name": "Queen"
+     }
+    ],
+    "barcode": ""
+   },
+   {
+    "title": "Greatest Hits",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "date": "1981",
+    "disambiguation": "",
+    "quality": "normal",
+    "country": "GB",
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "UK rock group",
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "sort-name": "Queen",
+       "country": "GB",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      }
+     }
+    ],
+    "barcode": "",
+    "packaging": "Cardboard/Paper Sleeve",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "1981",
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "type": null,
+       "sort-name": "United Kingdom",
+       "name": "United Kingdom",
+       "disambiguation": "",
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed"
+      }
+     }
+    ],
+    "id": "37a87252-618e-46e5-8f3b-d86218e6c866",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    }
+   },
+   {
+    "id": "552e25b5-f75a-480e-84cc-e9ab578e3d1c",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": null,
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "NL"
+       ],
+       "sort-name": "Netherlands",
+       "name": "Netherlands",
+       "disambiguation": "",
+       "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7"
+      },
+      "date": "1981"
+     }
+    ],
+    "status": "Official",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Queen",
+      "artist": {
+       "sort-name": "Queen",
+       "country": "GB",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "disambiguation": "UK rock group",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen"
+      }
+     }
+    ],
+    "barcode": "",
+    "disambiguation": "",
+    "date": "1981",
+    "packaging-id": null,
+    "title": "Greatest Hits",
+    "country": "NL",
+    "quality": "normal"
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "24af3cd5-e54b-46e8-9c65-c98ad935818a",
+    "release-events": [
+     {
+      "area": {
+       "id": "d907b0ac-2956-386f-a246-62d55779aae1",
+       "iso-3166-3-codes": [
+        "DDDE"
+       ],
+       "name": "East Germany",
+       "disambiguation": "",
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "XG"
+       ],
+       "sort-name": "East Germany"
+      },
+      "date": "1981"
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": null,
+    "barcode": null,
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "UK rock group",
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "sort-name": "Queen",
+       "country": "GB",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      }
+     }
+    ],
+    "quality": "normal",
+    "country": "XG",
+    "date": "1981",
+    "disambiguation": "",
+    "packaging-id": null,
+    "title": "Queen"
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "id": "b0c9a519-dda0-4a35-9fa6-52e0b0b995b2",
+    "release-events": [
+     {
+      "area": {
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "disambiguation": "",
+       "name": "Japan",
+       "sort-name": "Japan",
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "type": null,
+       "type-id": null
+      },
+      "date": "1982"
+     }
+    ],
+    "status": "Official",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": "Cardboard/Paper Sleeve",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "country": "GB",
+       "sort-name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "disambiguation": "UK rock group"
+      },
+      "joinphrase": "",
+      "name": "Queen"
+     }
+    ],
+    "barcode": "",
+    "quality": "normal",
+    "country": "JP",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "disambiguation": "",
+    "date": "1982",
+    "title": "A Night at the Opera"
+   },
+   {
+    "disambiguation": "",
+    "date": "1983",
+    "packaging-id": null,
+    "title": "Greatest Hits",
+    "country": "US",
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "artist": {
+       "country": "GB",
+       "sort-name": "Queen",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "disambiguation": "UK rock group",
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3"
+      },
+      "name": "Queen",
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": null,
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "type": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "sort-name": "United States",
+       "name": "United States",
+       "disambiguation": "",
+       "id": "489ce91b-6658-3307-9877-795b68554c98"
+      },
+      "date": "1983"
+     }
+    ],
+    "status": "Official",
+    "id": "2d5a2c87-db8e-42fb-afad-5a9bada23be8",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    }
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging": null,
+    "release-events": [
+     {
+      "date": "1984",
+      "area": {
+       "sort-name": "Japan",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "name": "Japan",
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c"
+      }
+     }
+    ],
+    "status": "Official",
+    "id": "88eff6de-1374-4dc8-87d4-0a451ff99c4c",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "disambiguation": "",
+    "date": "1984",
+    "packaging-id": null,
+    "title": "Greatest Hits",
+    "country": "JP",
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "Queen",
+       "country": "GB",
+       "name": "Queen",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "disambiguation": "UK rock group"
+      },
+      "joinphrase": "",
+      "name": "Queen"
+     }
+    ],
+    "barcode": ""
+   }
+  ],
+  "length": 355106,
+  "id": "b1a9c0e9-d987-4042-ae91-78d6a3267d69",
+  "isrcs": [
+   "GBCEE0100112",
+   "GBCEE0500364",
+   "GBCEE0900148",
+   "GBCEE7500015",
+   "GBCEE9300005",
+   "GBCEE9800022",
+   "GBUM71029604"
+  ],
+  "artist-credit": [
+   {
+    "name": "Queen",
+    "joinphrase": "",
+    "artist": {
+     "name": "Queen",
+     "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+     "disambiguation": "UK rock group",
+     "type": "Group",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "sort-name": "Queen",
+     "country": "GB"
+    }
+   }
+  ],
+  "video": false,
+  "first-release-date": "1975-11-21"
+ }
+}

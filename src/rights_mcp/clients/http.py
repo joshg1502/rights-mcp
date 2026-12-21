@@ -36,7 +36,7 @@ sleep: Sleep = asyncio.sleep
 
 RETRY_STATUSES = frozenset({429, 503})
 BACKOFF_SECONDS = (1.0, 2.0, 4.0)
-DEFAULT_TIMEOUT = 20.0
+DEFAULT_TIMEOUT = 30.0
 
 
 # ---------------------------------------------------------------------------
@@ -283,7 +283,10 @@ class HttpClient:
                 try:
                     response = await client.get(url)
                 except httpx.HTTPError as exc:
-                    raise UpstreamError(f"Could not reach {self.name}: {exc}", None, url) from exc
+                    detail = str(exc) or type(exc).__name__
+                    raise UpstreamError(
+                        f"Could not reach {self.name}: {detail}", None, url
+                    ) from exc
                 self._note_remaining(response)
                 if response.status_code in RETRY_STATUSES:
                     if attempt < attempts - 1:

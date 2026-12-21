@@ -1,0 +1,71 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/759d23d2-f48b-4197-a364-d9e00aa27bed?fmt=json&inc=artist-credits%2Breleases%2Bisrcs%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "title": "Bohemian Rhapsody",
+  "isrcs": [
+   "GBUM71029604"
+  ],
+  "disambiguation": "",
+  "artist-credit": [
+   {
+    "joinphrase": "",
+    "name": "Queen",
+    "artist": {
+     "type": "Group",
+     "disambiguation": "UK rock group",
+     "sort-name": "Queen",
+     "name": "Queen",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+     "country": "GB"
+    }
+   }
+  ],
+  "video": false,
+  "length": 354320,
+  "relations": [],
+  "id": "759d23d2-f48b-4197-a364-d9e00aa27bed",
+  "releases": [
+   {
+    "packaging": "None",
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "disambiguation": "",
+    "quality": "normal",
+    "barcode": "00602475467878",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Various Artists",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "country": null,
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "type": "Other",
+       "sort-name": "Various Artists"
+      }
+     }
+    ],
+    "status": "Official",
+    "date": "2024-10-29",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "title": "Halloween 2026",
+    "release-events": [
+     {
+      "date": "2024-10-29",
+      "area": null
+     }
+    ],
+    "country": null,
+    "id": "0cad5787-6259-44d1-8146-16b57592c386",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   }
+  ],
+  "first-release-date": "2024-10-29"
+ }
+}

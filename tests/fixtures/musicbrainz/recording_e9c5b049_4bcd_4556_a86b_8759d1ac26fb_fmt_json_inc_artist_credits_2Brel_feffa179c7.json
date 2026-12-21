@@ -1,0 +1,1297 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/e9c5b049-4bcd-4556-a86b-8759d1ac26fb?fmt=json&inc=artist-credits%2Breleases%2Bisrcs%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "artist-credit": [
+   {
+    "joinphrase": "",
+    "artist": {
+     "sort-name": "Pink Floyd",
+     "disambiguation": "",
+     "type": "Group",
+     "country": "GB",
+     "id": "83d91898-7763-47d7-b03b-b92132375c47",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "name": "Pink Floyd"
+    },
+    "name": "Pink Floyd"
+   }
+  ],
+  "disambiguation": "live, 1969-04-27: Mothers Club, Birmingham, England, UK",
+  "isrcs": [
+   "GBAYE6900522",
+   "GBAYE9400644",
+   "GBN9Y1100044"
+  ],
+  "title": "Astronomy Domine",
+  "first-release-date": "1969-10-25",
+  "releases": [
+   {
+    "title": "Ummagumma",
+    "release-events": [
+     {
+      "area": {
+       "name": "United Kingdom",
+       "type-id": null,
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "type": null,
+       "sort-name": "United Kingdom",
+       "disambiguation": ""
+      },
+      "date": "1969-10-25"
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "c1ad763c-431a-4134-94b6-8ac508154b7b",
+    "country": "GB",
+    "disambiguation": "",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "packaging": "Gatefold Cover",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Pink Floyd",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "name": "Pink Floyd",
+       "type": "Group",
+       "disambiguation": "",
+       "sort-name": "Pink Floyd"
+      }
+     }
+    ],
+    "quality": "normal",
+    "barcode": "",
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "date": "1969-10-25"
+   },
+   {
+    "country": "US",
+    "id": "b54e4ad1-188a-352f-85d8-ca40d4ec4748",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "date": "1969-11-10",
+      "area": {
+       "name": "United States",
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "sort-name": "United States",
+       "disambiguation": "",
+       "type": null
+      }
+     }
+    ],
+    "title": "Ummagumma",
+    "date": "1969-11-10",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "barcode": "",
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "name": "Pink Floyd",
+      "artist": {
+       "disambiguation": "",
+       "sort-name": "Pink Floyd",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "name": "Pink Floyd"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "packaging": "Cardboard/Paper Sleeve",
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "disambiguation": ""
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "sort-name": "United States",
+       "type": null,
+       "disambiguation": "",
+       "name": "United States",
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98"
+      },
+      "date": "1969"
+     }
+    ],
+    "title": "Ummagumma",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "US",
+    "id": "9e6e4a18-de08-3356-b06d-8fc8a4fec574",
+    "quality": "normal",
+    "barcode": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "GB",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "name": "Pink Floyd",
+       "disambiguation": "",
+       "type": "Group",
+       "sort-name": "Pink Floyd"
+      },
+      "name": "Pink Floyd"
+     }
+    ],
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "disambiguation": "",
+    "packaging": "Gatefold Cover",
+    "date": "1969",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official"
+   },
+   {
+    "id": "328ee930-f19e-4ed1-8693-d4f13194b3ad",
+    "country": "AU",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": {
+       "type-id": null,
+       "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+       "name": "Australia",
+       "disambiguation": "",
+       "sort-name": "Australia",
+       "type": null,
+       "iso-3166-1-codes": [
+        "AU"
+       ]
+      },
+      "date": "1969"
+     }
+    ],
+    "title": "Ummagumma",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "date": "1969",
+    "status": "Official",
+    "artist-credit": [
+     {
+      "name": "Pink Floyd",
+      "artist": {
+       "country": "GB",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Pink Floyd",
+       "sort-name": "Pink Floyd",
+       "disambiguation": "",
+       "type": "Group"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "quality": "normal",
+    "barcode": "",
+    "packaging": "Gatefold Cover",
+    "disambiguation": "",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202"
+   },
+   {
+    "status": "Official",
+    "date": "1969",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "disambiguation": "",
+    "packaging": "Gatefold Cover",
+    "quality": "normal",
+    "barcode": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Pink Floyd",
+       "type": "Group",
+       "disambiguation": "",
+       "sort-name": "Pink Floyd"
+      },
+      "name": "Pink Floyd",
+      "joinphrase": ""
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "SE",
+    "id": "d72cbc78-c28a-369b-b07f-439e85e4666e",
+    "title": "Ummagumma",
+    "release-events": [
+     {
+      "date": "1969",
+      "area": {
+       "iso-3166-1-codes": [
+        "SE"
+       ],
+       "disambiguation": "",
+       "sort-name": "Sweden",
+       "type": null,
+       "name": "Sweden",
+       "type-id": null,
+       "id": "23d10872-f5ae-3f0c-bf55-332788a16ecb"
+      }
+     }
+    ]
+   },
+   {
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "date": "1969",
+    "status": "Official",
+    "artist-credit": [
+     {
+      "name": "Pink Floyd",
+      "artist": {
+       "name": "Pink Floyd",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "disambiguation": "",
+       "sort-name": "Pink Floyd",
+       "type": "Group"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "",
+    "quality": "normal",
+    "packaging": "Gatefold Cover",
+    "disambiguation": "",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "id": "f5920986-27e6-483b-b7f6-1b3c14b26866",
+    "country": "DE",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "date": "1969",
+      "area": {
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "Germany",
+       "name": "Germany",
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "type-id": null
+      }
+     }
+    ],
+    "title": "Ummagumma"
+   },
+   {
+    "status": "Official",
+    "date": "1970",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "disambiguation": "",
+    "packaging": "Gatefold Cover",
+    "barcode": "",
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Pink Floyd",
+      "artist": {
+       "country": "GB",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Pink Floyd",
+       "sort-name": "Pink Floyd",
+       "disambiguation": "",
+       "type": "Group"
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "NZ",
+    "id": "832a6791-ccb8-3c96-8729-1e7f4badf693",
+    "title": "Ummagumma",
+    "release-events": [
+     {
+      "date": "1970",
+      "area": {
+       "iso-3166-1-codes": [
+        "NZ"
+       ],
+       "disambiguation": "",
+       "type": null,
+       "sort-name": "New Zealand",
+       "name": "New Zealand",
+       "type-id": null,
+       "id": "8524c7d9-f472-3890-a458-f28d5081d9c4"
+      }
+     }
+    ]
+   },
+   {
+    "status": "Official",
+    "date": "1978",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "packaging": "Gatefold Cover",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "disambiguation": "",
+    "quality": "normal",
+    "barcode": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Pink Floyd",
+      "artist": {
+       "sort-name": "Pink Floyd",
+       "disambiguation": "",
+       "type": "Group",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Pink Floyd"
+      }
+     }
+    ],
+    "country": "JP",
+    "id": "c56a7657-fa42-4771-8a0c-0d3d3a145980",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": {
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "type-id": null,
+       "name": "Japan",
+       "sort-name": "Japan",
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ]
+      },
+      "date": "1978"
+     }
+    ],
+    "title": "Ummagumma"
+   },
+   {
+    "release-events": [
+     {
+      "area": {
+       "name": "Europe",
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "sort-name": "Europe",
+       "disambiguation": "",
+       "type": null
+      },
+      "date": "1980"
+     }
+    ],
+    "title": "The Pink Floyd Collection",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "XE",
+    "id": "7046bb9a-0551-431c-bba5-4ab3b9d15f77",
+    "barcode": "",
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "",
+       "type": "Group",
+       "sort-name": "Pink Floyd",
+       "name": "Pink Floyd",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB"
+      },
+      "name": "Pink Floyd"
+     }
+    ],
+    "packaging-id": "c1668fc7-8944-4a00-bc3e-46e8d861d211",
+    "disambiguation": "",
+    "packaging": "Box",
+    "date": "1980",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official"
+   },
+   {
+    "packaging": "Fatbox",
+    "disambiguation": "1st issue, no GEMA on either label",
+    "packaging-id": "57429523-ffe6-3336-9381-32565c142c18",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "",
+       "type": "Group",
+       "sort-name": "Pink Floyd",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "name": "Pink Floyd"
+      },
+      "name": "Pink Floyd"
+     }
+    ],
+    "barcode": "077774640480",
+    "quality": "normal",
+    "status": "Official",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "date": "1986",
+    "release-events": [
+     {
+      "date": "1986",
+      "area": {
+       "type-id": null,
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "name": "Germany",
+       "disambiguation": "",
+       "sort-name": "Germany",
+       "type": null,
+       "iso-3166-1-codes": [
+        "DE"
+       ]
+      }
+     }
+    ],
+    "title": "Ummagumma",
+    "id": "dd8516f6-b9ae-4173-9518-e13cb4b03818",
+    "country": "DE",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "date": "1987-03",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "quality": "normal",
+    "barcode": "077774640480",
+    "artist-credit": [
+     {
+      "name": "Pink Floyd",
+      "artist": {
+       "country": "GB",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Pink Floyd",
+       "sort-name": "Pink Floyd",
+       "type": "Group",
+       "disambiguation": ""
+      },
+      "joinphrase": ""
+     }
+    ],
+    "packaging": "Fatbox",
+    "packaging-id": "57429523-ffe6-3336-9381-32565c142c18",
+    "disambiguation": "",
+    "country": "GB",
+    "id": "34c71ad8-b39a-43e0-bf20-356b038b4a7d",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Ummagumma",
+    "release-events": [
+     {
+      "date": "1987-03",
+      "area": {
+       "name": "United Kingdom",
+       "type-id": null,
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "disambiguation": "",
+       "sort-name": "United Kingdom",
+       "type": null
+      }
+     }
+    ]
+   },
+   {
+    "country": "JP",
+    "id": "53e9678a-90dd-3c32-8d28-1584b612f95f",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "area": {
+       "disambiguation": "",
+       "sort-name": "Japan",
+       "type": null,
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "type-id": null,
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "name": "Japan"
+      },
+      "date": "1987-04-22"
+     }
+    ],
+    "title": "Ummagumma",
+    "date": "1987-04-22",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "quality": "normal",
+    "barcode": "4988006610163",
+    "artist-credit": [
+     {
+      "name": "Pink Floyd",
+      "artist": {
+       "name": "Pink Floyd",
+       "country": "GB",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "sort-name": "Pink Floyd",
+       "disambiguation": "",
+       "type": "Group"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "packaging": "Fatbox",
+    "packaging-id": "57429523-ffe6-3336-9381-32565c142c18",
+    "disambiguation": ""
+   },
+   {
+    "quality": "normal",
+    "barcode": "07777464048",
+    "artist-credit": [
+     {
+      "name": "Pink Floyd",
+      "artist": {
+       "disambiguation": "",
+       "type": "Group",
+       "sort-name": "Pink Floyd",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "name": "Pink Floyd"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "packaging": "Jewel Case",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "disambiguation": "",
+    "date": "1987",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "1987",
+      "area": {
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "name": "United States",
+       "sort-name": "United States",
+       "type": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "US"
+       ]
+      }
+     }
+    ],
+    "title": "Ummagumma",
+    "country": "US",
+    "id": "bf385b3e-ba7b-4993-9404-a852198b2369",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "title": "Ummagumma",
+    "release-events": [
+     {
+      "date": "1987",
+      "area": {
+       "name": "Germany",
+       "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "DE"
+       ],
+       "disambiguation": "",
+       "sort-name": "Germany",
+       "type": null
+      }
+     }
+    ],
+    "country": "DE",
+    "id": "c3fa580d-d24b-4420-b6eb-caf58319dacd",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "barcode": "077774640480",
+    "quality": "normal",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "name": "Pink Floyd",
+       "country": "GB",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "sort-name": "Pink Floyd",
+       "disambiguation": ""
+      },
+      "name": "Pink Floyd"
+     }
+    ],
+    "packaging": "Fatbox",
+    "packaging-id": "57429523-ffe6-3336-9381-32565c142c18",
+    "disambiguation": "",
+    "date": "1987",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official"
+   },
+   {
+    "quality": "normal",
+    "barcode": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "sort-name": "Pink Floyd",
+       "type": "Group",
+       "disambiguation": "",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "GB",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "name": "Pink Floyd"
+      },
+      "name": "Pink Floyd"
+     }
+    ],
+    "packaging": "Gatefold Cover",
+    "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+    "disambiguation": "",
+    "date": "1988",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "release-events": [
+     {
+      "date": "1988",
+      "area": {
+       "iso-3166-1-codes": [
+        "IT"
+       ],
+       "disambiguation": "",
+       "sort-name": "Italy",
+       "type": null,
+       "name": "Italy",
+       "type-id": null,
+       "id": "c6500277-9a3d-349b-bf30-41afdbf42add"
+      }
+     }
+    ],
+    "title": "Ummagumma",
+    "country": "IT",
+    "id": "aa2dac93-6bd2-4a98-812d-ab24dcbe5acf",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   },
+   {
+    "disambiguation": "",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "packaging": "Jewel Case",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Pink Floyd",
+      "artist": {
+       "disambiguation": "",
+       "type": "Group",
+       "sort-name": "Pink Floyd",
+       "name": "Pink Floyd",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      }
+     }
+    ],
+    "quality": "normal",
+    "barcode": "724383120222",
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "date": "1994-10-24",
+    "release-events": [
+     {
+      "date": "1994-10-24",
+      "area": {
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "type": null,
+       "sort-name": "United Kingdom",
+       "disambiguation": "",
+       "name": "United Kingdom",
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type-id": null
+      }
+     }
+    ],
+    "title": "Ummagumma",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "b1b2a4fb-57d4-396f-b7b9-48bbc4845b15",
+    "country": "GB"
+   },
+   {
+    "disambiguation": "",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "packaging": "Jewel Case",
+    "artist-credit": [
+     {
+      "name": "Pink Floyd",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "name": "Pink Floyd",
+       "sort-name": "Pink Floyd",
+       "type": "Group",
+       "disambiguation": ""
+      },
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "724383121427",
+    "quality": "normal",
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "date": "1994",
+    "release-events": [
+     {
+      "date": "1994",
+      "area": {
+       "disambiguation": "",
+       "sort-name": "Italy",
+       "type": null,
+       "iso-3166-1-codes": [
+        "IT"
+       ],
+       "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+       "type-id": null,
+       "name": "Italy"
+      }
+     },
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "NL"
+       ],
+       "type": null,
+       "sort-name": "Netherlands",
+       "disambiguation": "",
+       "name": "Netherlands",
+       "type-id": null,
+       "id": "ef1b7cc0-cd26-36f4-8ea0-04d9623786c7"
+      },
+      "date": "1994"
+     }
+    ],
+    "title": "Ummagumma",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "c889c1f3-62d6-43fc-ab41-cde3f8701c62",
+    "country": "IT"
+   },
+   {
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "date": "1994",
+    "disambiguation": "",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+    "packaging": "Jewel Case",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "",
+       "type": "Group",
+       "sort-name": "Pink Floyd",
+       "name": "Pink Floyd",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB"
+      },
+      "name": "Pink Floyd",
+      "joinphrase": ""
+     }
+    ],
+    "quality": "normal",
+    "barcode": "077774640428",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "5ae125b6-660c-3610-8d02-215cdca09430",
+    "country": "US",
+    "title": "Ummagumma",
+    "release-events": [
+     {
+      "date": "1994",
+      "area": {
+       "sort-name": "United States",
+       "type": null,
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type-id": null,
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "name": "United States"
+      }
+     }
+    ]
+   },
+   {
+    "id": "8d80fcdd-330a-45b9-98ed-ae58c3c15306",
+    "country": "GB",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "title": "Ummagumma - Studio Album",
+    "release-events": [
+     {
+      "area": {
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type-id": null,
+       "name": "United Kingdom",
+       "disambiguation": "",
+       "sort-name": "United Kingdom",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ]
+      },
+      "date": "1994"
+     }
+    ],
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "date": "1994",
+    "status": "Official",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Pink Floyd",
+      "artist": {
+       "name": "Pink Floyd",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "disambiguation": "",
+       "type": "Group",
+       "sort-name": "Pink Floyd"
+      }
+     }
+    ],
+    "quality": "normal",
+    "barcode": "724383121427",
+    "packaging": "Jewel Case",
+    "disambiguation": "Made in Holland",
+    "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a"
+   },
+   {
+    "date": "1994",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "quality": "normal",
+    "barcode": "724383121328",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Pink Floyd",
+      "artist": {
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Pink Floyd",
+       "sort-name": "Pink Floyd",
+       "disambiguation": "",
+       "type": "Group"
+      }
+     }
+    ],
+    "packaging": null,
+    "packaging-id": null,
+    "disambiguation": "",
+    "country": "GB",
+    "id": "d6ab42d4-2273-4be7-9926-706efd64f285",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "release-events": [
+     {
+      "date": "1994",
+      "area": {
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type-id": null,
+       "name": "United Kingdom",
+       "type": null,
+       "sort-name": "United Kingdom",
+       "disambiguation": "",
+       "iso-3166-1-codes": [
+        "GB"
+       ]
+      }
+     }
+    ],
+    "title": "Ummagumma: Live Album"
+   },
+   {
+    "disambiguation": "",
+    "packaging-id": null,
+    "packaging": null,
+    "artist-credit": [
+     {
+      "name": "Pink Floyd",
+      "artist": {
+       "country": "GB",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Pink Floyd",
+       "sort-name": "Pink Floyd",
+       "disambiguation": "",
+       "type": "Group"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "quality": "normal",
+    "barcode": "4988006701939",
+    "status": "Official",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "date": "1995-02-17",
+    "release-events": [
+     {
+      "date": "1995-02-17",
+      "area": {
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "disambiguation": "",
+       "type": null,
+       "sort-name": "Japan",
+       "name": "Japan",
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "type-id": null
+      }
+     }
+    ],
+    "title": "Ummagumma",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "92567827-2433-3bb8-84c9-94087a471e41",
+    "country": "JP"
+   },
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "JP",
+    "id": "edb5ad2a-edaa-3618-9605-e40a0d819110",
+    "release-events": [
+     {
+      "area": {
+       "name": "Japan",
+       "type-id": null,
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "disambiguation": "",
+       "type": null,
+       "sort-name": "Japan"
+      },
+      "date": "2000-07-26"
+     }
+    ],
+    "title": "Ummagumma",
+    "date": "2000-07-26",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "status": "Official",
+    "quality": "normal",
+    "barcode": "4988006783287",
+    "artist-credit": [
+     {
+      "name": "Pink Floyd",
+      "artist": {
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Pink Floyd",
+       "type": "Group",
+       "sort-name": "Pink Floyd",
+       "disambiguation": ""
+      },
+      "joinphrase": ""
+     }
+    ],
+    "packaging-id": null,
+    "disambiguation": "",
+    "packaging": null
+   },
+   {
+    "date": "2001-05-25",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "status": "Official",
+    "quality": "normal",
+    "barcode": "4988006791725",
+    "artist-credit": [
+     {
+      "artist": {
+       "sort-name": "Pink Floyd",
+       "disambiguation": "",
+       "type": "Group",
+       "name": "Pink Floyd",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "GB",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47"
+      },
+      "name": "Pink Floyd",
+      "joinphrase": ""
+     }
+    ],
+    "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+    "disambiguation": "",
+    "packaging": "Cardboard/Paper Sleeve",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "JP",
+    "id": "ef65b64a-9544-369d-918e-2601e2d4ab16",
+    "title": "Ummagumma",
+    "release-events": [
+     {
+      "date": "2001-05-25",
+      "area": {
+       "name": "Japan",
+       "type-id": null,
+       "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+       "iso-3166-1-codes": [
+        "JP"
+       ],
+       "disambiguation": "",
+       "type": null,
+       "sort-name": "Japan"
+      }
+     }
+    ]
+   },
+   {
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "date": "2007-12-11",
+    "status": "Official",
+    "artist-credit": [
+     {
+      "name": "Pink Floyd",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "country": "GB",
+       "name": "Pink Floyd",
+       "sort-name": "Pink Floyd",
+       "type": "Group",
+       "disambiguation": ""
+      },
+      "joinphrase": ""
+     }
+    ],
+    "barcode": "5099951126728",
+    "quality": "normal",
+    "disambiguation": "",
+    "packaging-id": "c1668fc7-8944-4a00-bc3e-46e8d861d211",
+    "packaging": "Box",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "id": "af6d5943-1b91-42bd-90bb-2b7468c5c51e",
+    "country": "XE",
+    "release-events": [
+     {
+      "date": "2007-12-11",
+      "area": {
+       "iso-3166-1-codes": [
+        "XE"
+       ],
+       "sort-name": "Europe",
+       "type": null,
+       "disambiguation": "",
+       "name": "Europe",
+       "type-id": null,
+       "id": "89a675c2-3e37-3518-b83c-418bad59a85a"
+      }
+     },
+     {
+      "date": "",
+      "area": {
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "type-id": null,
+       "name": "United Kingdom",
+       "sort-name": "United Kingdom",
+       "disambiguation": "",
+       "type": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ]
+      }
+     }
+    ],
+    "title": "Oh by the Way"
+   },
+   {
+    "status": "Official",
+    "date": "2007-12-11",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "packaging-id": "815b7785-8284-3926-8f04-e48bc6c4d102",
+    "disambiguation": "",
+    "packaging": "Other",
+    "quality": "normal",
+    "barcode": "5099951126728",
+    "artist-credit": [
+     {
+      "name": "Pink Floyd",
+      "artist": {
+       "sort-name": "Pink Floyd",
+       "type": "Group",
+       "disambiguation": "",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "GB",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "name": "Pink Floyd"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "US",
+    "id": "faa58a46-1efe-42a3-a3f6-6285ca1d69e2",
+    "release-events": [
+     {
+      "date": "2007-12-11",
+      "area": {
+       "name": "United States",
+       "id": "489ce91b-6658-3307-9877-795b68554c98",
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "US"
+       ],
+       "type": null,
+       "disambiguation": "",
+       "sort-name": "United States"
+      }
+     }
+    ],
+    "title": "Oh by the Way"
+   }
+  ],
+  "id": "e9c5b049-4bcd-4556-a86b-8759d1ac26fb",
+  "relations": [
+   {
+    "work": {
+     "languages": [
+      "eng"
+     ],
+     "type": "Song",
+     "disambiguation": "",
+     "title": "Astronomy Domine",
+     "iswcs": [
+      "T-010.164.401-2"
+     ],
+     "attributes": [],
+     "id": "0e49662c-6896-3079-b81f-9fecf67832bb",
+     "language": "eng",
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+    },
+    "attribute-ids": {
+     "live": "70007db6-a8bc-46d7-a770-80e6a0bb551a"
+    },
+    "end": "1969-04-27",
+    "target-type": "work",
+    "attributes": [
+     "live"
+    ],
+    "type": "performance",
+    "source-credit": "",
+    "begin": "1969-04-27",
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "target-credit": "",
+    "ended": true,
+    "direction": "forward",
+    "attribute-values": {}
+   }
+  ],
+  "length": 510000,
+  "video": false
+ }
+}

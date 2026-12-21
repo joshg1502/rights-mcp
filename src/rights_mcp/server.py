@@ -13,11 +13,20 @@ from fastmcp import FastMCP
 from pydantic import Field
 
 from rights_mcp import __version__, identifiers, splits
+from rights_mcp.clients.http import NotFoundError, UpstreamError
+from rights_mcp.clients.musicbrainz import MusicBrainzClient
+from rights_mcp.config import load_settings
 from rights_mcp.models import (
     CheckSplitsOutput,
     ErrorInfo,
+    GetWorkOutput,
+    IdentifierResult,
+    LookupIsrcOutput,
+    LookupIswcOutput,
+    SearchRecordingsOutput,
     SplitRow,
     ValidateIdentifiersOutput,
+    WorkDetail,
 )
 
 mcp = FastMCP(
@@ -142,6 +151,166 @@ def check_splits(
         )
     issues, summary = splits.check_splits(rows, share_scale)
     return CheckSplitsOutput(issues=issues, summary=summary)
+
+
+# ---------------------------------------------------------------------------
+# MusicBrainz lookups
+# ---------------------------------------------------------------------------
+
+NOT_IN_MB_HINT = (
+    "Not in MusicBrainz. That doesn't mean the {kind} is invalid: MusicBrainz coverage is "
+    "incomplete, especially for recent and independent releases."
+)
+
+
+def musicbrainz() -> MusicBrainzClient:
+    """A client using the process-wide rate limiter and cache."""
+    return MusicBrainzClient.from_settings(load_settings())
+
+
+def upstream_error_info(exc: UpstreamError) -> ErrorInfo:
+    if exc.code == "rate_limited":
+        return ErrorInfo(
+            code="rate_limited",
+            message=exc.message,
+            hint="MusicBrainz is overloaded or limiting requests. Wait a minute and try again.",
+        )
+    return ErrorInfo(
+        code="upstream_error",
+        message=exc.message,
+        hint="The upstream service may be down. Try again later.",
+    )
+
+
+def invalid_identifier(result: IdentifierResult, kind: str) -> ErrorInfo:
+    return ErrorInfo(
+        code="invalid_identifier",
+        message=f"'{result.input}' is not a valid {kind}: {' '.join(result.problems)}",
+        hint="Check the code for typos. validate_identifiers explains what each part should be.",
+    )
+
+
+@mcp.tool(annotations=ONLINE)
+async def lookup_isrc(
+    isrc: Annotated[str, Field(description="ISRC, with or without hyphens, e.g. GBUM71029604.")],
+) -> LookupIsrcOutput:
+    """Look up a recording in MusicBrainz by its ISRC (International Standard Recording Code).
+
+    Returns each recording MusicBrainz attaches to the ISRC with its title, artist credit,
+    length, first release date, releases (title, date, country, barcode) and the musical
+    works it is linked to, with their ISWCs. Use this to check what an ISRC really points
+    at, or to find the ISWC of the song behind a recording.
+    The ISRC is validated first; malformed codes return an error without a network call.
+    'found: false' means MusicBrainz has no record, not that the ISRC is invalid.
+    """
+    checked = identifiers.validate_isrc(isrc)
+    if not checked.valid or checked.normalised is None:
+        return LookupIsrcOutput(error=invalid_identifier(checked, "ISRC"))
+    code = checked.normalised
+    try:
+        recordings, sources = await musicbrainz().lookup_isrc(code)
+    except NotFoundError:
+        recordings, sources = [], []
+    except UpstreamError as exc:
+        return LookupIsrcOutput(isrc=code, error=upstream_error_info(exc))
+    if not recordings:
+        return LookupIsrcOutput(
+            isrc=code, found=False, hint=NOT_IN_MB_HINT.format(kind="ISRC"), sources=sources
+        )
+    hint = None
+    if len(recordings) > 1:
+        hint = (
+            f"MusicBrainz attaches this ISRC to {len(recordings)} different recordings. An ISRC "
+            "should identify one recording, so this may be a data error upstream or a reissue "
+            "that reused the code."
+        )
+    return LookupIsrcOutput(
+        isrc=code, found=True, hint=hint, recordings=recordings, sources=sources
+    )
+
+
+@mcp.tool(annotations=ONLINE)
+async def lookup_iswc(
+    iswc: Annotated[
+        str,
+        Field(description="ISWC in any common form: T-123.456.789-C, T1234567890, T-123456789-C."),
+    ],
+) -> LookupIswcOutput:
+    """Look up a musical work (song) in MusicBrainz by its ISWC.
+
+    Returns each work with that ISWC: title, all its ISWCs, writers (composer, lyricist,
+    writer, arranger or other, with MusicBrainz artist IDs), publishers where MusicBrainz
+    has them, and how many recordings are linked. Use this to answer "who wrote the work
+    with ISWC ...?". Writer shares are not available from MusicBrainz.
+    The ISWC check digit is validated first. 'found: false' means MusicBrainz has no record;
+    it does not mean the ISWC is invalid (CISAC's ISWCnet is the authority).
+    """
+    checked = identifiers.validate_iswc(iswc)
+    if not checked.valid or checked.normalised is None:
+        return LookupIswcOutput(error=invalid_identifier(checked, "ISWC"))
+    code = checked.normalised
+    try:
+        works, sources = await musicbrainz().lookup_iswc(code)
+    except NotFoundError:
+        works, sources = [], []
+    except UpstreamError as exc:
+        return LookupIswcOutput(iswc=code, error=upstream_error_info(exc))
+    if not works:
+        return LookupIswcOutput(
+            iswc=code, found=False, hint=NOT_IN_MB_HINT.format(kind="ISWC"), sources=sources
+        )
+    return LookupIswcOutput(iswc=code, found=True, works=works, sources=sources)
+
+
+@mcp.tool(annotations=ONLINE)
+async def get_work(
+    mbid: Annotated[str, Field(description="MusicBrainz work ID (a UUID).")],
+) -> GetWorkOutput:
+    """Get one musical work from MusicBrainz by its MusicBrainz ID (MBID).
+
+    Returns the same details as lookup_iswc (title, ISWCs, writers, publishers, recording
+    count) plus up to 25 recordings of the work with artist credits and ISRCs. Use it after
+    lookup_isrc or lookup_iswc to see a work's recordings. The recording list is not ranked
+    and is not complete for works with more than 25 recordings.
+    """
+    checked = identifiers.validate_mbid(mbid)
+    if not checked.valid or checked.normalised is None:
+        return GetWorkOutput(error=invalid_identifier(checked, "MusicBrainz ID"))
+    try:
+        work, recordings, sources = await musicbrainz().get_work(checked.normalised)
+    except NotFoundError:
+        return GetWorkOutput(
+            found=False,
+            hint="No MusicBrainz work has this ID. Check it is a work ID, not a recording ID.",
+        )
+    except UpstreamError as exc:
+        return GetWorkOutput(error=upstream_error_info(exc))
+    detail = WorkDetail(**work.model_dump(), recordings=recordings)
+    return GetWorkOutput(found=True, work=detail, sources=sources)
+
+
+@mcp.tool(annotations=ONLINE)
+async def search_recordings(
+    title: Annotated[str, Field(min_length=1, description="Recording title to search for.")],
+    artist: Annotated[str | None, Field(description="Artist name, to narrow the search.")] = None,
+    limit: Annotated[int, Field(ge=1, le=25, description="Number of candidates (1-25).")] = 5,
+) -> SearchRecordingsOutput:
+    """Search MusicBrainz for recordings by title and optional artist when you have no ISRC.
+
+    Returns ranked candidates with the MusicBrainz relevance score (0-100), title, artist
+    credit, length, ISRCs where known and first release date. Several candidates often
+    score 100 (live versions, remasters); use length, disambiguation and release date to
+    choose, and prefer lookup_isrc when an ISRC is available. Special characters in the
+    input are escaped, so the text is matched literally.
+    """
+    try:
+        query, candidates, sources = await musicbrainz().search_recordings(title, artist, limit)
+    except UpstreamError as exc:
+        return SearchRecordingsOutput(error=upstream_error_info(exc))
+    hint = None if candidates else "No recordings matched. Try a shorter title or no artist."
+    return SearchRecordingsOutput(
+        found=bool(candidates), hint=hint, query=query, candidates=candidates, sources=sources
+    )
 
 
 def main() -> None:

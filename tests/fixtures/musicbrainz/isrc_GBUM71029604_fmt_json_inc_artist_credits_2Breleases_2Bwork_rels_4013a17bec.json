@@ -1,0 +1,89 @@
+{
+ "url": "https://musicbrainz.org/ws/2/isrc/GBUM71029604?fmt=json&inc=artist-credits%2Breleases%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "recordings": [
+   {
+    "first-release-date": "1975-11-21",
+    "video": false,
+    "title": "Bohemian Rhapsody",
+    "disambiguation": "",
+    "relations": [
+     {
+      "ended": true,
+      "end": "1975-09-14",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "attributes": [],
+      "type": "performance",
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+      "begin": "1975-08-24",
+      "target-type": "work",
+      "work": {
+       "type": "Song",
+       "attributes": [],
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+       "id": "41c94a08-a551-3c86-bb17-d9a52e3a618b",
+       "language": "eng",
+       "disambiguation": "",
+       "iswcs": [
+        "T-010.154.505-4",
+        "T-304.031.869-8",
+        "T-900.313.996-6"
+       ],
+       "title": "Bohemian Rhapsody",
+       "languages": [
+        "eng"
+       ]
+      },
+      "target-credit": "",
+      "source-credit": "",
+      "direction": "forward"
+     }
+    ],
+    "length": 355106,
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Queen",
+      "artist": {
+       "disambiguation": "UK rock group",
+       "country": "GB",
+       "sort-name": "Queen",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen"
+      }
+     }
+    ],
+    "id": "b1a9c0e9-d987-4042-ae91-78d6a3267d69"
+   },
+   {
+    "length": 354320,
+    "relations": [],
+    "id": "759d23d2-f48b-4197-a364-d9e00aa27bed",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Queen",
+      "artist": {
+       "disambiguation": "UK rock group",
+       "country": "GB",
+       "sort-name": "Queen",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen"
+      }
+     }
+    ],
+    "title": "Bohemian Rhapsody",
+    "video": false,
+    "first-release-date": "2024-10-29",
+    "disambiguation": ""
+   }
+  ],
+  "isrc": "GBUM71029604"
+ }
+}

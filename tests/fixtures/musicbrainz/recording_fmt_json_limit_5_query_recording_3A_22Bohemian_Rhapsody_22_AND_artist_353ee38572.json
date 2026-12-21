@@ -1,0 +1,1185 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording?fmt=json&limit=5&query=recording%3A%22Bohemian+Rhapsody%22+AND+artist%3A%22Queen%22",
+ "status": 200,
+ "body": {
+  "created": "2026-12-21T16:42:49.467Z",
+  "count": 239,
+  "offset": 0,
+  "recordings": [
+   {
+    "id": "43e7dfa7-6c41-4693-9e51-804998836597",
+    "score": 100,
+    "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+    "title": "Bohemian Rhapsody",
+    "length": 362109,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "artist": {
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "sort-name": "Queen",
+       "disambiguation": "UK rock group",
+       "aliases": [
+        {
+         "sort-name": "Queen",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Queen",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "皇后乐队",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "皇后乐队",
+         "locale": "zh_Hans_CN",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "クイーン",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "クイーン",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "releases": [
+     {
+      "id": "1f510c0d-b69c-408b-98ad-19f9bca3c18b",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 1,
+      "title": "Golden Ballads",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "439511f8-eb74-4434-bc6b-112f986824e4",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Golden Ballads",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "track-count": 18,
+      "media": [
+       {
+        "id": "c229cd06-3191-34e8-bcd0-16a2ab757280",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "5e7f9617-3b2b-4e63-a197-6fb9a2ffcbb9",
+          "number": "14",
+          "title": "Bohemian Rhapsody",
+          "length": 362109
+         }
+        ],
+        "track-count": 18,
+        "track-offset": 14
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "588e52ca-915e-4ebf-bcb6-c92752edcf14",
+    "score": 100,
+    "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+    "title": "Bohemian Rhapsody",
+    "length": 314786,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "artist": {
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "sort-name": "Queen",
+       "disambiguation": "UK rock group",
+       "aliases": [
+        {
+         "sort-name": "Queen",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Queen",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "皇后乐队",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "皇后乐队",
+         "locale": "zh_Hans_CN",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "クイーン",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "クイーン",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "2020",
+    "releases": [
+     {
+      "id": "fc4ce4fe-00ec-4728-aa81-7a5b7b2f0f13",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Argentina 1981",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "47c5cbaa-c9a3-4f5e-99e9-81b9c72833f4",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Argentina 1981",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "track-count": 30,
+      "media": [
+       {
+        "id": "339adf1e-9a7a-356e-8e2d-367ddb355f09",
+        "position": 2,
+        "format": "CD",
+        "track": [
+         {
+          "id": "80bbfdf0-5bfe-4a39-92d1-47e3ed1c29dd",
+          "number": "7",
+          "title": "Bohemian Rhapsody",
+          "length": 314786
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "73647d8a-6a1c-4e71-a9d0-474d6ba5e88b",
+    "score": 100,
+    "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+    "title": "Bohemian Rhapsody",
+    "length": 329000,
+    "disambiguation": "live, 1985-05-15: Osaka-Jo Hall, Osaka, Japan",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "artist": {
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "sort-name": "Queen",
+       "disambiguation": "UK rock group",
+       "aliases": [
+        {
+         "sort-name": "Queen",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Queen",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "皇后乐队",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "皇后乐队",
+         "locale": "zh_Hans_CN",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "クイーン",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "クイーン",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "2018",
+    "releases": [
+     {
+      "id": "ece29507-8025-4bfe-b88f-aee92f5cb835",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Definitive Osaka 1985",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "ee99acce-62e2-4112-a927-b356c895e540",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Definitive Osaka 1985",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "2018",
+      "country": "JP",
+      "release-events": [
+       {
+        "date": "2018",
+        "area": {
+         "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+         "name": "Japan",
+         "sort-name": "Japan",
+         "iso-3166-1-codes": [
+          "JP"
+         ]
+        }
+       }
+      ],
+      "track-count": 30,
+      "media": [
+       {
+        "id": "52987ba6-98ed-3fa6-869d-29c7dc614cec",
+        "position": 2,
+        "format": "CD",
+        "track": [
+         {
+          "id": "c149da67-484f-4dd2-b33c-59d86ba3e3e4",
+          "number": "6",
+          "title": "Bohemian Rhapsody",
+          "length": 329000
+         }
+        ],
+        "track-count": 12,
+        "track-offset": 5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cdb01e2a-8dfe-4f66-91f5-4eb0d1aac885",
+    "score": 100,
+    "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+    "title": "Bohemian Rhapsody",
+    "length": 328933,
+    "disambiguation": "live, 1981-11-(24-25): Montreal Forum, Montreal, Canada",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "artist": {
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "sort-name": "Queen",
+       "disambiguation": "UK rock group",
+       "aliases": [
+        {
+         "sort-name": "Queen",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Queen",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "皇后乐队",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "皇后乐队",
+         "locale": "zh_Hans_CN",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "クイーン",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "クイーン",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "2007-10-26",
+    "releases": [
+     {
+      "id": "83075fb3-1e85-4fe5-ae33-2cb82c9a5e2a",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Rock Montreal",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e0d97e8d-dc9e-3f1b-91a4-ec7df83eecb1",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Rock Montreal",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "2007-10-29",
+      "country": "XE",
+      "release-events": [
+       {
+        "date": "2007-10-29",
+        "area": {
+         "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+         "name": "Europe",
+         "sort-name": "Europe",
+         "iso-3166-1-codes": [
+          "XE"
+         ]
+        }
+       }
+      ],
+      "track-count": 28,
+      "media": [
+       {
+        "id": "c13ad309-c447-3faf-855f-8279bac5b69d",
+        "position": 2,
+        "format": "CD",
+        "track": [
+         {
+          "id": "ef72b75e-ffd1-4190-bac6-187d98ed5f20",
+          "number": "9",
+          "title": "Bohemian Rhapsody",
+          "length": 328933
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 8
+       }
+      ]
+     },
+     {
+      "id": "a1b1166b-6c18-4837-bfa2-5961fd0f43cd",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Rock Montreal",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e0d97e8d-dc9e-3f1b-91a4-ec7df83eecb1",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Rock Montreal",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "2024-05-10",
+      "country": "JP",
+      "release-events": [
+       {
+        "date": "2024-05-10",
+        "area": {
+         "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+         "name": "Japan",
+         "sort-name": "Japan",
+         "iso-3166-1-codes": [
+          "JP"
+         ]
+        }
+       }
+      ],
+      "track-count": 28,
+      "media": [
+       {
+        "id": "9271b470-85e7-434e-b10b-8d8184b1c3bc",
+        "position": 2,
+        "format": "SHM-CD",
+        "track": [
+         {
+          "id": "f1dad155-4a1a-4982-90e1-ddd85dbf5a4f",
+          "number": "9",
+          "title": "Bohemian Rhapsody",
+          "length": 328000
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 8
+       }
+      ]
+     },
+     {
+      "id": "617880b5-7a23-4b45-8817-8d3e362ba4f2",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Queen Rock Montreal",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e0d97e8d-dc9e-3f1b-91a4-ec7df83eecb1",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Rock Montreal",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "",
+      "country": "CA",
+      "release-events": [
+       {
+        "date": "",
+        "area": {
+         "id": "71bbafaa-e825-3e15-8ca9-017dcad1748b",
+         "name": "Canada",
+         "sort-name": "Canada",
+         "iso-3166-1-codes": [
+          "CA"
+         ]
+        }
+       },
+       {
+        "date": "",
+        "area": {
+         "id": "489ce91b-6658-3307-9877-795b68554c98",
+         "name": "United States",
+         "sort-name": "United States",
+         "iso-3166-1-codes": [
+          "US"
+         ]
+        }
+       }
+      ],
+      "track-count": 28,
+      "media": [
+       {
+        "id": "52f21ab6-660a-4f38-8799-071be559734d",
+        "position": 2,
+        "format": "Digital Media",
+        "track": [
+         {
+          "id": "73a58379-a0b6-4e1d-8e15-716dc72a30b5",
+          "number": "9",
+          "title": "Bohemian Rhapsody",
+          "length": 328933
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 8
+       }
+      ]
+     },
+     {
+      "id": "1586bf99-c5dd-4b0b-9c1e-a94cf3925e52",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Queen Rock Montreal",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e0d97e8d-dc9e-3f1b-91a4-ec7df83eecb1",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Rock Montreal",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "2020-07-17",
+      "country": "XW",
+      "release-events": [
+       {
+        "date": "2020-07-17",
+        "area": {
+         "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+         "name": "[Worldwide]",
+         "sort-name": "[Worldwide]",
+         "iso-3166-1-codes": [
+          "XW"
+         ]
+        }
+       }
+      ],
+      "track-count": 28,
+      "media": [
+       {
+        "id": "a48330e3-20fd-3e1c-9c67-468839c576b5",
+        "position": 2,
+        "format": "Digital Media",
+        "track": [
+         {
+          "id": "8b25e401-f87a-46ff-8c3f-d130f9b05d9e",
+          "number": "9",
+          "title": "Bohemian Rhapsody",
+          "length": 328933
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 8
+       }
+      ]
+     },
+     {
+      "id": "ca4465a9-8cce-4be2-a252-26045893aef2",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Rock Montreal",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e0d97e8d-dc9e-3f1b-91a4-ec7df83eecb1",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Rock Montreal",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "2024",
+      "country": "XE",
+      "release-events": [
+       {
+        "date": "2024",
+        "area": {
+         "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+         "name": "Europe",
+         "sort-name": "Europe",
+         "iso-3166-1-codes": [
+          "XE"
+         ]
+        }
+       }
+      ],
+      "track-count": 28,
+      "media": [
+       {
+        "id": "d2d215b0-5e65-348d-a24f-253c65d66c59",
+        "position": 2,
+        "format": "CD",
+        "track": [
+         {
+          "id": "6b5d91de-c3f5-4b9e-980d-2f6b87dfd0e5",
+          "number": "9",
+          "title": "Bohemian Rhapsody",
+          "length": 329000
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 8
+       }
+      ]
+     },
+     {
+      "id": "2063b13d-bdc9-4d33-9fe9-7ee02bef4e80",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Rock Montreal",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e0d97e8d-dc9e-3f1b-91a4-ec7df83eecb1",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Rock Montreal",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "2007-10-31",
+      "country": "JP",
+      "release-events": [
+       {
+        "date": "2007-10-31",
+        "area": {
+         "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+         "name": "Japan",
+         "sort-name": "Japan",
+         "iso-3166-1-codes": [
+          "JP"
+         ]
+        }
+       }
+      ],
+      "track-count": 28,
+      "media": [
+       {
+        "id": "474b78b5-433f-3a08-aa93-d060e4e379bb",
+        "position": 2,
+        "format": "CD",
+        "track": [
+         {
+          "id": "c882a00b-98b9-4f5f-8004-61cea679e434",
+          "number": "9",
+          "title": "Bohemian Rhapsody",
+          "length": 328000
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 8
+       }
+      ]
+     },
+     {
+      "id": "a0ca3442-8185-416b-a31d-c67953ec1174",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Rock Montreal",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e0d97e8d-dc9e-3f1b-91a4-ec7df83eecb1",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Rock Montreal",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "2007",
+      "country": "AU",
+      "release-events": [
+       {
+        "date": "2007",
+        "area": {
+         "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+         "name": "Australia",
+         "sort-name": "Australia",
+         "iso-3166-1-codes": [
+          "AU"
+         ]
+        }
+       }
+      ],
+      "track-count": 28,
+      "media": [
+       {
+        "id": "7b6a06ef-2969-31de-a379-7aca5b61e5c4",
+        "position": 2,
+        "format": "CD",
+        "track": [
+         {
+          "id": "70f818a1-8502-44e3-81ae-752a322f9449",
+          "number": "9",
+          "title": "Bohemian Rhapsody",
+          "length": 329000
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 8
+       }
+      ]
+     },
+     {
+      "id": "d8bd3ef7-f0ff-4592-8be0-f18f15b40be2",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Rock Montreal",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e0d97e8d-dc9e-3f1b-91a4-ec7df83eecb1",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Rock Montreal",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "2020-02-04",
+      "country": "IT",
+      "release-events": [
+       {
+        "date": "2020-02-04",
+        "area": {
+         "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+         "name": "Italy",
+         "sort-name": "Italy",
+         "iso-3166-1-codes": [
+          "IT"
+         ]
+        }
+       }
+      ],
+      "track-count": 28,
+      "media": [
+       {
+        "id": "944d3f44-1c3d-3074-9fe6-55edfc0d4c54",
+        "position": 2,
+        "format": "CD",
+        "track": [
+         {
+          "id": "b22d5d5f-ed7e-4634-9fbe-9036f0636075",
+          "number": "9",
+          "title": "Bohemian Rhapsody",
+          "length": 328933
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 8
+       }
+      ]
+     },
+     {
+      "id": "7e6a49ee-9927-466c-bde2-0c4d802c24e2",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Rock Montreal",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e0d97e8d-dc9e-3f1b-91a4-ec7df83eecb1",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Rock Montreal",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "2007-10-26",
+      "country": "DE",
+      "release-events": [
+       {
+        "date": "2007-10-26",
+        "area": {
+         "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+         "name": "Germany",
+         "sort-name": "Germany",
+         "iso-3166-1-codes": [
+          "DE"
+         ]
+        }
+       },
+       {
+        "date": "2007-10-29",
+        "area": {
+         "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+         "name": "Europe",
+         "sort-name": "Europe",
+         "iso-3166-1-codes": [
+          "XE"
+         ]
+        }
+       }
+      ],
+      "track-count": 28,
+      "media": [
+       {
+        "id": "700f3c75-a790-3d75-adc0-436ff7bbac24",
+        "position": 2,
+        "format": "CD",
+        "track": [
+         {
+          "id": "7586dbf1-70da-34ed-987e-3e1692b4f973",
+          "number": "9",
+          "title": "Bohemian Rhapsody",
+          "length": 328933
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 8
+       }
+      ]
+     },
+     {
+      "id": "183922a5-a5fc-4b7e-b909-82231d3bd9e5",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 2,
+      "title": "Rock Montreal",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e0d97e8d-dc9e-3f1b-91a4-ec7df83eecb1",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Rock Montreal",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "2007-10-30",
+      "country": "US",
+      "release-events": [
+       {
+        "date": "2007-10-30",
+        "area": {
+         "id": "489ce91b-6658-3307-9877-795b68554c98",
+         "name": "United States",
+         "sort-name": "United States",
+         "iso-3166-1-codes": [
+          "US"
+         ]
+        }
+       }
+      ],
+      "track-count": 28,
+      "media": [
+       {
+        "id": "441caadb-c98e-315d-8720-a9da76a71dcf",
+        "position": 2,
+        "format": "CD",
+        "track": [
+         {
+          "id": "a6c28f17-3677-41af-a2cf-882bc7033fa1",
+          "number": "9",
+          "title": "Bohemian Rhapsody",
+          "length": 328933
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 8
+       }
+      ]
+     }
+    ],
+    "isrcs": [
+     "GBCEE0700025"
+    ],
+    "tags": [
+     {
+      "count": 5,
+      "name": "rock"
+     },
+     {
+      "count": 2,
+      "name": "classic rock"
+     },
+     {
+      "count": 1,
+      "name": "arena rock"
+     }
+    ]
+   },
+   {
+    "id": "ca78c946-7258-452a-ad3d-deab4524c178",
+    "score": 100,
+    "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+    "title": "Bohemian Rhapsody",
+    "length": 362000,
+    "disambiguation": "live, 1982-04-16: Hallenstadion, Zürich, Switzerland",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "artist": {
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "name": "Queen",
+       "sort-name": "Queen",
+       "disambiguation": "UK rock group",
+       "aliases": [
+        {
+         "sort-name": "Queen",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Queen",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "皇后乐队",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "皇后乐队",
+         "locale": "zh_Hans_CN",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "クイーン",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "クイーン",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "2009",
+    "releases": [
+     {
+      "id": "8d3f612c-cfab-47fe-912e-ec8de03c2268",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "edbf1ee2-3861-3d95-b971-8f243cbc7e54",
+      "count": 1,
+      "title": "Good Evening Zürich",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Queen",
+        "artist": {
+         "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+         "name": "Queen",
+         "sort-name": "Queen",
+         "disambiguation": "UK rock group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "47bea7b6-11ff-48e6-8817-4bc5dd1e7294",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Good Evening Zürich",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "track-count": 19,
+      "media": [
+       {
+        "id": "17cf8434-7cf8-3a2e-942e-0abca2301187",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "f9839f33-6b98-47a2-a709-bdbf0d359146",
+          "number": "11",
+          "title": "Bohemian Rhapsody",
+          "length": 362000
+         }
+        ],
+        "track-count": 19,
+        "track-offset": 10
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

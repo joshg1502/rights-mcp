@@ -124,3 +124,119 @@ class SplitSummary(Model):
 class CheckSplitsOutput(ToolOutput):
     issues: list[SplitIssue] = Field(default_factory=list)
     summary: SplitSummary | None = None
+
+
+# ---------------------------------------------------------------------------
+# MusicBrainz lookups
+# ---------------------------------------------------------------------------
+
+
+class ReleaseInfo(Model):
+    mbid: str
+    title: str
+    date: str | None = None
+    country: str | None = None
+    barcode: str | None = None
+    status: str | None = None
+
+
+class LinkedWork(Model):
+    mbid: str
+    title: str
+    iswcs: list[str] = Field(default_factory=list)
+
+
+class Recording(Model):
+    mbid: str
+    title: str
+    artist_credit: str
+    length_ms: int | None = None
+    first_release_date: str | None = None
+    disambiguation: str | None = None
+    isrcs: list[str] = Field(default_factory=list)
+    releases: list[ReleaseInfo] = Field(default_factory=list)
+    linked_works: list[LinkedWork] = Field(default_factory=list)
+    musicbrainz_url: str
+
+
+WriterRole = Literal["composer", "lyricist", "writer", "arranger", "other"]
+
+
+class Writer(Model):
+    name: str
+    role: WriterRole
+    musicbrainz_role: str = Field(
+        description="The MusicBrainz relationship type, e.g. 'librettist'."
+    )
+    artist_mbid: str
+
+
+class Publisher(Model):
+    name: str
+    label_mbid: str
+    current: bool = Field(description="False if MusicBrainz marks the publishing deal as ended.")
+
+
+class Work(Model):
+    mbid: str
+    title: str
+    iswcs: list[str] = Field(default_factory=list)
+    type: str | None = None
+    language: str | None = None
+    disambiguation: str | None = None
+    writers: list[Writer] = Field(default_factory=list)
+    publishers: list[Publisher] = Field(default_factory=list)
+    recording_count: int = 0
+    musicbrainz_url: str
+
+
+class WorkRecording(Model):
+    mbid: str
+    title: str
+    artist_credit: str
+    length_ms: int | None = None
+    isrcs: list[str] = Field(default_factory=list)
+    musicbrainz_url: str
+
+
+class WorkDetail(Work):
+    recordings: list[WorkRecording] = Field(
+        default_factory=list, description="Up to 25 recordings of the work (not ranked)."
+    )
+
+
+class SearchCandidate(Model):
+    score: int = Field(description="MusicBrainz relevance score, 0-100.")
+    mbid: str
+    title: str
+    artist_credit: str
+    length_ms: int | None = None
+    isrcs: list[str] = Field(default_factory=list)
+    first_release_date: str | None = None
+    disambiguation: str | None = None
+    musicbrainz_url: str
+
+
+class LookupOutput(ToolOutput):
+    found: bool = False
+    hint: str | None = None
+    sources: list[Source] = Field(default_factory=list)
+
+
+class LookupIsrcOutput(LookupOutput):
+    isrc: str | None = None
+    recordings: list[Recording] = Field(default_factory=list)
+
+
+class LookupIswcOutput(LookupOutput):
+    iswc: str | None = None
+    works: list[Work] = Field(default_factory=list)
+
+
+class GetWorkOutput(LookupOutput):
+    work: WorkDetail | None = None
+
+
+class SearchRecordingsOutput(LookupOutput):
+    query: str | None = Field(default=None, description="The Lucene query sent to MusicBrainz.")
+    candidates: list[SearchCandidate] = Field(default_factory=list)

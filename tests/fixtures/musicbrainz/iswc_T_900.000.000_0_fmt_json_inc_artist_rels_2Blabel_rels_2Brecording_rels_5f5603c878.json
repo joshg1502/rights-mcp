@@ -1,0 +1,8 @@
+{
+ "url": "https://musicbrainz.org/ws/2/iswc/T-900.000.000-0?fmt=json&inc=artist-rels%2Blabel-rels%2Brecording-rels",
+ "status": 404,
+ "body": {
+  "error": "Not Found",
+  "help": "For usage, please see: https://musicbrainz.org/development/mmd"
+ }
+}
