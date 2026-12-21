@@ -1,0 +1,68 @@
+{
+ "url": "https://musicbrainz.org/ws/2/isrc/USHR10421182?fmt=json&inc=artist-credits%2Breleases%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "recordings": [
+   {
+    "artist-credit": [
+     {
+      "name": "Queen",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "0383dadf-2a4e-4d10-a46a-e9e041da8eb3",
+       "country": "GB",
+       "disambiguation": "UK rock group",
+       "sort-name": "Queen",
+       "type": "Group",
+       "name": "Queen"
+      }
+     }
+    ],
+    "id": "46df10a2-e403-4aca-bb56-3ee8f596a4b3",
+    "title": "Under Pressure (live)",
+    "disambiguation": "",
+    "first-release-date": "2004-08-17",
+    "relations": [
+     {
+      "begin": "1982-06-05",
+      "attributes": [
+       "live"
+      ],
+      "ended": true,
+      "end": "1982-06-05",
+      "attribute-values": {},
+      "work": {
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+       "iswcs": [
+        "T-010.475.727-8",
+        "T-011.226.466-0"
+       ],
+       "type": "Song",
+       "language": "eng",
+       "id": "4e6a04c3-6897-391d-8e8c-1da7a6dce1ca",
+       "attributes": [],
+       "languages": [
+        "eng"
+       ],
+       "disambiguation": "",
+       "title": "Under Pressure"
+      },
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+      "direction": "forward",
+      "attribute-ids": {
+       "live": "70007db6-a8bc-46d7-a770-80e6a0bb551a"
+      },
+      "source-credit": "",
+      "target-credit": "",
+      "type": "performance",
+      "target-type": "work"
+     }
+    ],
+    "length": 219080,
+    "video": false
+   }
+  ],
+  "isrc": "USHR10421182"
+ }
+}

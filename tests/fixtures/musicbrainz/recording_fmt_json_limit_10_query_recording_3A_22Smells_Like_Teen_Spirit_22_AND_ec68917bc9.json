@@ -1,0 +1,1026 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording?fmt=json&limit=10&query=recording%3A%22Smells+Like+Teen+Spirit%22+AND+artist%3A%22Nirvana%22",
+ "status": 200,
+ "body": {
+  "created": "2026-12-21T17:15:29.600Z",
+  "count": 490,
+  "offset": 0,
+  "recordings": [
+   {
+    "id": "a8242652-c086-43b4-8971-5f8d68ae273b",
+    "score": 100,
+    "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+    "title": "Smells Like Teen Spirit",
+    "length": 275106,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Nirvana",
+      "artist": {
+       "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+       "name": "Nirvana",
+       "sort-name": "Nirvana",
+       "disambiguation": "1980s–1990s US grunge band",
+       "aliases": [
+        {
+         "sort-name": "ニルヴァーナ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "ニルヴァーナ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Nirvana",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana US",
+         "name": "Nirvana US",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "releases": [
+     {
+      "id": "93e176bb-4fab-4dc8-8204-79183244dc3b",
+      "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+      "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+      "count": 1,
+      "title": "The Sounds Alive Promotion Sampler",
+      "status": "Promotion",
+      "artist-credit": [
+       {
+        "name": "Various Artists",
+        "artist": {
+         "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+         "name": "Various Artists",
+         "sort-name": "Various Artists",
+         "disambiguation": "add compilations to this artist"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "b818e186-d454-467d-b588-257f59f74597",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "The Sounds Alive Promotion Sampler",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "track-count": 10,
+      "media": [
+       {
+        "id": "44fe0adf-319f-3844-a8bb-d5278a7cb2a2",
+        "position": 1,
+        "track": [
+         {
+          "id": "35bb374d-efbb-3f96-ae6a-031675d23c20",
+          "number": "9",
+          "title": "Smells Like Teen Spirit",
+          "length": 275106
+         }
+        ],
+        "track-count": 10,
+        "track-offset": 8
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "d793dbd7-79a4-49e2-aeed-665bf5dba319",
+    "score": 100,
+    "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+    "title": "Smells Like Teen Spirit",
+    "length": 354493,
+    "disambiguation": "live, 1992-08-30: Reading Festival, Reading, UK",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Nirvana",
+      "artist": {
+       "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+       "name": "Nirvana",
+       "sort-name": "Nirvana",
+       "disambiguation": "1980s–1990s US grunge band",
+       "aliases": [
+        {
+         "sort-name": "ニルヴァーナ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "ニルヴァーナ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Nirvana",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana US",
+         "name": "Nirvana US",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "1994",
+    "releases": [
+     {
+      "id": "1d3394cf-88ea-46c9-a2d3-787b5ee27df8",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+      "count": 6,
+      "title": "Into the Black",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Nirvana",
+        "artist": {
+         "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+         "name": "Nirvana",
+         "sort-name": "Nirvana",
+         "disambiguation": "1980s–1990s US grunge band"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "69d1608c-76a6-3575-ac5d-df2810ee872c",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Into the Black",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "track-count": 116,
+      "media": [
+       {
+        "id": "bd08e526-f27d-33a4-b5a0-a32f653bb3e7",
+        "position": 4,
+        "format": "CD",
+        "track": [
+         {
+          "id": "717972de-a74f-31a3-886d-bba281f5d607",
+          "number": "9",
+          "title": "Smells Like Teen Spirit",
+          "length": 354493
+         }
+        ],
+        "track-count": 18,
+        "track-offset": 8
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "dd6ee7b2-719e-4b41-8cdf-4b9fa13bd5dd",
+    "score": 100,
+    "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+    "title": "Smells Like Teen Spirit",
+    "length": 291000,
+    "disambiguation": "live, 1992-08-30: Reading Festival, Reading, UK",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Nirvana",
+      "artist": {
+       "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+       "name": "Nirvana",
+       "sort-name": "Nirvana",
+       "disambiguation": "1980s–1990s US grunge band",
+       "aliases": [
+        {
+         "sort-name": "ニルヴァーナ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "ニルヴァーナ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Nirvana",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana US",
+         "name": "Nirvana US",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "1994",
+    "releases": [
+     {
+      "id": "1d3394cf-88ea-46c9-a2d3-787b5ee27df8",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+      "count": 6,
+      "title": "Into the Black",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Nirvana",
+        "artist": {
+         "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+         "name": "Nirvana",
+         "sort-name": "Nirvana",
+         "disambiguation": "1980s–1990s US grunge band"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "69d1608c-76a6-3575-ac5d-df2810ee872c",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Into the Black",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "track-count": 116,
+      "media": [
+       {
+        "id": "bd08e526-f27d-33a4-b5a0-a32f653bb3e7",
+        "position": 4,
+        "format": "CD",
+        "track": [
+         {
+          "id": "beb97665-c7a4-32ec-960b-126138cfd608",
+          "number": "17",
+          "title": "Smells Like Teen Spirit",
+          "length": 291000
+         }
+        ],
+        "track-count": 18,
+        "track-offset": 16
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "c795bf1e-77d8-4e5a-8244-44e850d08b17",
+    "score": 100,
+    "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+    "title": "Smells Like Teen Spirit",
+    "length": 283666,
+    "disambiguation": "live, 1991-11-19: Il Castello, Rome, Italy",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Nirvana",
+      "artist": {
+       "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+       "name": "Nirvana",
+       "sort-name": "Nirvana",
+       "disambiguation": "1980s–1990s US grunge band",
+       "aliases": [
+        {
+         "sort-name": "ニルヴァーナ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "ニルヴァーナ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Nirvana",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana US",
+         "name": "Nirvana US",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "releases": [
+     {
+      "id": "4405eb44-da49-40cf-84a2-bddd9dc6c1fc",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+      "count": 1,
+      "title": "1991-11-19: Il Castello, Rome, Italy",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Nirvana",
+        "artist": {
+         "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+         "name": "Nirvana",
+         "sort-name": "Nirvana",
+         "disambiguation": "1980s–1990s US grunge band"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "4976dea1-fee5-375b-8915-dee28747a783",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "1991-11-19: Il Castello, Rome, Italy",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "track-count": 18,
+      "media": [
+       {
+        "id": "ee338096-1032-34bd-bc2a-eff7175ab895",
+        "position": 1,
+        "track": [
+         {
+          "id": "fe8304e7-d82b-3912-b84e-7dfb83e833f2",
+          "number": "5",
+          "title": "Smells Like Teen Spirit",
+          "length": 283666
+         }
+        ],
+        "track-count": 18,
+        "track-offset": 4
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "7d06089a-836a-464e-a659-f5c6079bf6d6",
+    "score": 100,
+    "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+    "title": "Smells Like Teen Spirit",
+    "length": 275000,
+    "disambiguation": "live, 1994-01-08: Seattle Center Arena, Seattle, WA, USA",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Nirvana",
+      "artist": {
+       "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+       "name": "Nirvana",
+       "sort-name": "Nirvana",
+       "disambiguation": "1980s–1990s US grunge band",
+       "aliases": [
+        {
+         "sort-name": "ニルヴァーナ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "ニルヴァーナ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Nirvana",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana US",
+         "name": "Nirvana US",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "releases": [
+     {
+      "id": "5a32e26d-518e-4014-9f45-01c5337bc064",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+      "count": 1,
+      "title": "1994-01-08: Seattle Center Arena, Seattle, WA, USA",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Nirvana",
+        "artist": {
+         "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+         "name": "Nirvana",
+         "sort-name": "Nirvana",
+         "disambiguation": "1980s–1990s US grunge band"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "1330a023-ff72-392c-aa0d-9f09a8aa22c2",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "1994-01-08: Seattle Center Arena, Seattle, WA, USA",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "track-count": 27,
+      "media": [
+       {
+        "id": "67fa1775-69eb-328c-892e-4e0782c40c4b",
+        "position": 1,
+        "track": [
+         {
+          "id": "b53f55ed-385f-3efb-b358-d3520d857a60",
+          "number": "7",
+          "title": "Smells Like Teen Spirit",
+          "length": 275000
+         }
+        ],
+        "track-count": 27,
+        "track-offset": 6
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "18eb6a99-3511-4efe-9e41-f18362322322",
+    "score": 100,
+    "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+    "title": "Smells Like Teen Spirit",
+    "disambiguation": "live, 1993-12-29: San Diego Sports Arena, San Diego, CA, USA",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Nirvana",
+      "artist": {
+       "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+       "name": "Nirvana",
+       "sort-name": "Nirvana",
+       "disambiguation": "1980s–1990s US grunge band",
+       "aliases": [
+        {
+         "sort-name": "ニルヴァーナ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "ニルヴァーナ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Nirvana",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana US",
+         "name": "Nirvana US",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "releases": [
+     {
+      "id": "51afb0d5-5255-41a6-88d1-b1659f89ff3a",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+      "count": 1,
+      "title": "1993-12-29: San Diego Sports Arena, San Diego, CA, USA",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Nirvana",
+        "artist": {
+         "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+         "name": "Nirvana",
+         "sort-name": "Nirvana",
+         "disambiguation": "1980s–1990s US grunge band"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "d060a313-a0eb-3b5e-8a22-dcd91d581c73",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "1993-12-29: San Diego Sports Arena, San Diego, CA, USA",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "track-count": 24,
+      "media": [
+       {
+        "id": "4f6c4d90-d8dd-3f3a-8fa3-18b4b6d32202",
+        "position": 1,
+        "track": [
+         {
+          "id": "3104e66a-032f-38a1-b877-0b9ec187ca76",
+          "number": "6",
+          "title": "Smells Like Teen Spirit"
+         }
+        ],
+        "track-count": 24,
+        "track-offset": 5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "685c5472-a964-4f86-ac96-1917cfadee75",
+    "score": 100,
+    "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+    "title": "Smells Like Teen Spirit",
+    "disambiguation": "live, 1992-01-02: Salem Armory, Salem, OR, USA",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Nirvana",
+      "artist": {
+       "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+       "name": "Nirvana",
+       "sort-name": "Nirvana",
+       "disambiguation": "1980s–1990s US grunge band",
+       "aliases": [
+        {
+         "sort-name": "ニルヴァーナ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "ニルヴァーナ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Nirvana",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana US",
+         "name": "Nirvana US",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "releases": [
+     {
+      "id": "d123e85d-2132-418f-b8a1-564a65e32325",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+      "count": 1,
+      "title": "1992-01-02: Salem Armory, Salem, OR, USA",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Nirvana",
+        "artist": {
+         "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+         "name": "Nirvana",
+         "sort-name": "Nirvana",
+         "disambiguation": "1980s–1990s US grunge band"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "65280de0-2753-3441-a479-1458aaa7f751",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "1992-01-02: Salem Armory, Salem, OR, USA",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "track-count": 10,
+      "media": [
+       {
+        "id": "90ed530a-4f93-3b49-9abd-9acc6b0b7b30",
+        "position": 1,
+        "track": [
+         {
+          "id": "fce693ed-502f-3aed-bd91-cc000b466d2b",
+          "number": "3",
+          "title": "Smells Like Teen Spirit"
+         }
+        ],
+        "track-count": 10,
+        "track-offset": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "22461071-f3df-4f19-a1da-b4b60f10dc76",
+    "score": 100,
+    "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+    "title": "Smells Like Teen Spirit",
+    "length": 275000,
+    "disambiguation": "live, 1994-02-21: Palasport, Modena, Italy",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Nirvana",
+      "artist": {
+       "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+       "name": "Nirvana",
+       "sort-name": "Nirvana",
+       "disambiguation": "1980s–1990s US grunge band",
+       "aliases": [
+        {
+         "sort-name": "ニルヴァーナ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "ニルヴァーナ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Nirvana",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana US",
+         "name": "Nirvana US",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "releases": [
+     {
+      "id": "15da9f6e-35a4-4f69-98c9-7a51927bf6e5",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+      "count": 1,
+      "title": "1994-02-21: Palasport, Modena, Italy",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Nirvana",
+        "artist": {
+         "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+         "name": "Nirvana",
+         "sort-name": "Nirvana",
+         "disambiguation": "1980s–1990s US grunge band"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "727c5f45-102f-3618-8e2d-a4f780e51b62",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "1994-02-21: Palasport, Modena, Italy",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "track-count": 24,
+      "media": [
+       {
+        "id": "f52d98b5-0224-3859-a9a4-9d505497a026",
+        "position": 1,
+        "track": [
+         {
+          "id": "cedd2014-6592-3f16-bfd3-6f342092abff",
+          "number": "6",
+          "title": "Smells Like Teen Spirit",
+          "length": 275000
+         }
+        ],
+        "track-count": 24,
+        "track-offset": 5
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "1ff33279-cac0-480d-8dfa-55a8446cffeb",
+    "score": 100,
+    "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+    "title": "Smells Like Teen Spirit",
+    "disambiguation": "live, 1993-11-13: Bender Arena, American University, Washington, DC, USA",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Nirvana",
+      "artist": {
+       "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+       "name": "Nirvana",
+       "sort-name": "Nirvana",
+       "disambiguation": "1980s–1990s US grunge band",
+       "aliases": [
+        {
+         "sort-name": "ニルヴァーナ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "ニルヴァーナ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Nirvana",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana US",
+         "name": "Nirvana US",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "releases": [
+     {
+      "id": "45928bc0-1a6c-4f62-a02c-57ded27a656e",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+      "count": 1,
+      "title": "1993-11-13: Bender Arena, American University, Washington, DC, USA",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Nirvana",
+        "artist": {
+         "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+         "name": "Nirvana",
+         "sort-name": "Nirvana",
+         "disambiguation": "1980s–1990s US grunge band"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "8358bdeb-2ff4-3134-8cfa-7efa1b4d34cf",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "1993-11-13: Bender Arena, American University, Washington, DC, USA",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "track-count": 25,
+      "media": [
+       {
+        "id": "59352f58-a259-307e-88a6-7f4e88b09a0e",
+        "position": 1,
+        "track": [
+         {
+          "id": "c0b70e3a-fbbb-36fb-b209-b28fb420255b",
+          "number": "18",
+          "title": "Smells Like Teen Spirit"
+         }
+        ],
+        "track-count": 25,
+        "track-offset": 17
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fa588503-1324-425f-bbf8-ed0839620607",
+    "score": 100,
+    "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+    "title": "Smells Like Teen Spirit",
+    "disambiguation": "live, 1991-10-27: The Palace, Hollywood, Los Angeles, CA, USA",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Nirvana",
+      "artist": {
+       "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+       "name": "Nirvana",
+       "sort-name": "Nirvana",
+       "disambiguation": "1980s–1990s US grunge band",
+       "aliases": [
+        {
+         "sort-name": "ニルヴァーナ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "ニルヴァーナ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "Nirvana",
+         "locale": "en",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Nirvana US",
+         "name": "Nirvana US",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "releases": [
+     {
+      "id": "d246c55f-aaa4-48aa-b212-3b951ed2820f",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+      "count": 1,
+      "title": "1991-10-27: The Palace, Hollywood, Los Angeles, CA, USA",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "Nirvana",
+        "artist": {
+         "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+         "name": "Nirvana",
+         "sort-name": "Nirvana",
+         "disambiguation": "1980s–1990s US grunge band"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "2c1c88e0-8fe1-3113-aa45-47b849162668",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "1991-10-27: The Palace, Hollywood, Los Angeles CA, USA",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "track-count": 19,
+      "media": [
+       {
+        "id": "9b2a407d-411a-36d0-bd16-5edd5ba473d3",
+        "position": 1,
+        "track": [
+         {
+          "id": "b2f65fbc-e404-38a9-859b-ccd95c7d9c95",
+          "number": "5",
+          "title": "Smells Like Teen Spirit"
+         }
+        ],
+        "track-count": 19,
+        "track-offset": 4
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

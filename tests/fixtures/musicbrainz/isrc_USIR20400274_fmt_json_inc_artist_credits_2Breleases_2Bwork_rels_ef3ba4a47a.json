@@ -4,56 +4,56 @@
  "body": {
   "recordings": [
    {
+    "first-release-date": "2003-09-29",
     "title": "Mr. Brightside",
+    "video": false,
     "disambiguation": "",
+    "relations": [
+     {
+      "work": {
+       "language": "eng",
+       "type": "Song",
+       "attributes": [],
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+       "id": "6f2e8ed5-9f20-3a34-93d6-cd61e38b7d07",
+       "languages": [
+        "eng"
+       ],
+       "title": "Mr. Brightside",
+       "iswcs": [],
+       "disambiguation": ""
+      },
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "begin": null,
+      "target-type": "work",
+      "type": "performance",
+      "attributes": [],
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0"
+     }
+    ],
+    "length": 223000,
     "artist-credit": [
      {
       "artist": {
-       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
-       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "sort-name": "Killers, The",
        "country": "US",
        "disambiguation": "American rock band",
-       "sort-name": "Killers, The",
-       "type": "Group",
-       "name": "The Killers"
+       "name": "The Killers",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "95e1ead9-4d31-4808-a7ac-32c3614c116b",
+       "type": "Group"
       },
       "joinphrase": "",
       "name": "The Killers"
      }
     ],
-    "id": "560062d0-e122-46be-9d89-0f3b44077fdf",
-    "relations": [
-     {
-      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
-      "source-credit": "",
-      "direction": "forward",
-      "attribute-ids": {},
-      "target-credit": "",
-      "target-type": "work",
-      "type": "performance",
-      "begin": null,
-      "ended": false,
-      "attributes": [],
-      "attribute-values": {},
-      "end": null,
-      "work": {
-       "disambiguation": "",
-       "title": "Mr. Brightside",
-       "attributes": [],
-       "id": "6f2e8ed5-9f20-3a34-93d6-cd61e38b7d07",
-       "languages": [
-        "eng"
-       ],
-       "type": "Song",
-       "language": "eng",
-       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
-       "iswcs": []
-      }
-     }
-    ],
-    "length": 223000,
-    "video": false,
-    "first-release-date": "2003-09-29"
+    "id": "560062d0-e122-46be-9d89-0f3b44077fdf"
    }
   ],
   "isrc": "USIR20400274"

@@ -6,8 +6,9 @@ Run once, politely, from the repo root:
     DISCOGS_TOKEN=... uv run python scripts/record_fixtures.py --discogs
 
 Requests go through the normal rights-mcp client, so they are rate limited to
-1 per second and carry the proper User-Agent. The cache is disabled so every
-response is fetched fresh. Each response is saved as
+1 per second and carry the proper User-Agent. Responses are also kept in a
+gitignored cache (.fixture-cache/), so an interrupted run resumes where it stopped;
+pass --fresh to clear it first. Each response is saved as
 ``tests/fixtures/<service>/<slug>.json`` containing ``{"url", "status", "body"}``.
 The Discogs token is never written to disk.
 """
@@ -20,6 +21,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import sys
 from pathlib import Path
 from typing import Any
@@ -30,7 +32,9 @@ ROOT = Path(__file__).resolve().parent.parent
 FIXTURES = ROOT / "tests" / "fixtures"
 sys.path.insert(0, str(ROOT / "src"))
 
-os.environ["RIGHTS_MCP_NO_CACHE"] = "1"
+CACHE_DIR = ROOT / ".fixture-cache"
+os.environ["RIGHTS_MCP_CACHE_DIR"] = str(CACHE_DIR)
+os.environ.pop("RIGHTS_MCP_NO_CACHE", None)
 
 from rights_mcp.clients.http import NotFoundError, UpstreamError  # noqa: E402
 from rights_mcp.clients.musicbrainz import MusicBrainzClient  # noqa: E402
@@ -57,7 +61,7 @@ def install_recorder(service_hosts: dict[str, str]) -> None:
         response = await original(self, url, **kwargs)
         url_text = str(url)
         for host, service in service_hosts.items():
-            if host in url_text:
+            if host in url_text and response.status_code not in (429, 503):
                 directory = FIXTURES / service
                 directory.mkdir(parents=True, exist_ok=True)
                 try:
@@ -73,9 +77,12 @@ def install_recorder(service_hosts: dict[str, str]) -> None:
     httpx.AsyncClient.get = recording_get  # type: ignore[method-assign]
 
 
-async def record_musicbrainz() -> None:
+async def record_musicbrainz(example_only: bool = False) -> None:
     mb = MusicBrainzClient.from_settings(load_settings())
     calls: list[Any] = []
+    if example_only:
+        await record_example(mb)
+        return
     calls += [mb.lookup_isrc(i) for i in ISRCS]
     calls += [mb.lookup_iswc(i) for i in ISWCS]
     calls += [mb.get_work(w) for w in WORKS]
@@ -87,11 +94,14 @@ async def record_musicbrainz() -> None:
             pass
         except UpstreamError as exc:
             print(f"  ! {exc}")
-    try:
-        from rights_mcp.reconcile import record_example_fixtures
-    except ImportError:
-        return
-    await record_example_fixtures(mb, ROOT / "examples" / "messy_catalogue.csv")
+    await record_example(mb)
+
+
+async def record_example(mb: MusicBrainzClient) -> None:
+    from rights_mcp.reconcile import record_example_fixtures
+
+    example = ROOT / "examples" / "messy_catalogue.csv"
+    await record_example_fixtures(mb, example.read_text(encoding="utf-8-sig"))
 
 
 async def record_discogs() -> None:
@@ -109,11 +119,17 @@ async def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--discogs", action="store_true", help="also record Discogs fixtures")
     parser.add_argument("--no-musicbrainz", action="store_true")
+    parser.add_argument(
+        "--example-only", action="store_true", help="only re-record examples/messy_catalogue.csv"
+    )
+    parser.add_argument("--fresh", action="store_true", help="clear the resume cache first")
     args = parser.parse_args()
+    if args.fresh and CACHE_DIR.exists():
+        shutil.rmtree(CACHE_DIR)
     install_recorder({"musicbrainz.org": "musicbrainz", "api.discogs.com": "discogs"})
     if not args.no_musicbrainz:
         print("Recording MusicBrainz fixtures (1 request per second)...")
-        await record_musicbrainz()
+        await record_musicbrainz(args.example_only)
     if args.discogs:
         print("Recording Discogs fixtures...")
         await record_discogs()

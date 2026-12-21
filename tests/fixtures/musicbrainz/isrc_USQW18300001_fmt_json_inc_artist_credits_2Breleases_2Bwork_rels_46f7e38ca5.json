@@ -1,0 +1,117 @@
+{
+ "url": "https://musicbrainz.org/ws/2/isrc/USQW18300001?fmt=json&inc=artist-credits%2Breleases%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "isrc": "USQW18300001",
+  "recordings": [
+   {
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "id": "f1106b17-dcbb-45f6-b938-199ccfab50cc",
+       "country": "GB",
+       "sort-name": "New Order",
+       "disambiguation": "UK synth pop band",
+       "name": "New Order"
+      },
+      "joinphrase": "",
+      "name": "New Order"
+     }
+    ],
+    "length": 376894,
+    "title": "Blue Monday",
+    "relations": [
+     {
+      "end": null,
+      "ended": false,
+      "direction": "forward",
+      "begin": null,
+      "attribute-values": {},
+      "target-credit": "",
+      "target-type": "work",
+      "attributes": [],
+      "type": "performance",
+      "source-credit": "",
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+      "attribute-ids": {},
+      "work": {
+       "languages": [
+        "eng"
+       ],
+       "title": "Blue Monday",
+       "type": "Song",
+       "id": "b79af082-dda7-3fa6-b345-a3f35b7e2a38",
+       "language": "eng",
+       "iswcs": [
+        "T-010.480.981-5"
+       ],
+       "disambiguation": "",
+       "attributes": [],
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+      }
+     }
+    ],
+    "disambiguation": "",
+    "id": "b092647c-20c7-4188-9034-719891a3bd40",
+    "first-release-date": "2009",
+    "video": false
+   },
+   {
+    "first-release-date": "1983-03-07",
+    "id": "9aa2be7b-8fb0-4187-bce4-9bb4e84815fc",
+    "disambiguation": "original 12″ version",
+    "video": false,
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "UK synth pop band",
+       "name": "New Order",
+       "id": "f1106b17-dcbb-45f6-b938-199ccfab50cc",
+       "country": "GB",
+       "sort-name": "New Order",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+      },
+      "name": "New Order",
+      "joinphrase": ""
+     }
+    ],
+    "relations": [
+     {
+      "attribute-ids": {},
+      "work": {
+       "title": "Blue Monday",
+       "type": "Song",
+       "languages": [
+        "eng"
+       ],
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+       "id": "b79af082-dda7-3fa6-b345-a3f35b7e2a38",
+       "iswcs": [
+        "T-010.480.981-5"
+       ],
+       "language": "eng",
+       "disambiguation": "",
+       "attributes": []
+      },
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+      "source-credit": "",
+      "type": "performance",
+      "attributes": [],
+      "target-type": "work",
+      "target-credit": "",
+      "begin": null,
+      "attribute-values": {},
+      "direction": "forward",
+      "ended": false,
+      "end": null
+     }
+    ],
+    "title": "Blue Monday",
+    "length": 448600
+   }
+  ]
+ }
+}

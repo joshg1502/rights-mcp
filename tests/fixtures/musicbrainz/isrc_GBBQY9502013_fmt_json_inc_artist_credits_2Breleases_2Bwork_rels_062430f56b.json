@@ -1,0 +1,86 @@
+{
+ "url": "https://musicbrainz.org/ws/2/isrc/GBBQY9502013?fmt=json&inc=artist-credits%2Breleases%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "isrc": "GBBQY9502013",
+  "recordings": [
+   {
+    "id": "2020927d-ceae-4ec3-9910-e146263c7dac",
+    "relations": [],
+    "length": 258000,
+    "video": false,
+    "disambiguation": "",
+    "title": "Wonderwall",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Oasis",
+      "artist": {
+       "disambiguation": "Noel & Liam Gallagher",
+       "sort-name": "Oasis",
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "39ab1aed-75e0-4140-bd47-540276886b60",
+       "country": "GB",
+       "name": "Oasis"
+      }
+     }
+    ]
+   },
+   {
+    "first-release-date": "1995-10-02",
+    "id": "580f4553-e29a-4d19-989c-1b097b76de48",
+    "relations": [
+     {
+      "attributes": [],
+      "end": null,
+      "target-type": "work",
+      "work": {
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+       "language": "eng",
+       "id": "2cee279c-9c03-3f50-8924-3326d3092ec8",
+       "attributes": [],
+       "iswcs": [
+        "T-011.496.029-0"
+       ],
+       "title": "Wonderwall",
+       "type": "Song",
+       "disambiguation": "",
+       "languages": [
+        "eng"
+       ]
+      },
+      "attribute-ids": {},
+      "begin": null,
+      "source-credit": "",
+      "type": "performance",
+      "target-credit": "",
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+      "attribute-values": {},
+      "direction": "forward",
+      "ended": false
+     }
+    ],
+    "length": 259000,
+    "video": false,
+    "artist-credit": [
+     {
+      "name": "Oasis",
+      "artist": {
+       "disambiguation": "Noel & Liam Gallagher",
+       "type": "Group",
+       "sort-name": "Oasis",
+       "name": "Oasis",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "country": "GB",
+       "id": "39ab1aed-75e0-4140-bd47-540276886b60"
+      },
+      "joinphrase": ""
+     }
+    ],
+    "disambiguation": "",
+    "title": "Wonderwall"
+   }
+  ]
+ }
+}

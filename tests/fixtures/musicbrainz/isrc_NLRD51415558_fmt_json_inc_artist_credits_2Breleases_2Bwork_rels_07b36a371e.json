@@ -1,0 +1,65 @@
+{
+ "url": "https://musicbrainz.org/ws/2/isrc/NLRD51415558?fmt=json&inc=artist-credits%2Breleases%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "recordings": [
+   {
+    "artist-credit": [
+     {
+      "name": "Eagles",
+      "joinphrase": "",
+      "artist": {
+       "id": "f46bd570-5768-462e-b84c-c7c993bbf47e",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "name": "Eagles",
+       "country": "US",
+       "disambiguation": "US country rock band",
+       "sort-name": "Eagles"
+      }
+     }
+    ],
+    "id": "da9f10bc-53f0-4108-a0b5-0171707aa87e",
+    "disambiguation": "",
+    "title": "Hotel California",
+    "first-release-date": "2017-11-04",
+    "video": false,
+    "relations": [
+     {
+      "work": {
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+       "iswcs": [
+        "T-070.076.790-3",
+        "T-900.316.249-0",
+        "T-900.316.251-4"
+       ],
+       "type": "Song",
+       "language": "eng",
+       "attributes": [],
+       "id": "22457dc0-ecbf-38f5-9056-11c858530a50",
+       "languages": [
+        "eng"
+       ],
+       "disambiguation": "",
+       "title": "Hotel California"
+      },
+      "attribute-values": {},
+      "end": null,
+      "ended": false,
+      "attributes": [],
+      "begin": null,
+      "target-type": "work",
+      "type": "performance",
+      "target-credit": "",
+      "source-credit": "",
+      "attribute-ids": {},
+      "direction": "forward",
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0"
+     }
+    ],
+    "length": 403600
+   }
+  ],
+  "isrc": "NLRD51415558"
+ }
+}

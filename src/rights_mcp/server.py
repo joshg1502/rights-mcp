@@ -6,13 +6,17 @@ Tool functions here are thin wrappers. Domain logic lives in ``identifiers``,
 
 from __future__ import annotations
 
+import asyncio
+import csv
 from pathlib import Path
 from typing import Annotated, Literal
 
 from fastmcp import FastMCP
+from fastmcp.dependencies import CurrentContext
+from fastmcp.server.context import Context
 from pydantic import Field
 
-from rights_mcp import __version__, identifiers, splits
+from rights_mcp import __version__, identifiers, reconcile, splits
 from rights_mcp.clients.http import NotFoundError, UpstreamError
 from rights_mcp.clients.musicbrainz import MusicBrainzClient
 from rights_mcp.config import load_settings
@@ -23,6 +27,8 @@ from rights_mcp.models import (
     IdentifierResult,
     LookupIsrcOutput,
     LookupIswcOutput,
+    ReconciledRow,
+    ReconcileOutput,
     SearchRecordingsOutput,
     SplitRow,
     ValidateIdentifiersOutput,
@@ -310,6 +316,120 @@ async def search_recordings(
     hint = None if candidates else "No recordings matched. Try a shorter title or no artist."
     return SearchRecordingsOutput(
         found=bool(candidates), hint=hint, query=query, candidates=candidates, sources=sources
+    )
+
+
+# ---------------------------------------------------------------------------
+# reconcile_catalogue
+# ---------------------------------------------------------------------------
+
+MAX_ROWS_HARD_CAP = 1000
+
+
+def _load_catalogue_file(path_text: str) -> tuple[Path, str] | ErrorInfo:
+    path = Path(path_text).expanduser().resolve()
+    text = _read_text_file(str(path))
+    return text if isinstance(text, ErrorInfo) else (path, text)
+
+
+def _write_report_safely(
+    csv_path: Path | None,
+    fallback_dir: Path,
+    catalogue: reconcile.Catalogue,
+    run_rows: list[ReconciledRow],
+) -> Path:
+    """Write next to the input if possible, otherwise into the cache directory."""
+    target = reconcile.report_path_for(csv_path, fallback_dir)
+    try:
+        reconcile.write_report(target, catalogue, run_rows)
+    except OSError:
+        target = reconcile.report_path_for(None, fallback_dir)
+        reconcile.write_report(target, catalogue, run_rows)
+    return target
+
+
+@mcp.tool(annotations={"readOnlyHint": False, "destructiveHint": False, "openWorldHint": True})
+async def reconcile_catalogue(
+    csv_path: Annotated[
+        str | None, Field(description="Path to a local catalogue CSV. Give this or csv_text.")
+    ] = None,
+    csv_text: Annotated[
+        str | None, Field(description="The catalogue CSV contents as text.")
+    ] = None,
+    column_map: Annotated[
+        dict[str, str] | None,
+        Field(
+            description=(
+                "Optional overrides from field (isrc, title, artist, iswc, duration, upc) to the "
+                'CSV header, e.g. {"title": "Track", "isrc": "ISRC Code"}. Usually not needed.'
+            )
+        ),
+    ] = None,
+    max_rows: Annotated[
+        int,
+        Field(ge=1, le=MAX_ROWS_HARD_CAP, description="Rows to process (default 200, max 1000)."),
+    ] = 200,
+    ctx: Context = CurrentContext(),
+) -> ReconcileOutput:
+    """Check a whole catalogue CSV of recordings against MusicBrainz and report discrepancies.
+
+    Detects common headers (ISRC; title/track title/song; artist/main artist; ISWC;
+    duration/length/time; UPC/barcode). For each row it validates the identifiers, looks
+    the recording up by ISRC (or, without a valid ISRC, by title and artist, accepting only
+    a confident match), then flags title, artist and duration (> 3 s) mismatches, ISWCs
+    missing from the CSV (with a suggested fill), conflicting ISWCs, and ISRCs MusicBrainz
+    attaches to several recordings. Each row gets a status: matched,
+    matched_with_discrepancies, ambiguous, not_found, invalid_input or lookup_failed.
+    Writes a report CSV (original columns plus results) next to the input, or to the cache
+    folder for csv_text. Never modifies the input file. Requests run one at a time at
+    1 per second, so allow about a second per uncached row; results are cached for 7 days.
+    'not_found' means MusicBrainz has no confident match, not that the row is wrong.
+    """
+    if (csv_path is None) == (csv_text is None):
+        return ReconcileOutput(
+            error=ErrorInfo(
+                code="invalid_input", message="Give exactly one of csv_path or csv_text."
+            )
+        )
+    settings = load_settings()
+    source_path: Path | None = None
+    if csv_path is not None:
+        loaded = _load_catalogue_file(csv_path)
+        if isinstance(loaded, ErrorInfo):
+            return ReconcileOutput(error=loaded)
+        source_path, text = loaded
+    else:
+        text = csv_text or ""
+    try:
+        catalogue = reconcile.parse_catalogue(text, column_map)
+    except (reconcile.ReconcileInputError, csv.Error) as exc:
+        return ReconcileOutput(
+            error=ErrorInfo(
+                code="invalid_input",
+                message=str(exc),
+                hint="Check the file is a CSV with a header row.",
+            )
+        )
+    if not catalogue.rows:
+        return ReconcileOutput(
+            error=ErrorInfo(code="invalid_input", message="The CSV has a header but no data rows.")
+        )
+    rows = catalogue.rows[:max_rows]
+
+    async def progress(done: float, total: float, message: str) -> None:
+        # MCP logging is deprecated in the 2026-07-28 spec (SEP-2577), so the time
+        # estimate travels in the first progress notification instead.
+        await ctx.report_progress(done, total, message)
+
+    run = await reconcile.reconcile_rows(rows, musicbrainz(), progress)
+    report = await asyncio.to_thread(
+        _write_report_safely, source_path, settings.cache_dir / "reports", catalogue, run.results
+    )
+    return ReconcileOutput(
+        summary=reconcile.summarise(catalogue, len(rows), run),
+        rows=run.results,
+        report_path=str(report),
+        sources=run.sources,
     )
 
 

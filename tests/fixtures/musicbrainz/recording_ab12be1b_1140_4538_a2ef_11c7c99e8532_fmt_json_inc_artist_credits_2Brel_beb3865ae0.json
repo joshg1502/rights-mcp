@@ -1,0 +1,110 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/ab12be1b-1140-4538-a2ef-11c7c99e8532?fmt=json&inc=artist-credits%2Breleases%2Bisrcs%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "first-release-date": "1999",
+  "releases": [
+   {
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "country": "IT",
+    "id": "49cf3db8-2e81-4cdb-b742-3c9e9ebb5c50",
+    "title": "Disco ’80 Eurohits: Claudio Cecchetto Collection, Vol. 2",
+    "release-events": [
+     {
+      "area": {
+       "iso-3166-1-codes": [
+        "IT"
+       ],
+       "disambiguation": "",
+       "sort-name": "Italy",
+       "type": null,
+       "name": "Italy",
+       "type-id": null,
+       "id": "c6500277-9a3d-349b-bf30-41afdbf42add"
+      },
+      "date": "1999"
+     }
+    ],
+    "status": "Official",
+    "date": "1999",
+    "text-representation": {
+     "language": "mul",
+     "script": "Latn"
+    },
+    "packaging-id": null,
+    "disambiguation": "",
+    "packaging": null,
+    "quality": "normal",
+    "barcode": "731456424422",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "artist": {
+       "name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "country": null,
+       "type": "Other",
+       "disambiguation": "add compilations to this artist",
+       "sort-name": "Various Artists"
+      },
+      "name": "Various Artists"
+     }
+    ]
+   }
+  ],
+  "id": "ab12be1b-1140-4538-a2ef-11c7c99e8532",
+  "video": false,
+  "relations": [
+   {
+    "direction": "forward",
+    "ended": false,
+    "attribute-values": {},
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "target-credit": "",
+    "source-credit": "",
+    "type": "performance",
+    "begin": null,
+    "target-type": "work",
+    "end": null,
+    "attribute-ids": {},
+    "work": {
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "language": "eng",
+     "id": "3ea9248d-d6dd-3dfa-b498-b9b2444bf3e2",
+     "attributes": [],
+     "iswcs": [
+      "T-010.089.646-5",
+      "T-802.305.676-1"
+     ],
+     "title": "Take On Me",
+     "disambiguation": "",
+     "type": "Song",
+     "languages": [
+      "eng"
+     ]
+    },
+    "attributes": []
+   }
+  ],
+  "length": null,
+  "artist-credit": [
+   {
+    "name": "a‐ha",
+    "artist": {
+     "type": "Group",
+     "disambiguation": "Norwegian synth‐pop band",
+     "sort-name": "a‐ha",
+     "country": "NO",
+     "id": "7364dea6-ca9a-48e3-be01-b44ad0d19897",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "name": "a‐ha"
+    },
+    "joinphrase": ""
+   }
+  ],
+  "title": "Take On Me",
+  "disambiguation": "",
+  "isrcs": []
+ }
+}

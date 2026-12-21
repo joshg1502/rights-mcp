@@ -1,0 +1,63 @@
+{
+ "url": "https://musicbrainz.org/ws/2/isrc/GBBKS1000359?fmt=json&inc=artist-credits%2Breleases%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "isrc": "GBBKS1000359",
+  "recordings": [
+   {
+    "relations": [
+     {
+      "begin": null,
+      "target-type": "work",
+      "attributes": [],
+      "type": "performance",
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+      "attribute-values": {},
+      "attribute-ids": {},
+      "ended": false,
+      "end": null,
+      "direction": "forward",
+      "source-credit": "",
+      "target-credit": "",
+      "work": {
+       "language": "eng",
+       "id": "bbc9ce47-5d26-3489-ae0b-b06c4b8c6450",
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+       "type": "Song",
+       "attributes": [],
+       "languages": [
+        "eng"
+       ],
+       "title": "Rolling in the Deep",
+       "iswcs": [
+        "T-905.685.995-1"
+       ],
+       "disambiguation": ""
+      }
+     }
+    ],
+    "length": 226000,
+    "artist-credit": [
+     {
+      "name": "Adele",
+      "joinphrase": "",
+      "artist": {
+       "id": "cc2c9c3c-b7bc-4b8b-84d8-4fbd8779e493",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "type": "Person",
+       "name": "Adele",
+       "disambiguation": "UK soul/jazz singer",
+       "sort-name": "Adele",
+       "country": "GB"
+      }
+     }
+    ],
+    "id": "c7e28b4e-3690-4c58-8273-66efde17e260",
+    "first-release-date": "2011-05-03",
+    "title": "Rolling in the Deep",
+    "video": false,
+    "disambiguation": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording?fmt=json&limit=10&query=recording%3A%22Paper+Lanterns%22+AND+artist%3A%22Northern+Static%22",
+ "status": 200,
+ "body": {
+  "created": "2026-12-21T17:13:36.674Z",
+  "count": 0,
+  "offset": 0,
+  "recordings": []
+ }
+}

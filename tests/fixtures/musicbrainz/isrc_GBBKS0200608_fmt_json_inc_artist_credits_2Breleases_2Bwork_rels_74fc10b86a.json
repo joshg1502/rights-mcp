@@ -1,0 +1,63 @@
+{
+ "url": "https://musicbrainz.org/ws/2/isrc/GBBKS0200608?fmt=json&inc=artist-credits%2Breleases%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "isrc": "GBBKS0200608",
+  "recordings": [
+   {
+    "relations": [
+     {
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+      "type": "performance",
+      "attributes": [],
+      "target-type": "work",
+      "begin": "2002-04",
+      "end": "2002-04",
+      "ended": true,
+      "attribute-ids": {},
+      "attribute-values": {},
+      "source-credit": "",
+      "target-credit": "",
+      "direction": "forward",
+      "work": {
+       "languages": [
+        "eng"
+       ],
+       "title": "Seven Nation Army",
+       "iswcs": [
+        "T-071.697.215-4"
+       ],
+       "disambiguation": "",
+       "language": "eng",
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+       "id": "4075a4ab-93a8-303b-a1c2-2d904f38c580",
+       "attributes": [],
+       "type": "Song"
+      }
+     }
+    ],
+    "length": 231813,
+    "artist-credit": [
+     {
+      "artist": {
+       "id": "11ae9fbb-f3d7-4a47-936f-4c0a04d3b3b5",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group",
+       "name": "The White Stripes",
+       "disambiguation": "",
+       "sort-name": "White Stripes, The",
+       "country": "US"
+      },
+      "name": "The White Stripes",
+      "joinphrase": ""
+     }
+    ],
+    "id": "24cc8311-98fd-423a-bed1-97728f5eabc5",
+    "first-release-date": "2003-02",
+    "title": "Seven Nation Army",
+    "video": false,
+    "disambiguation": ""
+   }
+  ]
+ }
+}

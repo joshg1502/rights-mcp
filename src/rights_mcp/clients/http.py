@@ -4,8 +4,9 @@ Every request to an upstream service goes through :class:`HttpClient.get_json`, 
 
 1. returns a fresh cached response if there is one (no rate-limit token used);
 2. otherwise waits for a token from the upstream's shared :class:`RateLimiter`;
-3. retries HTTP 503 and 429, and timeouts, with exponential backoff (1 s, 2 s, 4 s), each retry
-   also waiting for a token, so retries can never push the rate above the limit;
+3. retries HTTP 503 and 429, timeouts and dropped connections with exponential backoff
+   (1 s, 2 s, 4 s), each retry also waiting for a token, so retries can never push the
+   rate above the limit;
 4. caches successful responses.
 """
 
@@ -245,6 +246,7 @@ class HttpClient:
         self.timeout = timeout
         self.backoff_sleep = backoff_sleep
         self.remaining_header = remaining_header
+        self.network_requests = 0
         self.headers = {"User-Agent": user_agent, "Accept": "application/json", **(headers or {})}
 
     def url_for(self, path: str, params: Mapping[str, str] | None = None) -> str:
@@ -280,21 +282,19 @@ class HttpClient:
         async with httpx.AsyncClient(headers=self.headers, timeout=self.timeout) as client:
             for attempt in range(attempts):
                 await self.limiter.acquire()
+                self.network_requests += 1
                 try:
                     response = await client.get(url)
-                except httpx.TimeoutException as exc:
+                except httpx.TransportError as exc:
+                    # Timeouts and dropped connections are usually transient.
                     if attempt < attempts - 1:
                         await (self.backoff_sleep or sleep)(BACKOFF_SECONDS[attempt])
                         continue
-                    raise UpstreamError(
-                        f"{self.name} did not respond in time after {attempts} attempts.",
-                        None,
-                        url,
-                    ) from exc
-                except httpx.HTTPError as exc:
                     detail = str(exc) or type(exc).__name__
                     raise UpstreamError(
-                        f"Could not reach {self.name}: {detail}", None, url
+                        f"Could not reach {self.name} after {attempts} attempts: {detail}",
+                        None,
+                        url,
                     ) from exc
                 self._note_remaining(response)
                 if response.status_code in RETRY_STATUSES:

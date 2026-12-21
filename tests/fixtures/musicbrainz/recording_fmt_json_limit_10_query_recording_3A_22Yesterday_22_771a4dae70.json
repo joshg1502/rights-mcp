@@ -1,0 +1,1237 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording?fmt=json&limit=10&query=recording%3A%22Yesterday%22",
+ "status": 200,
+ "body": {
+  "created": "2026-12-21T17:17:30.650Z",
+  "count": 14376,
+  "offset": 0,
+  "recordings": [
+   {
+    "id": "ee5b8f1b-dcfc-48c9-9ea0-14a2379a29f8",
+    "score": 100,
+    "artist-credit-id": "ec2bd967-c046-3fa1-82d5-e59382a79d35",
+    "title": "Yesterday Yesterday",
+    "length": 212520,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Bobby Long",
+      "artist": {
+       "id": "d4ca7257-93b3-4607-89fc-c648f73cfa0f",
+       "name": "Bobby Long",
+       "sort-name": "Long, Bobby",
+       "disambiguation": "British singer-songwriter"
+      }
+     }
+    ],
+    "first-release-date": "2013-02-19",
+    "releases": [
+     {
+      "id": "b7911692-49fb-4d6c-93ab-f5ab8e6360c8",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "count": 1,
+      "title": "Wishbone",
+      "status": "Official",
+      "release-group": {
+       "id": "7646231e-aa44-48d0-9be3-e53187e3a624",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Wishbone",
+       "primary-type": "Album"
+      },
+      "track-count": 12,
+      "media": [
+       {
+        "id": "b05fe000-9a68-3014-9c9f-71cbc10320cf",
+        "position": 1,
+        "format": "Digital Media",
+        "track": [
+         {
+          "id": "980f9504-68e6-3ac0-ac99-3786502248e8",
+          "number": "9",
+          "title": "Yesterday Yesterday",
+          "length": 212520
+         }
+        ],
+        "track-count": 12,
+        "track-offset": 8
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "b253640b-71c0-4943-9fe5-dafdcea97767",
+    "score": 100,
+    "artist-credit-id": "b43da6a8-d68b-392e-ba2e-58b48acaeea3",
+    "title": "Yesterday’s Yesterday",
+    "length": 168533,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Joe Satriani",
+      "artist": {
+       "id": "29762c82-bb92-4acd-b1fb-09cc4da250d2",
+       "name": "Joe Satriani",
+       "sort-name": "Satriani, Joe",
+       "disambiguation": "American rock guitarist, composer, record producer, and songwriter"
+      }
+     }
+    ],
+    "first-release-date": "2020-04-10",
+    "releases": [
+     {
+      "id": "2aaa81a8-b43b-4378-9b08-ea2db0b7471e",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "count": 1,
+      "title": "Shapeshifting",
+      "status": "Official",
+      "release-group": {
+       "id": "86f51cc2-0c26-405e-b542-12b8903580f5",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Shapeshifting",
+       "primary-type": "Album"
+      },
+      "date": "2020-04-10",
+      "country": "XE",
+      "release-events": [
+       {
+        "date": "2020-04-10",
+        "area": {
+         "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+         "name": "Europe",
+         "sort-name": "Europe",
+         "iso-3166-1-codes": [
+          "XE"
+         ]
+        }
+       }
+      ],
+      "track-count": 13,
+      "media": [
+       {
+        "id": "b3a617d3-571a-3649-9959-74cf9dd3b66a",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "83410e7c-160f-437b-80aa-a1499ea4a180",
+          "number": "13",
+          "title": "Yesterday’s Yesterday",
+          "length": 168533
+         }
+        ],
+        "track-count": 13,
+        "track-offset": 12
+       }
+      ]
+     },
+     {
+      "id": "8cfb49d2-4ca0-42ca-8baa-785dc0028a64",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "count": 1,
+      "title": "Shapeshifting",
+      "status": "Official",
+      "release-group": {
+       "id": "86f51cc2-0c26-405e-b542-12b8903580f5",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Shapeshifting",
+       "primary-type": "Album"
+      },
+      "date": "2020-04-10",
+      "country": "US",
+      "release-events": [
+       {
+        "date": "2020-04-10",
+        "area": {
+         "id": "489ce91b-6658-3307-9877-795b68554c98",
+         "name": "United States",
+         "sort-name": "United States",
+         "iso-3166-1-codes": [
+          "US"
+         ]
+        }
+       }
+      ],
+      "track-count": 13,
+      "media": [
+       {
+        "id": "8dc71a27-ef9f-3af1-87b9-15dafcda4327",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "b1eb4dd7-9b41-479f-aa6a-94c5f1129a9b",
+          "number": "13",
+          "title": "Yesterday's Yesterday",
+          "length": 168533
+         }
+        ],
+        "track-count": 13,
+        "track-offset": 12
+       }
+      ]
+     },
+     {
+      "id": "96729b42-4e96-4a69-bb3f-0a290b248edf",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "count": 1,
+      "title": "Shapeshifting",
+      "status": "Official",
+      "release-group": {
+       "id": "86f51cc2-0c26-405e-b542-12b8903580f5",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Shapeshifting",
+       "primary-type": "Album"
+      },
+      "date": "2020-04-10",
+      "country": "XW",
+      "release-events": [
+       {
+        "date": "2020-04-10",
+        "area": {
+         "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+         "name": "[Worldwide]",
+         "sort-name": "[Worldwide]",
+         "iso-3166-1-codes": [
+          "XW"
+         ]
+        }
+       }
+      ],
+      "track-count": 13,
+      "media": [
+       {
+        "id": "b283ce37-2457-35ba-b54c-33d0a338b01b",
+        "position": 1,
+        "format": "Digital Media",
+        "track": [
+         {
+          "id": "8a17a328-aac5-43ec-9a2e-c6d6063bfe56",
+          "number": "13",
+          "title": "Yesterday’s Yesterday",
+          "length": 168533
+         }
+        ],
+        "track-count": 13,
+        "track-offset": 12
+       }
+      ]
+     }
+    ],
+    "isrcs": [
+     "USSM12000225"
+    ]
+   },
+   {
+    "id": "3a9e0752-d4a6-4766-82d0-70b1ce0fc14f",
+    "score": 100,
+    "artist-credit-id": "b8bb4545-f9db-35b4-9fb9-8cbf57f7ab65",
+    "title": "Yesterday Yesterday",
+    "length": 169939,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Donor Lens",
+      "artist": {
+       "id": "eeb0a047-5097-4e79-af45-143e6c93e6fd",
+       "name": "Donor Lens",
+       "sort-name": "Donor Lens"
+      }
+     }
+    ],
+    "first-release-date": "2025-10-24",
+    "releases": [
+     {
+      "id": "d7fbdba2-d586-4349-a863-432f17cc879f",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "count": 1,
+      "title": "As Cold As Winter",
+      "status": "Official",
+      "release-group": {
+       "id": "776e62d3-d784-4828-8156-ce8e8febc75d",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "As Cold As Winter",
+       "primary-type": "Album"
+      },
+      "date": "2025-10-24",
+      "country": "XW",
+      "release-events": [
+       {
+        "date": "2025-10-24",
+        "area": {
+         "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+         "name": "[Worldwide]",
+         "sort-name": "[Worldwide]",
+         "iso-3166-1-codes": [
+          "XW"
+         ]
+        }
+       }
+      ],
+      "track-count": 14,
+      "media": [
+       {
+        "id": "96033d7c-1d65-41a8-9cb3-47ee86bc36a5",
+        "position": 1,
+        "format": "Digital Media",
+        "track": [
+         {
+          "id": "2225623c-aeda-49b7-a3e8-b166fc08ad17",
+          "number": "8",
+          "title": "Yesterday Yesterday",
+          "length": 169939
+         }
+        ],
+        "track-count": 14,
+        "track-offset": 7
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "c70f6e82-3c8c-44e7-930e-7a398dadf25d",
+    "score": 91,
+    "artist-credit-id": "65910478-0846-49b6-aa09-363ab565cc30",
+    "title": "Yesterday Was Yesterday",
+    "length": 217960,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Ron Benoit",
+      "artist": {
+       "id": "b3a7c1b8-4ec6-4161-a291-8d8f04ab6ef9",
+       "name": "Ron Benoit",
+       "sort-name": "Benoit, Ron"
+      }
+     }
+    ],
+    "first-release-date": "2001-06-29",
+    "releases": [
+     {
+      "id": "92e44778-b1c9-4923-8e6b-f4343528d5cc",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "count": 1,
+      "title": "Roses",
+      "status": "Official",
+      "release-group": {
+       "id": "6c342ae6-9777-4839-9f68-dc8c85c168fa",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Roses",
+       "primary-type": "Album"
+      },
+      "date": "2001-06-29",
+      "country": "US",
+      "release-events": [
+       {
+        "date": "2001-06-29",
+        "area": {
+         "id": "489ce91b-6658-3307-9877-795b68554c98",
+         "name": "United States",
+         "sort-name": "United States",
+         "iso-3166-1-codes": [
+          "US"
+         ]
+        }
+       }
+      ],
+      "track-count": 10,
+      "media": [
+       {
+        "id": "9c351eaa-94c5-36ba-befc-e1eb73ce88fb",
+        "position": 1,
+        "format": "CD-R",
+        "track": [
+         {
+          "id": "bd599ee1-3bf1-4d8b-bdf6-8e7076e76fd5",
+          "number": "1",
+          "title": "Yesterday Was Yesterday",
+          "length": 217960
+         }
+        ],
+        "track-count": 10,
+        "track-offset": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "e3e33fab-824d-4aa0-8a29-513e6ac03a52",
+    "score": 91,
+    "artist-credit-id": "fd73e519-0c1e-3890-8b66-45b8c4fa6420",
+    "title": "Yesterday Was Yesterday",
+    "length": 215000,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Dominoe",
+      "artist": {
+       "id": "81d9c165-a63f-4fac-9a96-0ae75fad754c",
+       "name": "Dominoe",
+       "sort-name": "Dominoe"
+      }
+     }
+    ],
+    "first-release-date": "2008-08-15",
+    "releases": [
+     {
+      "id": "59e9b1cd-c7d0-4ba9-bb55-3543ad8e9933",
+      "status-id": "41121bb9-3413-3818-8a9a-9742318349aa",
+      "count": 1,
+      "title": "The Story Is Far From Told",
+      "status": "Pseudo-Release",
+      "release-group": {
+       "id": "68817011-bb51-4619-982e-4f296c571ef8",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "The Story Is Far From Told",
+       "primary-type": "Album"
+      },
+      "date": "2008",
+      "country": "RU",
+      "release-events": [
+       {
+        "date": "2008",
+        "area": {
+         "id": "1f1fc3a4-9500-39b8-9f10-f0a465557eef",
+         "name": "Russia",
+         "sort-name": "Russia",
+         "iso-3166-1-codes": [
+          "RU"
+         ]
+        }
+       }
+      ],
+      "track-count": 15,
+      "media": [
+       {
+        "id": "1bad58e8-6e60-329d-b398-e0d9e44b1360",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "ef24e96e-2a75-4fcd-8dc6-8afdbf8bccfe",
+          "number": "1",
+          "title": "Yesterday Was Yesterday",
+          "length": 215000
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 0
+       }
+      ]
+     },
+     {
+      "id": "ac61c297-b8e3-446c-bfc6-abb43ecb200e",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "count": 1,
+      "title": "The Story Is Far From Told",
+      "status": "Official",
+      "release-group": {
+       "id": "68817011-bb51-4619-982e-4f296c571ef8",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "The Story Is Far From Told",
+       "primary-type": "Album"
+      },
+      "date": "2008-08-15",
+      "country": "DE",
+      "release-events": [
+       {
+        "date": "2008-08-15",
+        "area": {
+         "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+         "name": "Germany",
+         "sort-name": "Germany",
+         "iso-3166-1-codes": [
+          "DE"
+         ]
+        }
+       }
+      ],
+      "track-count": 15,
+      "media": [
+       {
+        "id": "f383aaac-6bda-3f30-b70e-f0b26dbb11b7",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "314a8b60-8862-369d-8749-feba3d205701",
+          "number": "1",
+          "title": "Yesterday Was Yesterday",
+          "length": 215000
+         }
+        ],
+        "track-count": 15,
+        "track-offset": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "40f6b908-bf34-49bc-a58b-e0da8f7c98c2",
+    "score": 91,
+    "artist-credit-id": "ab589080-6025-345e-85d6-229e9794e5e0",
+    "title": "Yesterday Oh Yesterday",
+    "length": 298240,
+    "video": null,
+    "artist-credit": [
+     {
+      "joinphrase": " feat. ",
+      "name": "Stephen Emmer",
+      "artist": {
+       "id": "bb6649e0-1772-4ba8-b342-7e57c7bd35ba",
+       "name": "Stephen Emmer",
+       "sort-name": "Emmer, Stephen"
+      }
+     },
+     {
+      "name": "Frank McComb",
+      "artist": {
+       "id": "4c13d996-c6b3-4c27-9423-ef9345f2d410",
+       "name": "Frank McComb",
+       "sort-name": "McComb, Frank",
+       "aliases": [
+        {
+         "sort-name": "McComb, Frank Lamont",
+         "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+         "name": "Frank Lamont McComb",
+         "locale": null,
+         "type": "Legal name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "2017-06-09",
+    "releases": [
+     {
+      "id": "42f71e44-2f5e-4740-bdc2-3ccf32fed6f7",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "178bcab7-8de0-3c68-a86b-b7b7bfcfa51e",
+      "count": 1,
+      "title": "Home Ground",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Stephen Emmer",
+        "artist": {
+         "id": "bb6649e0-1772-4ba8-b342-7e57c7bd35ba",
+         "name": "Stephen Emmer",
+         "sort-name": "Emmer, Stephen"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "5d531e76-901d-43e5-b66d-1f258565f951",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Home Ground",
+       "primary-type": "Album"
+      },
+      "track-count": 16,
+      "media": [
+       {
+        "id": "1cd7189b-cb0d-302d-8cad-04bb87a3f2f8",
+        "position": 1,
+        "format": "Digital Media",
+        "track": [
+         {
+          "id": "dd29fe61-140e-4215-a605-59f72e051e13",
+          "number": "15",
+          "title": "Yesterday Oh Yesterday",
+          "length": 298240
+         }
+        ],
+        "track-count": 16,
+        "track-offset": 14
+       }
+      ]
+     }
+    ],
+    "isrcs": [
+     "NLAP21700014"
+    ]
+   },
+   {
+    "id": "ab975491-b5d8-4832-aaf5-74a1ddc60ac8",
+    "score": 90,
+    "artist-credit-id": "fc2badd2-2000-399d-92b3-c57f75e6e6a4",
+    "title": "Yesterday",
+    "length": 226733,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Down Low",
+      "artist": {
+       "id": "64d86f13-abd0-40db-b5a7-73fddab9a93e",
+       "name": "Down Low",
+       "sort-name": "Down Low",
+       "disambiguation": "German rap group",
+       "aliases": [
+        {
+         "sort-name": "DownLow",
+         "name": "DownLow",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "1997",
+    "releases": [
+     {
+      "id": "dbdf88c6-2bcf-4c0c-93bd-361201b03dd6",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "fc2badd2-2000-399d-92b3-c57f75e6e6a4",
+      "count": 1,
+      "title": "Third Dimension",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Down Low",
+        "artist": {
+         "id": "64d86f13-abd0-40db-b5a7-73fddab9a93e",
+         "name": "Down Low",
+         "sort-name": "Down Low",
+         "disambiguation": "German rap group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "af895138-3811-39c0-8024-e19680a67da9",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Third Dimension",
+       "primary-type": "Album"
+      },
+      "date": "2008-06-13",
+      "country": "XW",
+      "release-events": [
+       {
+        "date": "2008-06-13",
+        "area": {
+         "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+         "name": "[Worldwide]",
+         "sort-name": "[Worldwide]",
+         "iso-3166-1-codes": [
+          "XW"
+         ]
+        }
+       }
+      ],
+      "track-count": 13,
+      "media": [
+       {
+        "id": "c5d104ab-7abc-35a8-a045-765b03125d1e",
+        "position": 1,
+        "format": "Digital Media",
+        "track": [
+         {
+          "id": "b41bbcf3-5c09-4eeb-8e61-d3e6a09376a1",
+          "number": "3",
+          "title": "Yesterday",
+          "length": 226733
+         }
+        ],
+        "track-count": 13,
+        "track-offset": 2
+       }
+      ]
+     },
+     {
+      "id": "5a621877-2fd5-429a-bc16-bce39cd4f575",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "fc2badd2-2000-399d-92b3-c57f75e6e6a4",
+      "count": 1,
+      "title": "Third Dimension",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Down Low",
+        "artist": {
+         "id": "64d86f13-abd0-40db-b5a7-73fddab9a93e",
+         "name": "Down Low",
+         "sort-name": "Down Low",
+         "disambiguation": "German rap group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "af895138-3811-39c0-8024-e19680a67da9",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Third Dimension",
+       "primary-type": "Album"
+      },
+      "date": "1998",
+      "country": "DE",
+      "release-events": [
+       {
+        "date": "1998",
+        "area": {
+         "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+         "name": "Germany",
+         "sort-name": "Germany",
+         "iso-3166-1-codes": [
+          "DE"
+         ]
+        }
+       }
+      ],
+      "track-count": 13,
+      "media": [
+       {
+        "id": "c65a255d-88a5-3f07-ac97-0db91f8e853f",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "f9606d36-980d-3910-9458-a77a2c418427",
+          "number": "3",
+          "title": "Yesterday",
+          "length": 226733
+         }
+        ],
+        "track-count": 13,
+        "track-offset": 2
+       }
+      ]
+     },
+     {
+      "id": "418f7ec2-9821-4f34-aaf6-e67faf2d9bad",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "fc2badd2-2000-399d-92b3-c57f75e6e6a4",
+      "count": 1,
+      "title": "Moonlight",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Down Low",
+        "artist": {
+         "id": "64d86f13-abd0-40db-b5a7-73fddab9a93e",
+         "name": "Down Low",
+         "sort-name": "Down Low",
+         "disambiguation": "German rap group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "be5b95df-7371-3af8-b375-9cbf3b468b29",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Moonlight",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "1999",
+      "country": "DE",
+      "release-events": [
+       {
+        "date": "1999",
+        "area": {
+         "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+         "name": "Germany",
+         "sort-name": "Germany",
+         "iso-3166-1-codes": [
+          "DE"
+         ]
+        }
+       },
+       {
+        "date": "1997",
+        "area": {
+         "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+         "name": "Italy",
+         "sort-name": "Italy",
+         "iso-3166-1-codes": [
+          "IT"
+         ]
+        }
+       }
+      ],
+      "track-count": 13,
+      "media": [
+       {
+        "id": "f28ab790-d51a-3b32-8a7b-825e36f0f4ca",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "7d047d36-07d9-3535-a3fe-1cf80a0f41c8",
+          "number": "2",
+          "title": "Yesterday",
+          "length": 225333
+         }
+        ],
+        "track-count": 13,
+        "track-offset": 1
+       }
+      ]
+     }
+    ],
+    "isrcs": [
+     "DEE999700343"
+    ],
+    "tags": [
+     {
+      "count": 1,
+      "name": "hip hop"
+     },
+     {
+      "count": 1,
+      "name": "pop rap"
+     }
+    ]
+   },
+   {
+    "id": "17b39cc0-efd2-4fb5-a3e6-3a8a42e9146c",
+    "score": 90,
+    "artist-credit-id": "0146d03e-98c4-35d1-972e-540a1db32bde",
+    "title": "Yesterday",
+    "length": 165800,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Gheorghe Zamfir",
+      "artist": {
+       "id": "4024e553-6dd7-426c-9ff4-323b17a01063",
+       "name": "Gheorghe Zamfir",
+       "sort-name": "Zamfir, Gheorghe",
+       "disambiguation": "Romanian pan flute musician",
+       "aliases": [
+        {
+         "sort-name": "Zampfir",
+         "name": "Zampfir",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "G. Zamfir",
+         "name": "G. Zamfir",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Georghe Zamfir",
+         "name": "Georghe Zamfir",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "George Zamfir",
+         "name": "George Zamfir",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Gheorge Zamfir",
+         "name": "Gheorge Zamfir",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Zamfir",
+         "name": "Zamfir",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "1991",
+    "releases": [
+     {
+      "id": "ab4a08c6-a563-42cb-9811-74d0e93961da",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "23830d0d-0ed5-3622-bf3e-1fa0b38fd07c",
+      "count": 1,
+      "title": "Acker Bilk and Gheorghe Zamfir",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "joinphrase": " and ",
+        "name": "Acker Bilk",
+        "artist": {
+         "id": "47b06d12-32f0-4ef3-b2ce-7eab942eab8c",
+         "name": "Acker Bilk",
+         "sort-name": "Bilk, Acker"
+        }
+       },
+       {
+        "name": "Gheorghe Zamfir",
+        "artist": {
+         "id": "4024e553-6dd7-426c-9ff4-323b17a01063",
+         "name": "Gheorghe Zamfir",
+         "sort-name": "Zamfir, Gheorghe",
+         "disambiguation": "Romanian pan flute musician"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "66b17997-a0de-34dd-81c5-8b75906e41cf",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Acker Bilk and Gheorghe Zamfir",
+       "primary-type": "Album"
+      },
+      "date": "1991",
+      "country": "AU",
+      "release-events": [
+       {
+        "date": "1991",
+        "area": {
+         "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+         "name": "Australia",
+         "sort-name": "Australia",
+         "iso-3166-1-codes": [
+          "AU"
+         ]
+        }
+       }
+      ],
+      "track-count": 18,
+      "media": [
+       {
+        "id": "32514061-f485-3fef-876a-5e672cb0df3a",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "7c2cbcb1-ee35-3d8a-a586-003aa7e7e855",
+          "number": "13",
+          "title": "Yesterday",
+          "length": 165800
+         }
+        ],
+        "track-count": 18,
+        "track-offset": 12
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "e2d1e477-8267-40ec-810b-e3650bc12db4",
+    "score": 90,
+    "artist-credit-id": "d0ea08f6-e796-3cee-b1c1-a5c041b35317",
+    "title": "Yesterday",
+    "length": 220200,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Kamikaze One 85",
+      "artist": {
+       "id": "8fca24fa-09b2-4ffe-a862-b9afcac232c0",
+       "name": "Kamikaze One 85",
+       "sort-name": "Kamikaze One 85"
+      }
+     }
+    ],
+    "first-release-date": "2001",
+    "releases": [
+     {
+      "id": "506360a6-2e7d-47b4-af32-cfc1521c7f7c",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "7b3df819-5593-3be4-bc9c-d8fe64a3fff5",
+      "count": 1,
+      "title": "Uneasy Listening, Volume 1",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "joinphrase": " & ",
+        "name": "DJ Z‐Trip",
+        "artist": {
+         "id": "03f93de6-6d62-4710-bcc7-9b3d7c3d95f5",
+         "name": "Z‐Trip",
+         "sort-name": "Z‐Trip"
+        }
+       },
+       {
+        "name": "DJ P",
+        "artist": {
+         "id": "5af80599-ecc5-4dcc-a19a-1418e82cdef8",
+         "name": "DJ P",
+         "sort-name": "P, DJ",
+         "disambiguation": "US turntablist Danny Phillips"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "d8214776-6f50-30a4-8a8e-387056dcfefd",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Uneasy Listening, Volume 1",
+       "primary-type": "Album",
+       "secondary-types": [
+        "DJ-mix"
+       ],
+       "secondary-type-ids": [
+        "0d47f47a-3fe5-3d69-ac9d-d566c23968bf"
+       ]
+      },
+      "date": "2001",
+      "country": "US",
+      "release-events": [
+       {
+        "date": "2001",
+        "area": {
+         "id": "489ce91b-6658-3307-9877-795b68554c98",
+         "name": "United States",
+         "sort-name": "United States",
+         "iso-3166-1-codes": [
+          "US"
+         ]
+        }
+       }
+      ],
+      "track-count": 23,
+      "media": [
+       {
+        "id": "fc2e7194-46bf-374c-a52e-202c3925b5f7",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "f015a370-fa35-3fde-a177-23a5cacd31ae",
+          "number": "23",
+          "title": "Yesterday",
+          "length": 220200
+         }
+        ],
+        "track-count": 23,
+        "track-offset": 22
+       }
+      ]
+     }
+    ],
+    "tags": [
+     {
+      "count": 1,
+      "name": "electronic"
+     },
+     {
+      "count": 1,
+      "name": "experimental"
+     },
+     {
+      "count": 2,
+      "name": "hip hop"
+     },
+     {
+      "count": 1,
+      "name": "turntablism"
+     },
+     {
+      "count": 1,
+      "name": "freestyle"
+     }
+    ]
+   },
+   {
+    "id": "9ddc3941-6b45-4ed8-9d59-7d850068ee4b",
+    "score": 90,
+    "artist-credit-id": "86ad86d3-09c2-343a-a597-6bb8e7e0acc5",
+    "title": "Yesterday",
+    "length": 216173,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "Lionel Hampton",
+      "artist": {
+       "id": "17cf2413-99c1-441d-ba92-700e811daf56",
+       "name": "Lionel Hampton",
+       "sort-name": "Hampton, Lionel",
+       "aliases": [
+        {
+         "sort-name": "Hampton, Lionel Leo",
+         "type-id": "d4dcd0c0-b341-3612-a332-c0ce797b25cf",
+         "name": "Lionel Leo Hampton",
+         "locale": null,
+         "type": "Legal name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Hampton",
+         "name": "Hampton",
+         "locale": "en",
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "1990",
+    "releases": [
+     {
+      "id": "17cd21a9-d563-4a74-9510-6a5c79d05bb3",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "2b67739d-b14a-3b5d-ab0d-89382c4d0dfd",
+      "count": 1,
+      "title": "Top Jazz",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Lionel Hampton Septette",
+        "artist": {
+         "id": "4a9f0d57-7663-4ad1-b24c-27e54cf67bae",
+         "name": "Lionel Hampton & His Septet",
+         "sort-name": "Hampton, Lionel, & His Septet"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "d8ae5089-a788-4884-8341-d557e154bba5",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Top Jazz",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "1990",
+      "country": "GB",
+      "release-events": [
+       {
+        "date": "1990",
+        "area": {
+         "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+         "name": "United Kingdom",
+         "sort-name": "United Kingdom",
+         "iso-3166-1-codes": [
+          "GB"
+         ]
+        }
+       }
+      ],
+      "track-count": 11,
+      "media": [
+       {
+        "id": "1cad2786-5f00-302e-91c0-ad00f216f760",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "0503f729-0c7a-4a45-b7e1-bf7fb1625d59",
+          "number": "4",
+          "title": "Yesterday",
+          "length": 216173
+         }
+        ],
+        "track-count": 11,
+        "track-offset": 3
+       }
+      ]
+     },
+     {
+      "id": "0ee597c8-a944-4385-80aa-d79574861748",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "86ad86d3-09c2-343a-a597-6bb8e7e0acc5",
+      "count": 1,
+      "title": "Flying Home",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Lionel Hampton",
+        "artist": {
+         "id": "17cf2413-99c1-441d-ba92-700e811daf56",
+         "name": "Lionel Hampton",
+         "sort-name": "Hampton, Lionel"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "2d74e541-5852-3c1a-a818-ab7b840bcb4b",
+       "type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Flying Home",
+       "primary-type": "Album"
+      },
+      "date": "2001",
+      "country": "US",
+      "release-events": [
+       {
+        "date": "2001",
+        "area": {
+         "id": "489ce91b-6658-3307-9877-795b68554c98",
+         "name": "United States",
+         "sort-name": "United States",
+         "iso-3166-1-codes": [
+          "US"
+         ]
+        }
+       }
+      ],
+      "track-count": 11,
+      "media": [
+       {
+        "id": "1bd48709-9b5b-3d2a-9c47-3a16a6da8b36",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "d084277b-3cd7-3be6-9834-e7e859a7499d",
+          "number": "4",
+          "title": "Yesterday",
+          "length": 217066
+         }
+        ],
+        "track-count": 11,
+        "track-offset": 3
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

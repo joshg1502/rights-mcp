@@ -1,0 +1,2322 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording?fmt=json&limit=10&query=recording%3A%22Dancing+Queen%22+AND+artist%3A%22ABBA%22",
+ "status": 200,
+ "body": {
+  "created": "2026-12-21T17:16:36.978Z",
+  "count": 109,
+  "offset": 0,
+  "recordings": [
+   {
+    "id": "f1b31f80-f59f-4ddb-9333-6805a21a55b3",
+    "score": 100,
+    "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+    "title": "Dancing Queen",
+    "length": 231000,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "ABBA",
+      "artist": {
+       "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+       "name": "ABBA",
+       "sort-name": "ABBA",
+       "disambiguation": "Swedish pop group",
+       "aliases": [
+        {
+         "sort-name": "아바",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "아바",
+         "locale": "ko",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny & Agnetha Frida",
+         "name": "Björn Benny & Agnetha Frida",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn + Benny + Anna + Frieda",
+         "name": "Björn + Benny + Anna + Frieda",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "bg",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny Agnetha & Anni-Frid",
+         "name": "Björn Benny Agnetha & Anni-Frid",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Abba",
+         "name": "Abba",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ᗅᗺᗷᗅ",
+         "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+         "name": "ᗅᗺᗷᗅ",
+         "locale": null,
+         "type": "Search hint",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "アバ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "アバ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "ru",
+         "type": "Artist name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "2023-12-01",
+    "releases": [
+     {
+      "id": "6a849dc4-e33f-4699-9f21-adb29fb8cbcd",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+      "count": 1,
+      "title": "Party Until the End",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Various Artists",
+        "artist": {
+         "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+         "name": "Various Artists",
+         "sort-name": "Various Artists",
+         "disambiguation": "add compilations to this artist"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e38a65a6-653c-44a5-957c-0baf38ec7a58",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Party Until the End",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "2023-12-01",
+      "country": "XW",
+      "release-events": [
+       {
+        "date": "2023-12-01",
+        "area": {
+         "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+         "name": "[Worldwide]",
+         "sort-name": "[Worldwide]",
+         "iso-3166-1-codes": [
+          "XW"
+         ]
+        }
+       }
+      ],
+      "track-count": 44,
+      "media": [
+       {
+        "id": "6116e856-bf7b-4248-bc7c-6c65f34618b4",
+        "position": 1,
+        "format": "Digital Media",
+        "track": [
+         {
+          "id": "5da3f489-d4c9-4e6a-97e1-7691cca80245",
+          "number": "23",
+          "title": "Dancing Queen",
+          "length": 231000
+         }
+        ],
+        "track-count": 44,
+        "track-offset": 22
+       }
+      ]
+     }
+    ],
+    "isrcs": [
+     "SEAYD7601020"
+    ]
+   },
+   {
+    "id": "6bf4f199-f1b5-47fc-995d-9a39e8055581",
+    "score": 100,
+    "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+    "title": "Dancing Queen",
+    "length": 232093,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "ABBA",
+      "artist": {
+       "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+       "name": "ABBA",
+       "sort-name": "ABBA",
+       "disambiguation": "Swedish pop group",
+       "aliases": [
+        {
+         "sort-name": "아바",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "아바",
+         "locale": "ko",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny & Agnetha Frida",
+         "name": "Björn Benny & Agnetha Frida",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn + Benny + Anna + Frieda",
+         "name": "Björn + Benny + Anna + Frieda",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "bg",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny Agnetha & Anni-Frid",
+         "name": "Björn Benny Agnetha & Anni-Frid",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Abba",
+         "name": "Abba",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ᗅᗺᗷᗅ",
+         "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+         "name": "ᗅᗺᗷᗅ",
+         "locale": null,
+         "type": "Search hint",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "アバ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "アバ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "ru",
+         "type": "Artist name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "1992",
+    "releases": [
+     {
+      "id": "6d54f30f-8d88-4faa-ad17-13b13a75d2c8",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 1,
+      "title": "Gold: Greatest Hits",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "b69d665a-3eee-39f3-b156-58b122232304",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Gold: Greatest Hits",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "1992",
+      "country": "AU",
+      "release-events": [
+       {
+        "date": "1992",
+        "area": {
+         "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+         "name": "Australia",
+         "sort-name": "Australia",
+         "iso-3166-1-codes": [
+          "AU"
+         ]
+        }
+       }
+      ],
+      "track-count": 19,
+      "media": [
+       {
+        "id": "77d46674-aa67-4ea1-8f46-c133b1176838",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "429ffdfc-53c8-4763-b892-e69153b8d766",
+          "number": "1",
+          "title": "Dancing Queen",
+          "length": 232093
+         }
+        ],
+        "track-count": 19,
+        "track-offset": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "3600cbfa-a8e4-40da-8160-1e2955a73652",
+    "score": 100,
+    "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+    "title": "Dancing Queen",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "ABBA",
+      "artist": {
+       "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+       "name": "ABBA",
+       "sort-name": "ABBA",
+       "disambiguation": "Swedish pop group",
+       "aliases": [
+        {
+         "sort-name": "아바",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "아바",
+         "locale": "ko",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny & Agnetha Frida",
+         "name": "Björn Benny & Agnetha Frida",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn + Benny + Anna + Frieda",
+         "name": "Björn + Benny + Anna + Frieda",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "bg",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny Agnetha & Anni-Frid",
+         "name": "Björn Benny Agnetha & Anni-Frid",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Abba",
+         "name": "Abba",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ᗅᗺᗷᗅ",
+         "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+         "name": "ᗅᗺᗷᗅ",
+         "locale": null,
+         "type": "Search hint",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "アバ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "アバ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "ru",
+         "type": "Artist name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "id": "46ffc501-207f-4429-8a61-b35b845fe7be",
+    "score": 100,
+    "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+    "title": "Dancing Queen",
+    "length": 220000,
+    "disambiguation": "part of “Hot Party: 70 Classics” DJ‐mix",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "ABBA",
+      "artist": {
+       "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+       "name": "ABBA",
+       "sort-name": "ABBA",
+       "disambiguation": "Swedish pop group",
+       "aliases": [
+        {
+         "sort-name": "아바",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "아바",
+         "locale": "ko",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny & Agnetha Frida",
+         "name": "Björn Benny & Agnetha Frida",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn + Benny + Anna + Frieda",
+         "name": "Björn + Benny + Anna + Frieda",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "bg",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny Agnetha & Anni-Frid",
+         "name": "Björn Benny Agnetha & Anni-Frid",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Abba",
+         "name": "Abba",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ᗅᗺᗷᗅ",
+         "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+         "name": "ᗅᗺᗷᗅ",
+         "locale": null,
+         "type": "Search hint",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "アバ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "アバ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "ru",
+         "type": "Artist name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "2004",
+    "releases": [
+     {
+      "id": "b35c113f-b32b-4b2c-85f6-483b468fca6a",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+      "count": 1,
+      "title": "Hot Party: 70 Classics",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Various Artists",
+        "artist": {
+         "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+         "name": "Various Artists",
+         "sort-name": "Various Artists",
+         "disambiguation": "add compilations to this artist"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "78dc13a9-07a0-4c0f-ada9-3597c8774b7d",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Hot Party: 70 Classics",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation",
+        "DJ-mix"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+        "0d47f47a-3fe5-3d69-ac9d-d566c23968bf"
+       ]
+      },
+      "date": "2004",
+      "country": "IT",
+      "release-events": [
+       {
+        "date": "2004",
+        "area": {
+         "id": "c6500277-9a3d-349b-bf30-41afdbf42add",
+         "name": "Italy",
+         "sort-name": "Italy",
+         "iso-3166-1-codes": [
+          "IT"
+         ]
+        }
+       }
+      ],
+      "track-count": 22,
+      "media": [
+       {
+        "id": "9349fe98-948f-3ad1-9cd6-7d2fa1bff03a",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "7de880a0-848b-4c8f-9471-616c0178498e",
+          "number": "1",
+          "title": "Dancing Queen",
+          "length": 220000
+         }
+        ],
+        "track-count": 22,
+        "track-offset": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bbc72b1f-3575-4b44-b592-a0ec3f95cf08",
+    "score": 100,
+    "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+    "title": "Dancing Queen",
+    "length": 169849,
+    "disambiguation": "part of “Darsh Fest, Vol. 2” DJ‐mix",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "ABBA",
+      "artist": {
+       "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+       "name": "ABBA",
+       "sort-name": "ABBA",
+       "disambiguation": "Swedish pop group",
+       "aliases": [
+        {
+         "sort-name": "아바",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "아바",
+         "locale": "ko",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny & Agnetha Frida",
+         "name": "Björn Benny & Agnetha Frida",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn + Benny + Anna + Frieda",
+         "name": "Björn + Benny + Anna + Frieda",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "bg",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny Agnetha & Anni-Frid",
+         "name": "Björn Benny Agnetha & Anni-Frid",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Abba",
+         "name": "Abba",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ᗅᗺᗷᗅ",
+         "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+         "name": "ᗅᗺᗷᗅ",
+         "locale": null,
+         "type": "Search hint",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "アバ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "アバ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "ru",
+         "type": "Artist name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "2019-08-03",
+    "releases": [
+     {
+      "id": "c601d517-0f2d-4c47-8088-a93c679db726",
+      "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+      "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+      "count": 1,
+      "title": "Darsh Fest, Vol. 2",
+      "status": "Promotion",
+      "artist-credit": [
+       {
+        "name": "Various Artists",
+        "artist": {
+         "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+         "name": "Various Artists",
+         "sort-name": "Various Artists",
+         "disambiguation": "add compilations to this artist"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "8a57384a-a4ae-44c3-b2e7-ae740ee3d99d",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Darsh Fest, Vol. 2",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation",
+        "DJ-mix"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+        "0d47f47a-3fe5-3d69-ac9d-d566c23968bf"
+       ]
+      },
+      "date": "2019-08-03",
+      "country": "GB",
+      "release-events": [
+       {
+        "date": "2019-08-03",
+        "area": {
+         "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+         "name": "United Kingdom",
+         "sort-name": "United Kingdom",
+         "iso-3166-1-codes": [
+          "GB"
+         ]
+        }
+       }
+      ],
+      "track-count": 41,
+      "media": [
+       {
+        "id": "010d01da-421c-3a45-acd0-76282a0a139b",
+        "position": 1,
+        "format": "Digital Media",
+        "track": [
+         {
+          "id": "39b31679-9a35-4b76-95d8-9dbb1237d6fb",
+          "number": "13",
+          "title": "Dancing Queen",
+          "length": 169849
+         }
+        ],
+        "track-count": 41,
+        "track-offset": 12
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "995e964b-ea30-4b33-af24-e173c026706e",
+    "score": 100,
+    "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+    "title": "Dancing Queen",
+    "length": 218000,
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "ABBA",
+      "artist": {
+       "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+       "name": "ABBA",
+       "sort-name": "ABBA",
+       "disambiguation": "Swedish pop group",
+       "aliases": [
+        {
+         "sort-name": "아바",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "아바",
+         "locale": "ko",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny & Agnetha Frida",
+         "name": "Björn Benny & Agnetha Frida",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn + Benny + Anna + Frieda",
+         "name": "Björn + Benny + Anna + Frieda",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "bg",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny Agnetha & Anni-Frid",
+         "name": "Björn Benny Agnetha & Anni-Frid",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Abba",
+         "name": "Abba",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ᗅᗺᗷᗅ",
+         "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+         "name": "ᗅᗺᗷᗅ",
+         "locale": null,
+         "type": "Search hint",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "アバ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "アバ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "ru",
+         "type": "Artist name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "2003",
+    "releases": [
+     {
+      "id": "9389bf02-14a8-4fb8-8bcd-777cbfe04412",
+      "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+      "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+      "count": 1,
+      "title": "70’s & 80’s Party Tracks, Part Five",
+      "status": "Promotion",
+      "artist-credit": [
+       {
+        "name": "Various Artists",
+        "artist": {
+         "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+         "name": "Various Artists",
+         "sort-name": "Various Artists",
+         "disambiguation": "add compilations to this artist"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "16da950c-a6de-4565-bfef-683405591e8e",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "70’s & 80’s Party Tracks, Part Five",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "",
+      "country": "AU",
+      "release-events": [
+       {
+        "date": "",
+        "area": {
+         "id": "106e0bec-b638-3b37-b731-f53d507dc00e",
+         "name": "Australia",
+         "sort-name": "Australia",
+         "iso-3166-1-codes": [
+          "AU"
+         ]
+        }
+       }
+      ],
+      "track-count": 16,
+      "media": [
+       {
+        "id": "79781848-2e9f-38ec-b67c-c422dd1c9fc2",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "49d723a5-5b92-47bc-8cdd-efc1331a7022",
+          "number": "4",
+          "title": "Dancing Queen",
+          "length": 220055
+         }
+        ],
+        "track-count": 16,
+        "track-offset": 3
+       }
+      ]
+     },
+     {
+      "id": "e673e769-4bce-4796-a236-c411e9d3d19a",
+      "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+      "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+      "count": 2,
+      "title": "Classic Cuts Presents: 70s Night: The Definitive DJ Collection: A to B",
+      "status": "Promotion",
+      "artist-credit": [
+       {
+        "name": "Various Artists",
+        "artist": {
+         "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+         "name": "Various Artists",
+         "sort-name": "Various Artists",
+         "disambiguation": "add compilations to this artist"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "f19e68d9-8f6a-3e51-a9ab-8fceba332833",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Classic Cuts Presents: 70s Night: The Definitive DJ Collection: A to B",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "2003",
+      "country": "GB",
+      "release-events": [
+       {
+        "date": "2003",
+        "area": {
+         "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+         "name": "United Kingdom",
+         "sort-name": "United Kingdom",
+         "iso-3166-1-codes": [
+          "GB"
+         ]
+        }
+       }
+      ],
+      "track-count": 40,
+      "media": [
+       {
+        "id": "2aa7733e-185d-363a-ab45-63a82a800146",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "89c2f01a-5ed1-37a5-8d37-346d19329c64",
+          "number": "1",
+          "title": "Dancing Queen",
+          "length": 218000
+         }
+        ],
+        "track-count": 20,
+        "track-offset": 0
+       }
+      ]
+     },
+     {
+      "id": "46d3175f-f77c-4c4c-a0a5-f95f6ddc5ba0",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+      "count": 2,
+      "title": "Top 40 Hits of All Time, Volume 2",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "Various Artists",
+        "artist": {
+         "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+         "name": "Various Artists",
+         "sort-name": "Various Artists",
+         "disambiguation": "add compilations to this artist"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "f977670e-a91f-3c97-bf98-68b2b6ac5686",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Top 40 Hits of All Time, Volume 2",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "track-count": 40,
+      "media": [
+       {
+        "id": "506cebdd-0781-3c00-9773-c75936655479",
+        "position": 2,
+        "format": "CD",
+        "track": [
+         {
+          "id": "abc4dbca-e24b-476d-b73b-ed68e563537d",
+          "number": "1",
+          "title": "Dancing Queen",
+          "length": 217693
+         }
+        ],
+        "track-count": 20,
+        "track-offset": 0
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "fd460b97-e879-4214-a52b-fea96a17eef0",
+    "score": 100,
+    "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+    "title": "Dancing Queen",
+    "length": 231000,
+    "video": true,
+    "artist-credit": [
+     {
+      "name": "ABBA",
+      "artist": {
+       "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+       "name": "ABBA",
+       "sort-name": "ABBA",
+       "disambiguation": "Swedish pop group",
+       "aliases": [
+        {
+         "sort-name": "아바",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "아바",
+         "locale": "ko",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny & Agnetha Frida",
+         "name": "Björn Benny & Agnetha Frida",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn + Benny + Anna + Frieda",
+         "name": "Björn + Benny + Anna + Frieda",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "bg",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny Agnetha & Anni-Frid",
+         "name": "Björn Benny Agnetha & Anni-Frid",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Abba",
+         "name": "Abba",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ᗅᗺᗷᗅ",
+         "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+         "name": "ᗅᗺᗷᗅ",
+         "locale": null,
+         "type": "Search hint",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "アバ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "アバ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "ru",
+         "type": "Artist name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "2002-07-15",
+    "releases": [
+     {
+      "id": "b6d965b8-3804-484d-adea-c847624cd476",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 2,
+      "title": "Gold: Greatest Hits (CD/DVD special edition)",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "b69d665a-3eee-39f3-b156-58b122232304",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Gold: Greatest Hits",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "2010-12-03",
+      "country": "XE",
+      "release-events": [
+       {
+        "date": "2010-12-03",
+        "area": {
+         "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+         "name": "Europe",
+         "sort-name": "Europe",
+         "iso-3166-1-codes": [
+          "XE"
+         ]
+        }
+       }
+      ],
+      "track-count": 44,
+      "media": [
+       {
+        "id": "f1f27353-a5bb-31bf-b312-37c34bafb31a",
+        "position": 2,
+        "format": "DVD-Video",
+        "track": [
+         {
+          "id": "9d35797a-fe64-413a-971b-f73b6e8907af",
+          "number": "1",
+          "title": "Dancing Queen"
+         }
+        ],
+        "track-count": 25,
+        "track-offset": 0
+       }
+      ]
+     },
+     {
+      "id": "16b5c2c1-f323-4c07-b764-e5c125319157",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 2,
+      "title": "Gold: Greatest Hits",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "b69d665a-3eee-39f3-b156-58b122232304",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Gold: Greatest Hits",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "2004",
+      "country": "GB",
+      "release-events": [
+       {
+        "date": "2004",
+        "area": {
+         "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+         "name": "United Kingdom",
+         "sort-name": "United Kingdom",
+         "iso-3166-1-codes": [
+          "GB"
+         ]
+        }
+       }
+      ],
+      "track-count": 37,
+      "media": [
+       {
+        "id": "4e5bd182-74fa-38e8-8ef9-a8495a7087da",
+        "position": 2,
+        "format": "DVD-Video",
+        "track": [
+         {
+          "id": "2e327f10-a316-42f9-90fd-d3d8b6336a48",
+          "number": "1",
+          "title": "Dancing Queen",
+          "length": 231000
+         }
+        ],
+        "track-count": 18,
+        "track-offset": 0
+       }
+      ]
+     },
+     {
+      "id": "2e428c4a-862b-4d39-bbb7-00a3b58814fc",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 1,
+      "title": "Gold: Greatest Hits",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "b69d665a-3eee-39f3-b156-58b122232304",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Gold: Greatest Hits",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "2003",
+      "country": "US",
+      "release-events": [
+       {
+        "date": "2003",
+        "area": {
+         "id": "489ce91b-6658-3307-9877-795b68554c98",
+         "name": "United States",
+         "sort-name": "United States",
+         "iso-3166-1-codes": [
+          "US"
+         ]
+        }
+       }
+      ],
+      "track-count": 21,
+      "media": [
+       {
+        "id": "d34d0b20-4b02-3aa4-88f9-d5cbba48eab9",
+        "position": 1,
+        "format": "DVD-Video",
+        "track": [
+         {
+          "id": "08d6e192-e1ff-4da1-a115-7d7180276f26",
+          "number": "1",
+          "title": "Dancing Queen",
+          "length": 230000
+         }
+        ],
+        "track-count": 21,
+        "track-offset": 0
+       }
+      ]
+     },
+     {
+      "id": "3a4d0ec6-e764-4f73-9879-b37ed5da8992",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 1,
+      "title": "Gold: Greatest Hits",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "b69d665a-3eee-39f3-b156-58b122232304",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Gold: Greatest Hits",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "2003",
+      "country": "GB",
+      "release-events": [
+       {
+        "date": "2003",
+        "area": {
+         "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+         "name": "United Kingdom",
+         "sort-name": "United Kingdom",
+         "iso-3166-1-codes": [
+          "GB"
+         ]
+        }
+       }
+      ],
+      "track-count": 21,
+      "media": [
+       {
+        "id": "1393e7a4-ead4-3bfd-b2d1-4733a2343443",
+        "position": 1,
+        "format": "DVD-Video",
+        "track": [
+         {
+          "id": "08c42e6f-c1a2-4f6e-969c-3c80a997c0b4",
+          "number": "1",
+          "title": "Dancing Queen",
+          "length": 230000
+         }
+        ],
+        "track-count": 21,
+        "track-offset": 0
+       }
+      ]
+     },
+     {
+      "id": "3b266b22-56e1-4d17-989f-ce46f5e9e5a4",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 1,
+      "title": "Gold: Greatest Hits",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "b69d665a-3eee-39f3-b156-58b122232304",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Gold: Greatest Hits",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "2003",
+      "country": "XE",
+      "release-events": [
+       {
+        "date": "2003",
+        "area": {
+         "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+         "name": "Europe",
+         "sort-name": "Europe",
+         "iso-3166-1-codes": [
+          "XE"
+         ]
+        }
+       }
+      ],
+      "track-count": 21,
+      "media": [
+       {
+        "id": "58a4dd68-5963-3427-abce-87e158f35499",
+        "position": 1,
+        "format": "DVD-Video",
+        "track": [
+         {
+          "id": "6970a717-22ed-4f0a-b218-a8dda076e324",
+          "number": "1",
+          "title": "Dancing Queen",
+          "length": 230000
+         }
+        ],
+        "track-count": 21,
+        "track-offset": 0
+       }
+      ]
+     },
+     {
+      "id": "19512bda-ef3b-4e1d-85a8-a29a989143b9",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 3,
+      "title": "The Definitive Collection",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e2996feb-86b9-3550-88ec-f1c9c9af3961",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "The Definitive Collection",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "2004",
+      "country": "HK",
+      "release-events": [
+       {
+        "date": "2004",
+        "area": {
+         "id": "0373cdff-eac8-3fbc-92dc-36a607da06d1",
+         "name": "Hong Kong",
+         "sort-name": "Hong Kong",
+         "iso-3166-1-codes": [
+          "HK"
+         ]
+        }
+       }
+      ],
+      "track-count": 72,
+      "media": [
+       {
+        "id": "42226993-7976-316e-a5e6-25088c52c01a",
+        "position": 3,
+        "format": "DVD-Video",
+        "track": [
+         {
+          "id": "9666806c-bf85-42a3-9261-1a6ddf5450e2",
+          "number": "8",
+          "title": "Dancing Queen"
+         }
+        ],
+        "track-count": 35,
+        "track-offset": 7
+       }
+      ]
+     },
+     {
+      "id": "a1ac9964-7319-46c7-9504-ef5e15d20241",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 1,
+      "title": "The Definitive Collection",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e2996feb-86b9-3550-88ec-f1c9c9af3961",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "The Definitive Collection",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "2002-07-15",
+      "country": "US",
+      "release-events": [
+       {
+        "date": "2002-07-15",
+        "area": {
+         "id": "489ce91b-6658-3307-9877-795b68554c98",
+         "name": "United States",
+         "sort-name": "United States",
+         "iso-3166-1-codes": [
+          "US"
+         ]
+        }
+       }
+      ],
+      "track-count": 35,
+      "media": [
+       {
+        "id": "db7897ad-6758-3639-8a1a-3cf0872e97c0",
+        "position": 1,
+        "format": "DVD",
+        "track": [
+         {
+          "id": "a9edc188-e5be-389a-a38b-97db9de1d3e8",
+          "number": "8",
+          "title": "Dancing Queen",
+          "length": 231000
+         }
+        ],
+        "track-count": 35,
+        "track-offset": 7
+       }
+      ]
+     },
+     {
+      "id": "c2c73ead-faaa-3cb7-b094-4352ef7f25e6",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 3,
+      "title": "The Definitive Collection",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e2996feb-86b9-3550-88ec-f1c9c9af3961",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "The Definitive Collection",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "2007-10-01",
+      "country": "XE",
+      "release-events": [
+       {
+        "date": "2007-10-01",
+        "area": {
+         "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+         "name": "Europe",
+         "sort-name": "Europe",
+         "iso-3166-1-codes": [
+          "XE"
+         ]
+        }
+       }
+      ],
+      "track-count": 72,
+      "media": [
+       {
+        "id": "c1f51da8-4119-3775-92fa-c1215eab47f8",
+        "position": 3,
+        "format": "DVD",
+        "track": [
+         {
+          "id": "4e18089d-7030-3880-8b36-85e0881522aa",
+          "number": "8",
+          "title": "Dancing Queen",
+          "length": 231000
+         }
+        ],
+        "track-count": 35,
+        "track-offset": 7
+       }
+      ]
+     },
+     {
+      "id": "fa85ab8b-7863-3b9a-b7c5-2f6d19073135",
+      "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 3,
+      "title": "The Definitive Collection",
+      "status": "Official",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "e2996feb-86b9-3550-88ec-f1c9c9af3961",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "The Definitive Collection",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "date": "2005-11-11",
+      "country": "DE",
+      "release-events": [
+       {
+        "date": "2005-11-11",
+        "area": {
+         "id": "85752fda-13c4-31a3-bee5-0e5cb1f51dad",
+         "name": "Germany",
+         "sort-name": "Germany",
+         "iso-3166-1-codes": [
+          "DE"
+         ]
+        }
+       }
+      ],
+      "track-count": 72,
+      "media": [
+       {
+        "id": "947c7cfc-eeba-3998-ad14-114b53b617ca",
+        "position": 3,
+        "format": "DVD",
+        "track": [
+         {
+          "id": "ae94eaaf-9765-334d-9436-c62064b36c0c",
+          "number": "8",
+          "title": "Dancing Queen",
+          "length": 231000
+         }
+        ],
+        "track-count": 35,
+        "track-offset": 7
+       }
+      ]
+     }
+    ],
+    "isrcs": [
+     "SEAY87601020"
+    ],
+    "tags": [
+     {
+      "count": 1,
+      "name": "europop"
+     }
+    ]
+   },
+   {
+    "id": "8a9a2d47-7f7b-48a6-b3db-5a83e8192fdf",
+    "score": 100,
+    "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+    "title": "Dancing Queen",
+    "disambiguation": "live, 1979-09-24: Performing Arts Theatre, Aladdin Hotel, Las Vegas, NV, USA",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "ABBA",
+      "artist": {
+       "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+       "name": "ABBA",
+       "sort-name": "ABBA",
+       "disambiguation": "Swedish pop group",
+       "aliases": [
+        {
+         "sort-name": "아바",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "아바",
+         "locale": "ko",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny & Agnetha Frida",
+         "name": "Björn Benny & Agnetha Frida",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn + Benny + Anna + Frieda",
+         "name": "Björn + Benny + Anna + Frieda",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "bg",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny Agnetha & Anni-Frid",
+         "name": "Björn Benny Agnetha & Anni-Frid",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Abba",
+         "name": "Abba",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ᗅᗺᗷᗅ",
+         "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+         "name": "ᗅᗺᗷᗅ",
+         "locale": null,
+         "type": "Search hint",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "アバ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "アバ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "ru",
+         "type": "Artist name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "releases": [
+     {
+      "id": "bb43b443-e69c-4595-bfd1-b40da0e850e4",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 1,
+      "title": "1979‐09‐24: Performing Arts Theatre, Aladdin Hotel, Las Vegas, NV, USA",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "c6ff0bab-6bab-3f5c-b1db-74761277665c",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "1979‐09‐24: Performing Arts Theatre, Aladdin Hotel, Las Vegas, NV, USA",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "track-count": 9,
+      "media": [
+       {
+        "id": "cec05981-b1a2-3cab-b4f1-8f1f4245df72",
+        "position": 1,
+        "format": "Digital Media",
+        "track": [
+         {
+          "id": "5330f651-42f2-3fdd-8282-72f1065b04a0",
+          "number": "3",
+          "title": "Dancing Queen"
+         }
+        ],
+        "track-count": 9,
+        "track-offset": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "de689feb-7574-479b-9f36-6711bb59573b",
+    "score": 100,
+    "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+    "title": "Dancing Queen",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "ABBA",
+      "artist": {
+       "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+       "name": "ABBA",
+       "sort-name": "ABBA",
+       "disambiguation": "Swedish pop group",
+       "aliases": [
+        {
+         "sort-name": "아바",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "아바",
+         "locale": "ko",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny & Agnetha Frida",
+         "name": "Björn Benny & Agnetha Frida",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn + Benny + Anna + Frieda",
+         "name": "Björn + Benny + Anna + Frieda",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "bg",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny Agnetha & Anni-Frid",
+         "name": "Björn Benny Agnetha & Anni-Frid",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Abba",
+         "name": "Abba",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ᗅᗺᗷᗅ",
+         "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+         "name": "ᗅᗺᗷᗅ",
+         "locale": null,
+         "type": "Search hint",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "アバ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "アバ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "ru",
+         "type": "Artist name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "releases": [
+     {
+      "id": "380ffe4d-98d6-437d-b4ac-564ead25f586",
+      "status-id": "518ffc83-5cde-34df-8627-81bff5093d92",
+      "artist-credit-id": "949a7fd5-fe73-3e8f-922e-01ff4ca958f7",
+      "count": 1,
+      "title": "Peaches Party Sampler",
+      "status": "Promotion",
+      "artist-credit": [
+       {
+        "name": "Various Artists",
+        "artist": {
+         "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+         "name": "Various Artists",
+         "sort-name": "Various Artists",
+         "disambiguation": "add compilations to this artist"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "59f5753a-92e3-3cdf-a9c1-874edb431421",
+       "type-id": "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Peaches Party Sampler",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Compilation"
+       ],
+       "secondary-type-ids": [
+        "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+       ]
+      },
+      "track-count": 18,
+      "media": [
+       {
+        "id": "f9bcb5a5-2cc5-36e9-8aa4-cf6e17285fc3",
+        "position": 1,
+        "track": [
+         {
+          "id": "0689bea8-bda2-3853-867c-e8be3c774c25",
+          "number": "3",
+          "title": "Dancing Queen"
+         }
+        ],
+        "track-count": 18,
+        "track-offset": 2
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "c26bf777-3e9f-4402-ab89-b9f01a4c27c4",
+    "score": 100,
+    "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+    "title": "Dancing Queen",
+    "length": 225333,
+    "disambiguation": "live",
+    "video": null,
+    "artist-credit": [
+     {
+      "name": "ABBA",
+      "artist": {
+       "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+       "name": "ABBA",
+       "sort-name": "ABBA",
+       "disambiguation": "Swedish pop group",
+       "aliases": [
+        {
+         "sort-name": "아바",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "아바",
+         "locale": "ko",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny & Agnetha Frida",
+         "name": "Björn Benny & Agnetha Frida",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn + Benny + Anna + Frieda",
+         "name": "Björn + Benny + Anna + Frieda",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "bg",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Björn Benny Agnetha & Anni-Frid",
+         "name": "Björn Benny Agnetha & Anni-Frid",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "Abba",
+         "name": "Abba",
+         "locale": null,
+         "type": null,
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ᗅᗺᗷᗅ",
+         "type-id": "1937e404-b981-3cb7-8151-4c86ebfc8d8e",
+         "name": "ᗅᗺᗷᗅ",
+         "locale": null,
+         "type": "Search hint",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "アバ",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "アバ",
+         "locale": "ja",
+         "type": "Artist name",
+         "primary": true,
+         "begin-date": null,
+         "end-date": null
+        },
+        {
+         "sort-name": "ABBA",
+         "type-id": "894afba6-2816-3c24-8072-eadb66bd04bc",
+         "name": "АББА",
+         "locale": "ru",
+         "type": "Artist name",
+         "primary": null,
+         "begin-date": null,
+         "end-date": null
+        }
+       ]
+      }
+     }
+    ],
+    "first-release-date": "1994",
+    "releases": [
+     {
+      "id": "b22da196-cacd-402b-9099-83a427363d99",
+      "status-id": "1156806e-d06a-38bd-83f0-cf2284a808b9",
+      "artist-credit-id": "6c7a1871-1858-3139-a51c-5181f6804ee7",
+      "count": 1,
+      "title": "Sweet Dreams Are Made of This",
+      "status": "Bootleg",
+      "artist-credit": [
+       {
+        "name": "ABBA",
+        "artist": {
+         "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+         "name": "ABBA",
+         "sort-name": "ABBA",
+         "disambiguation": "Swedish pop group"
+        }
+       }
+      ],
+      "release-group": {
+       "id": "879105d3-cc59-495f-ad94-0a69de006b46",
+       "type-id": "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0",
+       "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+       "title": "Sweet Dreams Are Made of This",
+       "primary-type": "Album",
+       "secondary-types": [
+        "Live"
+       ],
+       "secondary-type-ids": [
+        "6fd474e2-6b58-3102-9d17-d6f7eb7da0a0"
+       ]
+      },
+      "date": "1994",
+      "country": "GB",
+      "release-events": [
+       {
+        "date": "1994",
+        "area": {
+         "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+         "name": "United Kingdom",
+         "sort-name": "United Kingdom",
+         "iso-3166-1-codes": [
+          "GB"
+         ]
+        }
+       }
+      ],
+      "track-count": 16,
+      "media": [
+       {
+        "id": "f54b1c5a-4fd6-370e-a489-3194ffa5d685",
+        "position": 1,
+        "format": "CD",
+        "track": [
+         {
+          "id": "7e0c7540-a853-3bc8-ae1b-0424f3b494cc",
+          "number": "16",
+          "title": "Dancing Queen",
+          "length": 225333
+         }
+        ],
+        "track-count": 16,
+        "track-offset": 15
+       }
+      ]
+     }
+    ],
+    "tags": [
+     {
+      "count": 2,
+      "name": "pop"
+     },
+     {
+      "count": 1,
+      "name": "disco"
+     },
+     {
+      "count": 1,
+      "name": "europop"
+     }
+    ]
+   }
+  ]
+ }
+}

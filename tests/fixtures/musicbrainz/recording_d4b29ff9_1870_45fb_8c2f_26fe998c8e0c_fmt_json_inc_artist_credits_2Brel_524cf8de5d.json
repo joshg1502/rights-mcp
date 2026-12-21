@@ -1,0 +1,109 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/d4b29ff9-1870-45fb-8c2f-26fe998c8e0c?fmt=json&inc=artist-credits%2Breleases%2Bisrcs%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "length": 298293,
+  "title": "Running Up That Hill",
+  "relations": [
+   {
+    "target-type": "work",
+    "attributes": [],
+    "target-credit": "",
+    "attribute-values": {},
+    "begin": null,
+    "direction": "forward",
+    "end": null,
+    "ended": false,
+    "work": {
+     "title": "Running Up That Hill",
+     "type": "Song",
+     "languages": [
+      "eng"
+     ],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "id": "0dffe206-0a59-34e3-996e-665b8638ff76",
+     "language": "eng",
+     "iswcs": [
+      "T-010.003.164-8"
+     ],
+     "disambiguation": "",
+     "attributes": []
+    },
+    "attribute-ids": {},
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "source-credit": "",
+    "type": "performance"
+   }
+  ],
+  "artist-credit": [
+   {
+    "artist": {
+     "disambiguation": "",
+     "name": "Kate Bush",
+     "id": "4b585938-f271-45e2-b19a-91c634b5e396",
+     "country": "GB",
+     "sort-name": "Bush, Kate",
+     "type": "Person",
+     "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+    },
+    "name": "Kate Bush",
+    "joinphrase": ""
+   }
+  ],
+  "releases": [
+   {
+    "date": "1996",
+    "text-representation": {
+     "script": "Latn",
+     "language": "eng"
+    },
+    "title": "Drivin Hits",
+    "barcode": "724385259425",
+    "id": "2bcd7a30-0517-49fa-9e4c-77f1cbbf14dc",
+    "release-events": [
+     {
+      "date": "1996",
+      "area": {
+       "type-id": null,
+       "iso-3166-1-codes": [
+        "GB"
+       ],
+       "type": null,
+       "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+       "sort-name": "United Kingdom",
+       "disambiguation": "",
+       "name": "United Kingdom"
+      }
+     }
+    ],
+    "country": "GB",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "joinphrase": "",
+      "artist": {
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "country": null,
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "sort-name": "Various Artists"
+      }
+     }
+    ],
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+    "packaging-id": null,
+    "status": "Official",
+    "quality": "normal",
+    "disambiguation": "",
+    "packaging": null
+   }
+  ],
+  "video": false,
+  "isrcs": [],
+  "disambiguation": "",
+  "id": "d4b29ff9-1870-45fb-8c2f-26fe998c8e0c",
+  "first-release-date": "1996"
+ }
+}

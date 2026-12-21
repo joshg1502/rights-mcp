@@ -1,0 +1,63 @@
+{
+ "url": "https://musicbrainz.org/ws/2/isrc/USSM20301088?fmt=json&inc=artist-credits%2Breleases%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "isrc": "USSM20301088",
+  "recordings": [
+   {
+    "title": "Billie Jean",
+    "disambiguation": "",
+    "id": "3c5801f0-0380-41fe-ae7a-e945ebd89e1b",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Michael Jackson",
+      "artist": {
+       "country": "US",
+       "disambiguation": "“King of Pop”",
+       "sort-name": "Jackson, Michael",
+       "type": "Person",
+       "name": "Michael Jackson",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "id": "f27ec8db-af05-4f36-916e-3d57f91ecf5e"
+      }
+     }
+    ],
+    "length": 295000,
+    "relations": [
+     {
+      "end": null,
+      "attribute-values": {},
+      "work": {
+       "iswcs": [
+        "T-070.233.007-1"
+       ],
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+       "type": "Song",
+       "language": "eng",
+       "id": "19fff9d4-5a0b-3afd-ba7b-eb59d5f09d08",
+       "attributes": [],
+       "languages": [
+        "eng"
+       ],
+       "title": "Billie Jean",
+       "disambiguation": ""
+      },
+      "begin": null,
+      "attributes": [],
+      "ended": false,
+      "target-credit": "",
+      "type": "performance",
+      "target-type": "work",
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+      "attribute-ids": {},
+      "direction": "forward",
+      "source-credit": ""
+     }
+    ],
+    "video": true,
+    "first-release-date": "2001"
+   }
+  ]
+ }
+}

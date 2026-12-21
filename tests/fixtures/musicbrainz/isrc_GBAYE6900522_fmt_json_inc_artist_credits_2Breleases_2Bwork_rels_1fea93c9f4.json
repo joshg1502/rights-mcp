@@ -4,62 +4,62 @@
  "body": {
   "recordings": [
    {
-    "title": "Astronomy Domine",
-    "disambiguation": "live, 1969-04-27: Mothers Club, Birmingham, England, UK",
-    "artist-credit": [
-     {
-      "artist": {
-       "type": "Group",
-       "name": "Pink Floyd",
-       "country": "GB",
-       "disambiguation": "",
-       "sort-name": "Pink Floyd",
-       "id": "83d91898-7763-47d7-b03b-b92132375c47",
-       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
-      },
-      "joinphrase": "",
-      "name": "Pink Floyd"
-     }
-    ],
-    "id": "e9c5b049-4bcd-4556-a86b-8759d1ac26fb",
     "relations": [
      {
-      "type": "performance",
-      "target-type": "work",
-      "target-credit": "",
-      "source-credit": "",
-      "attribute-ids": {
-       "live": "70007db6-a8bc-46d7-a770-80e6a0bb551a"
-      },
       "direction": "forward",
-      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+      "source-credit": "",
+      "target-credit": "",
       "work": {
-       "title": "Astronomy Domine",
-       "disambiguation": "",
-       "attributes": [],
-       "id": "0e49662c-6896-3079-b81f-9fecf67832bb",
-       "languages": [
-        "eng"
-       ],
-       "type": "Song",
        "language": "eng",
+       "attributes": [],
+       "type": "Song",
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+       "id": "0e49662c-6896-3079-b81f-9fecf67832bb",
        "iswcs": [
         "T-010.164.401-2"
        ],
-       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+       "languages": [
+        "eng"
+       ],
+       "title": "Astronomy Domine",
+       "disambiguation": ""
       },
-      "attribute-values": {},
-      "end": "1969-04-27",
-      "ended": true,
       "attributes": [
        "live"
       ],
-      "begin": "1969-04-27"
+      "type": "performance",
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+      "begin": "1969-04-27",
+      "target-type": "work",
+      "ended": true,
+      "end": "1969-04-27",
+      "attribute-values": {},
+      "attribute-ids": {
+       "live": "70007db6-a8bc-46d7-a770-80e6a0bb551a"
+      }
      }
     ],
     "length": 510000,
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Pink Floyd",
+      "artist": {
+       "type": "Group",
+       "id": "83d91898-7763-47d7-b03b-b92132375c47",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "name": "Pink Floyd",
+       "disambiguation": "",
+       "country": "GB",
+       "sort-name": "Pink Floyd"
+      }
+     }
+    ],
+    "id": "e9c5b049-4bcd-4556-a86b-8759d1ac26fb",
+    "first-release-date": "1969-10-25",
+    "title": "Astronomy Domine",
     "video": false,
-    "first-release-date": "1969-10-25"
+    "disambiguation": "live, 1969-04-27: Mothers Club, Birmingham, England, UK"
    }
   ],
   "isrc": "GBAYE6900522"

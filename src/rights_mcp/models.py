@@ -240,3 +240,73 @@ class GetWorkOutput(LookupOutput):
 class SearchRecordingsOutput(LookupOutput):
     query: str | None = Field(default=None, description="The Lucene query sent to MusicBrainz.")
     candidates: list[SearchCandidate] = Field(default_factory=list)
+
+
+# ---------------------------------------------------------------------------
+# reconcile_catalogue
+# ---------------------------------------------------------------------------
+
+RowStatus = Literal[
+    "matched",
+    "matched_with_discrepancies",
+    "ambiguous",
+    "not_found",
+    "invalid_input",
+    "lookup_failed",
+]
+DiscrepancyKind = Literal[
+    "invalid_identifier",
+    "title_mismatch",
+    "artist_mismatch",
+    "duration_mismatch",
+    "missing_iswc",
+    "iswc_conflict",
+    "isrc_multiple_recordings",
+    "isrc_not_in_musicbrainz",
+]
+
+
+class Discrepancy(Model):
+    kind: DiscrepancyKind
+    message: str
+    csv_value: str | None = None
+    musicbrainz_value: str | None = None
+
+
+class SuggestedFill(Model):
+    column: Literal["iswc", "isrc"]
+    value: str
+    reason: str
+
+
+class ReconciledRow(Model):
+    row_number: int = Field(description="1 = the first data row (line 2 of the file).")
+    status: RowStatus
+    confidence: float = Field(ge=0, le=1)
+    matched_by: Literal["isrc", "search"] | None = None
+    musicbrainz_title: str | None = None
+    musicbrainz_artist: str | None = None
+    discrepancies: list[Discrepancy] = Field(default_factory=list)
+    suggested_fills: list[SuggestedFill] = Field(default_factory=list)
+    musicbrainz_url: str | None = None
+    note: str | None = None
+
+
+class ReconcileSummary(Model):
+    rows_in_file: int
+    rows_processed: int
+    rows_skipped: int = Field(description="Rows beyond max_rows that were not processed.")
+    counts: dict[str, int] = Field(description="Number of rows per status.")
+    discrepancy_counts: dict[str, int] = Field(default_factory=dict)
+    suggested_fills: int = 0
+    columns_used: dict[str, str] = Field(description="Field -> CSV header actually used.")
+    estimated_seconds: float
+    actual_seconds: float
+    upstream_requests: int = Field(description="Requests that missed the cache.")
+
+
+class ReconcileOutput(ToolOutput):
+    summary: ReconcileSummary | None = None
+    rows: list[ReconciledRow] = Field(default_factory=list)
+    report_path: str | None = None
+    sources: list[Source] = Field(default_factory=list)

@@ -1,0 +1,112 @@
+{
+ "url": "https://musicbrainz.org/ws/2/recording/f1b31f80-f59f-4ddb-9333-6805a21a55b3?fmt=json&inc=artist-credits%2Breleases%2Bisrcs%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "relations": [
+   {
+    "ended": false,
+    "type": "performance",
+    "target-credit": "",
+    "target-type": "work",
+    "work": {
+     "id": "f693f5ed-10fc-31c6-87c3-01cb47dd27a0",
+     "title": "Dancing Queen",
+     "attributes": [],
+     "disambiguation": "",
+     "type": "Song",
+     "languages": [
+      "eng"
+     ],
+     "iswcs": [
+      "T-000.000.001-0",
+      "T-912.258.311-3"
+     ],
+     "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6",
+     "language": "eng"
+    },
+    "type-id": "a3005666-a872-32c3-ad06-98af558e99b0",
+    "source-credit": "",
+    "attribute-values": {},
+    "end": null,
+    "direction": "forward",
+    "attribute-ids": {},
+    "begin": null,
+    "attributes": []
+   }
+  ],
+  "video": false,
+  "length": 231000,
+  "first-release-date": "2023-12-01",
+  "id": "f1b31f80-f59f-4ddb-9333-6805a21a55b3",
+  "artist-credit": [
+   {
+    "joinphrase": "",
+    "name": "ABBA",
+    "artist": {
+     "disambiguation": "Swedish pop group",
+     "sort-name": "ABBA",
+     "country": "SE",
+     "id": "d87e52c5-bb8d-4da8-b941-9f4928627dc8",
+     "name": "ABBA",
+     "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+     "type": "Group"
+    }
+   }
+  ],
+  "isrcs": [
+   "SEAYD7601020"
+  ],
+  "title": "Dancing Queen",
+  "releases": [
+   {
+    "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+    "quality": "normal",
+    "barcode": "00602458889918",
+    "status": "Official",
+    "packaging": "None",
+    "date": "2023-12-01",
+    "title": "Party Until the End",
+    "id": "6a849dc4-e33f-4699-9f21-adb29fb8cbcd",
+    "text-representation": {
+     "language": "eng",
+     "script": "Latn"
+    },
+    "country": "XW",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "joinphrase": "",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "disambiguation": "add compilations to this artist",
+       "country": null,
+       "sort-name": "Various Artists",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+      }
+     }
+    ],
+    "release-events": [
+     {
+      "date": "2023-12-01",
+      "area": {
+       "type": null,
+       "iso-3166-1-codes": [
+        "XW"
+       ],
+       "type-id": null,
+       "id": "525d4e18-3d00-31b9-a58b-a146a916de8f",
+       "name": "[Worldwide]",
+       "sort-name": "[Worldwide]",
+       "disambiguation": ""
+      }
+     }
+    ],
+    "disambiguation": "",
+    "status-id": "4e304316-386d-3409-af2e-78857eec5cfe"
+   }
+  ],
+  "disambiguation": ""
+ }
+}

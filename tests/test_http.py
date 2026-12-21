@@ -112,7 +112,7 @@ async def test_other_errors(fake_clock: FakeClock) -> None:
 @respx.mock
 async def test_network_error(fake_clock: FakeClock) -> None:
     respx.get(URL).mock(side_effect=httpx.ConnectError("boom"))
-    with pytest.raises(UpstreamError, match="Could not reach"):
+    with pytest.raises(UpstreamError, match="Could not reach MusicBrainz after 4 attempts"):
         await make_client(fake_clock).get_json("isrc/GBAYE0601498", {"fmt": "json"})
 
 
@@ -200,5 +200,5 @@ async def test_timeout_is_retried(fake_clock: FakeClock) -> None:
 @respx.mock
 async def test_repeated_timeouts_give_upstream_error(fake_clock: FakeClock) -> None:
     respx.get(URL).mock(side_effect=httpx.ReadTimeout("slow"))
-    with pytest.raises(UpstreamError, match="did not respond in time"):
+    with pytest.raises(UpstreamError, match="after 4 attempts: slow"):
         await make_client(fake_clock).get_json("isrc/GBAYE0601498", {"fmt": "json"})

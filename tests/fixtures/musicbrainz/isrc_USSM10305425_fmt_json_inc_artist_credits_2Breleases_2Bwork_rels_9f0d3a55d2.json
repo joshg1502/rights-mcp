@@ -1,0 +1,100 @@
+{
+ "url": "https://musicbrainz.org/ws/2/isrc/USSM10305425?fmt=json&inc=artist-credits%2Breleases%2Bwork-rels",
+ "status": 200,
+ "body": {
+  "recordings": [
+   {
+    "disambiguation": "",
+    "video": false,
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Beyoncé",
+      "artist": {
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "sort-name": "Beyoncé",
+       "type": "Person",
+       "country": "US",
+       "disambiguation": "",
+       "name": "Beyoncé",
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df"
+      }
+     }
+    ],
+    "title": "Crazy in Love",
+    "relations": [],
+    "first-release-date": "2004-09-01",
+    "length": 357000,
+    "id": "355997a2-adfd-479f-9a77-5bea04540227"
+   },
+   {
+    "first-release-date": "2003-03-10",
+    "relations": [
+     {
+      "target-credit": "",
+      "work": {
+       "iswcs": [
+        "T-071.868.182-3"
+       ],
+       "attributes": [],
+       "id": "e526fb3d-f0e7-325e-a934-546a9e82b5ce",
+       "type": "Song",
+       "disambiguation": "",
+       "languages": [
+        "eng"
+       ],
+       "title": "Crazy in Love",
+       "language": "eng",
+       "type-id": "f061270a-2fd6-32f1-a641-f0f8676d14e6"
+      },
+      "attribute-ids": {},
+      "attributes": [],
+      "ended": false,
+      "source-credit": "",
+      "type": "performance",
+      "end": null,
+      "direction": "forward",
+      "begin": null,
+      "attribute-values": {},
+      "target-type": "work",
+      "type-id": "a3005666-a872-32c3-ad06-98af558e99b0"
+     }
+    ],
+    "id": "ce547594-5199-49a2-9cb7-ff39e64a469f",
+    "length": 235933,
+    "disambiguation": "album version",
+    "title": "Crazy in Love",
+    "artist-credit": [
+     {
+      "joinphrase": " feat. ",
+      "name": "Beyoncé",
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "Beyoncé",
+       "disambiguation": "",
+       "country": "US",
+       "type": "Person",
+       "id": "859d0860-d480-4efd-970c-c05d5f1776b8",
+       "sort-name": "Beyoncé"
+      }
+     },
+     {
+      "artist": {
+       "type-id": "b6e035f4-3ce9-331c-97df-83397230b0df",
+       "name": "JAŸ-Z",
+       "disambiguation": "US rapper",
+       "country": "US",
+       "type": "Person",
+       "id": "f82bcf78-5b69-4622-a5ef-73800768d9ac",
+       "sort-name": "Jay-Z"
+      },
+      "name": "Jay-Z",
+      "joinphrase": ""
+     }
+    ],
+    "video": false
+   }
+  ],
+  "isrc": "USSM10305425"
+ }
+}
