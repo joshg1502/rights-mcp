@@ -14,7 +14,7 @@ from platformdirs import user_cache_dir
 
 from rights_mcp import __version__
 
-PROJECT_URL = "https://github.com/joshuagrant/rights-mcp"
+PROJECT_URL = "https://github.com/joshg1502/rights-mcp"
 DEFAULT_CACHE_TTL_DAYS = 7.0
 
 
@@ -47,7 +47,11 @@ def load_settings() -> Settings:
     except ValueError:
         ttl = DEFAULT_CACHE_TTL_DAYS
     cache_dir_raw = os.environ.get("RIGHTS_MCP_CACHE_DIR", "").strip()
-    cache_dir = Path(cache_dir_raw) if cache_dir_raw else Path(user_cache_dir("rights-mcp"))
+    cache_dir = (
+        Path(cache_dir_raw)
+        if cache_dir_raw
+        else Path(user_cache_dir("rights-mcp", appauthor=False))
+    )
     token = os.environ.get("DISCOGS_TOKEN", "").strip() or None
     return Settings(
         contact=os.environ.get("RIGHTS_MCP_CONTACT", "").strip() or PROJECT_URL,

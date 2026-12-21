@@ -1,0 +1,22 @@
+# Changelog
+
+All notable changes to this project are recorded here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/).
+
+## [0.1.0] - 2026-12-21
+
+First release.
+
+### Added
+- `validate_identifiers`: offline validation of ISRC, ISWC (with check digit), UPC-A and
+  EAN-13 (GS1 check digit), IPI name numbers (format only) and MusicBrainz IDs.
+- `lookup_isrc`, `lookup_iswc`, `get_work` and `search_recordings` against MusicBrainz.
+- `check_splits`: offline checks of publishing and master split sheets, from rows or a CSV.
+- `reconcile_catalogue`: checks a catalogue CSV against MusicBrainz, reports discrepancies
+  and suggested ISWC/ISRC fills, writes a report CSV and reports progress.
+- `discogs_search` (optional, needs `DISCOGS_TOKEN`).
+- `clean_my_catalogue` prompt.
+- Process-wide 1 request/second rate limiter per upstream service, retry with backoff
+  on 503/429 and connection failures, and a SQLite response cache (7-day TTL).
+- Example catalogue and split sheet in `examples/`.

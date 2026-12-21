@@ -25,8 +25,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/joshuagrant/rights-mcp"
-Issues = "https://github.com/joshuagrant/rights-mcp/issues"
+Homepage = "https://github.com/joshg1502/rights-mcp"
+Issues = "https://github.com/joshg1502/rights-mcp/issues"
 
 [project.scripts]
 rights-mcp = "rights_mcp.server:main"
