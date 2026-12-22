@@ -2,7 +2,7 @@
 
 An MCP server that lets Claude and other AI assistants check music catalogue data (ISRCs, ISWCs, barcodes, writer splits) against MusicBrainz and Discogs instead of guessing.
 
-![Demo](docs/demo.gif)
+![Demo: rights-mcp validating identifiers and reconciling a catalogue](https://raw.githubusercontent.com/joshg1502/rights-mcp/main/docs/demo.gif)
 
 ## What you can ask Claude
 

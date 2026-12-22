@@ -11,3 +11,9 @@ htmlcov/
 .ruff_cache/
 *_rights-mcp_report.csv
 .fixture-cache/
+
+# Demo video (docs/demo-video)
+node_modules/
+docs/demo-video/out/
+
+.DS_Store
