@@ -16,7 +16,40 @@ Once it is installed, you can ask things like:
 
 Every answer that comes from a database includes a link to the record, so you can check it.
 
-## Quick start: Claude Desktop
+## Quick start: Claude Desktop extension (easiest)
+
+No terminal and no config files.
+
+1. **Download [rights-mcp.mcpb](https://github.com/joshg1502/rights-mcp/releases/latest/download/rights-mcp.mcpb)** (the Claude Desktop extension).
+2. **Double-click the file.** Claude Desktop opens and asks whether to install rights-mcp. Click *Install*.
+3. **Optional:** to turn on Discogs search, paste a free [Discogs token](https://www.discogs.com/settings/developers) into the extension's settings. Everything else works without it.
+
+The first time it starts, Claude Desktop downloads what rights-mcp needs, which can take a minute.
+
+## Let Claude set it up for you
+
+If you use Claude Code, or Claude Desktop with access to your computer, copy this and paste it into a new chat. Claude does the steps and asks you before each one. In a normal chat without computer access, Claude walks you through them instead.
+
+```text
+Please set up the rights-mcp tool for me in Claude Desktop (https://github.com/joshg1502/rights-mcp).
+I'm not technical. If you can run commands on my computer, do the steps for me and explain each
+one in plain English first. If you can't, walk me through them one at a time.
+
+1. Check whether uv is installed by running: uvx --version
+   If it isn't, install it with the official installer from https://docs.astral.sh/uv/
+2. Find the full path to uvx (macOS/Linux: which uvx, Windows: where uvx).
+3. Make a backup copy of the Claude Desktop config file, then open it:
+   - macOS: ~/Library/Application Support/Claude/claude_desktop_config.json
+   - Windows: %APPDATA%\Claude\claude_desktop_config.json
+   If it doesn't exist, create it containing {}.
+4. Inside "mcpServers" (create it if missing), add this entry without removing anything else:
+   "rights-mcp": { "command": "<full path to uvx from step 2>", "args": ["rights-mcp"] }
+5. Check the file is still valid JSON.
+6. Tell me to quit Claude Desktop completely and reopen it, then to try asking:
+   "Are these codes valid? GBUM71029604, T-034.524.680-2"
+```
+
+## Manual setup: Claude Desktop config file
 
 1. **Install uv** (a small tool that downloads and runs Python programs). You only need to do this once.
    - macOS: open Terminal and run `curl -LsSf https://astral.sh/uv/install.sh | sh`
@@ -138,7 +171,11 @@ uv run python scripts/record_fixtures.py --example-only  # just examples/messy_c
 DISCOGS_TOKEN=... uv run python scripts/record_fixtures.py --discogs --no-musicbrainz
 ```
 
-The recorder resumes where it stopped if interrupted; pass `--fresh` to start over. Design choices and deviations from the original spec are in [`docs/DECISIONS.md`](docs/DECISIONS.md).
+The recorder resumes where it stopped if interrupted; pass `--fresh` to start over.
+
+### Releasing
+
+Bump `__version__` in `src/rights_mcp/__init__.py`, the `version` in `extension/manifest.json`, and both the `version` and the `rights-mcp==` pin in `extension/pyproject.toml` (a test checks they agree). Add a `CHANGELOG.md` entry, then push a matching `v*` tag. The release workflow publishes to PyPI, builds the Claude Desktop extension (`extension/`, packed with `npx @anthropic-ai/mcpb pack`), and creates the GitHub release with the changelog notes and all files attached. Design choices and deviations from the original spec are in [`docs/DECISIONS.md`](docs/DECISIONS.md).
 
 ## Licence
 

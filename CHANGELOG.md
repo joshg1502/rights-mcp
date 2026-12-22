@@ -4,6 +4,17 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+- Claude Desktop extension (`rights-mcp.mcpb`, built from `extension/`): install by
+  double-clicking, with an optional Discogs token setting. Attached to each GitHub release.
+- README: a copy-and-paste prompt that lets Claude set rights-mcp up, and an animated demo.
+
+### Changed
+- The "Discogs not enabled" hint now also explains where to put the token when using the
+  Claude Desktop extension.
+
 ## [0.1.0] - 2026-12-21
 
 First release.

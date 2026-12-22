@@ -1,6 +1,7 @@
 # Demo GIF source
 
-This folder holds the [Remotion](https://www.remotion.dev) project that makes `docs/demo.gif`.
+This folder holds the [Remotion](https://www.remotion.dev) project that makes `docs/demo.gif` and the
+Claude Desktop extension icon (`extension/icon.png`).
 It is not part of the Python package.
 
 To rebuild the GIF you need Node 18 or later and `ffmpeg`:
@@ -10,6 +11,7 @@ cd docs/demo-video
 npm ci
 npm run build    # renders out/demo.mp4, then writes ../demo.gif
 npm run studio   # optional: preview and tweak in the browser
+npm run icon     # renders the extension icon to ../../extension/icon.png
 ```
 
 All scenes are in `src/Demo.tsx`. The results it shows were copied from real runs of

@@ -1,0 +1,63 @@
+{
+  "manifest_version": "0.4",
+  "name": "rights-mcp",
+  "display_name": "rights-mcp: music catalogue checks",
+  "version": "0.1.0",
+  "description": "Check ISRCs, ISWCs, barcodes and writer splits against MusicBrainz and Discogs instead of guessing.",
+  "long_description": "rights-mcp lets Claude check music catalogue data. It validates ISRC, ISWC, UPC/EAN, IPI and MusicBrainz IDs offline, looks recordings and works up in MusicBrainz, checks split sheets add up, and reconciles a whole catalogue CSV, writing a report next to it without changing your file. Every database answer links to its source record. It only reads data: it never writes to MusicBrainz or Discogs, and it sends at most one request a second to each.",
+  "author": {
+    "name": "Joshua Grant",
+    "url": "https://github.com/joshg1502"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joshg1502/rights-mcp.git"
+  },
+  "homepage": "https://github.com/joshg1502/rights-mcp",
+  "documentation": "https://github.com/joshg1502/rights-mcp#readme",
+  "support": "https://github.com/joshg1502/rights-mcp/issues",
+  "icon": "icon.png",
+  "server": {
+    "type": "uv",
+    "entry_point": "src/server.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": ["run", "--directory", "${__dirname}", "src/server.py"],
+      "env": {
+        "DISCOGS_TOKEN": "${user_config.discogs_token}"
+      }
+    }
+  },
+  "user_config": {
+    "discogs_token": {
+      "type": "string",
+      "title": "Discogs token (optional)",
+      "description": "Turns on Discogs search. Get a free personal token at https://www.discogs.com/settings/developers. Leave blank to use MusicBrainz only.",
+      "sensitive": true,
+      "required": false
+    }
+  },
+  "tools": [
+    { "name": "validate_identifiers", "description": "Validate ISRC, ISWC, UPC/EAN, IPI and MusicBrainz IDs offline: format, check digits, normalised form." },
+    { "name": "check_splits", "description": "Check publishing or master split sheets for totals that aren't 100%, duplicates and missing IPIs, offline." },
+    { "name": "lookup_isrc", "description": "Look up a recording in MusicBrainz by its ISRC, with releases and the song's ISWC." },
+    { "name": "lookup_iswc", "description": "Look up a song in MusicBrainz by its ISWC, with writers and publishers." },
+    { "name": "get_work", "description": "Get one musical work from MusicBrainz by its MusicBrainz ID, with recordings and ISRCs." },
+    { "name": "search_recordings", "description": "Search MusicBrainz for recordings by title and artist when there is no ISRC." },
+    { "name": "reconcile_catalogue", "description": "Check a whole catalogue CSV against MusicBrainz and write a report CSV next to it." },
+    { "name": "discogs_search", "description": "Search Discogs for releases, labels, catalogue numbers and barcodes (needs a Discogs token)." }
+  ],
+  "prompts_generated": true,
+  "keywords": ["music", "isrc", "iswc", "musicbrainz", "discogs", "royalties", "metadata", "catalogue"],
+  "license": "MIT",
+  "privacy_policies": [
+    "https://metabrainz.org/privacy",
+    "https://www.discogs.com/help/doc/privacy-policy"
+  ],
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": {
+      "python": ">=3.11"
+    }
+  }
+}

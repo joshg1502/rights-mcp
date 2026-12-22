@@ -48,3 +48,35 @@ jobs:
           path: dist/
 
       - uses: pypa/gh-action-pypi-publish@release/v1
+
+  github-release:
+    name: GitHub release with Claude Desktop extension
+    # After PyPI, because the extension installs this exact version from PyPI.
+    needs: publish
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist/
+
+      - name: Build the Claude Desktop extension
+        # A fixed file name keeps .../releases/latest/download/rights-mcp.mcpb working.
+        run: npx -y @anthropic-ai/mcpb@2.1.2 pack extension dist/rights-mcp.mcpb
+
+      - name: Create the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          awk -v v="$version" 'index($0, "## [" v "]") == 1 {f=1; next} /^## \[/ {f=0} f' CHANGELOG.md > notes.md
+          {
+            echo
+            echo "**Claude Desktop:** download \`rights-mcp.mcpb\` below and double-click it."
+            echo "**Other clients:** \`uvx rights-mcp\` ([PyPI](https://pypi.org/project/rights-mcp/$version/))."
+          } >> notes.md
+          gh release create "$GITHUB_REF_NAME" --verify-tag --title "$GITHUB_REF_NAME" --notes-file notes.md dist/*

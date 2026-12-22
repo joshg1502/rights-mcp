@@ -446,7 +446,9 @@ DISCOGS_NOT_CONFIGURED = ErrorInfo(
     message="Discogs search is not enabled because the DISCOGS_TOKEN environment variable is "
     "not set.",
     hint=(
-        f"Create a free personal access token at {TOKEN_SETTINGS_URL}, then add "
+        f"Create a free personal access token at {TOKEN_SETTINGS_URL}. If you installed the "
+        "Claude Desktop extension, paste it into the rights-mcp extension's settings in Claude "
+        "Desktop. Otherwise add "
         '"DISCOGS_TOKEN": "<token>" to the "env" section of the rights-mcp entry in your MCP '
         "client config and restart the client. MusicBrainz tools work without it."
     ),

@@ -1,0 +1,11 @@
+# Dependencies for the Claude Desktop extension (see manifest.json). Claude Desktop installs
+# these with uv when the extension is installed. The pin must match manifest.json "version";
+# tests/test_extension.py checks this.
+[project]
+name = "rights-mcp-extension"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["rights-mcp==0.1.0"]
+
+[tool.uv]
+package = false

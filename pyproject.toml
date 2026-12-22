@@ -92,4 +92,4 @@ branch = true
 cache-keys = [{ file = "pyproject.toml" }, { file = "src/rights_mcp/__init__.py" }]
 
 [tool.hatch.build.targets.sdist]
-exclude = ["PRD.md", ".github", ".python-version", ".fixture-cache", "docs/demo-video", "docs/demo.gif"]
+exclude = ["PRD.md", ".github", ".python-version", ".fixture-cache", "docs/demo-video", "docs/demo.gif", "extension"]

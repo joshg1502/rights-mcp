@@ -47,3 +47,5 @@ jobs:
       - run: uv build
       - name: Check the entry point is in the wheel
         run: unzip -p dist/*.whl '*/entry_points.txt' | grep -q '^rights-mcp = rights_mcp.server:main'
+      - name: Check the Claude Desktop extension packs
+        run: npx -y @anthropic-ai/mcpb@2.1.2 pack extension dist/rights-mcp.mcpb
