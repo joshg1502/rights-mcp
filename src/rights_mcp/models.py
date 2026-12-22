@@ -323,9 +323,20 @@ class DiscogsResult(Model):
     title: str
     year: str | None = None
     label: str | None = Field(default=None, description="First label listed.")
-    labels: list[str] = Field(default_factory=list)
+    labels: list[str] = Field(
+        default_factory=list,
+        description="Labels and companies Discogs lists for the release, once each.",
+    )
     catalogue_number: str | None = None
-    barcodes: list[str] = Field(default_factory=list)
+    barcodes: list[str] = Field(
+        default_factory=list,
+        description="UPC/EAN barcodes with valid check digits, digits only.",
+    )
+    other_identifiers: list[str] = Field(
+        default_factory=list,
+        description="Other codes Discogs lists with the barcode: matrix/runout etchings, "
+        "IFPI codes, rights societies.",
+    )
     format: str | None = Field(default=None, description="e.g. 'Vinyl, LP, Album'.")
     country: str | None = None
     discogs_url: str

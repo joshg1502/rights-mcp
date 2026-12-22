@@ -1,0 +1,142 @@
+{
+ "url": "https://api.discogs.com/database/search?page=1&per_page=2&q=Nirvana+Nevermind&type=master",
+ "status": 200,
+ "body": {
+  "pagination": {
+   "page": 1,
+   "pages": 26,
+   "per_page": 2,
+   "items": 52,
+   "urls": {
+    "last": "https://api.discogs.com/database/search?page=26&per_page=2&q=Nirvana+Nevermind&type=master",
+    "next": "https://api.discogs.com/database/search?page=2&per_page=2&q=Nirvana+Nevermind&type=master"
+   }
+  },
+  "results": [
+   {
+    "country": "US",
+    "year": "1991",
+    "format": [
+     "Vinyl",
+     "LP",
+     "Album"
+    ],
+    "label": [
+     "DGC",
+     "Sub Pop",
+     "The David Geffen Company",
+     "Uni Distribution Corp.",
+     "Uni Distribution Corp.",
+     "Sub Pop Records",
+     "The David Geffen Company",
+     "The David Geffen Company",
+     "The End Of Music",
+     "Virgin Songs, Inc.",
+     "MCA Pressing Plant, Gloversville",
+     "The End Of Music",
+     "Virgin Songs, Inc.",
+     "Sound City Studios",
+     "Scream Studios",
+     "Masterdisk",
+     "Masterdisk"
+    ],
+    "type": "master",
+    "genre": [
+     "Rock"
+    ],
+    "style": [
+     "Grunge",
+     "Alternative Rock"
+    ],
+    "id": 13814,
+    "barcode": [
+     "7 2064-24425-1 7",
+     "720642442517",
+     "MASTERDISK DGC-24425-A-GL1",
+     "DGC-24425-B-GL1",
+     "MASTERDISK DGC-24425-A-GL1",
+     "DGC-24425-B-GL1 1-2",
+     "BMI"
+    ],
+    "master_id": 13814,
+    "master_url": "https://api.discogs.com/masters/13814",
+    "uri": "/master/13814-Nirvana-Nevermind",
+    "catno": "DGC-24425",
+    "title": "Nirvana - Nevermind",
+    "thumb": "https://i.discogs.com/TcLhjpdmx3MmaXiqlQZbPOskOdPkxDcfwtS8TIp9tvo/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTMw/MDYtMTQzNjgxNDc2/Mi05NjgxLmpwZWc.jpeg",
+    "cover_image": "https://i.discogs.com/ucACtgPynRe-8CwyBy_Y-bdpRPeu0A3XvCoN-hTgM7Q/rs:fit/g:sm/q:90/h:605/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE4MTMw/MDYtMTQzNjgxNDc2/Mi05NjgxLmpwZWc.jpeg",
+    "resource_url": "https://api.discogs.com/masters/13814",
+    "community": {
+     "want": 603950,
+     "have": 445946
+    },
+    "user_data": {
+     "in_wantlist": false,
+     "in_collection": false
+    }
+   },
+   {
+    "country": "US",
+    "year": "2002",
+    "format": [
+     "CD",
+     "Compilation"
+    ],
+    "label": [
+     "DGC",
+     "Geffen Records",
+     "Geffen Records",
+     "Universal Music & Video Distribution, Corp.",
+     "Universal Music & Video Distribution, Corp.",
+     "Future Media",
+     "Future Media"
+    ],
+    "type": "master",
+    "genre": [
+     "Rock"
+    ],
+    "style": [
+     "Grunge"
+    ],
+    "id": 42476,
+    "barcode": [
+     "606949350727",
+     "6 06949 35072 7",
+     "IFPI LG33",
+     "FM/CA FM 22851 (0694935072/TE001) C01 M04 S01",
+     "IFPI 3V53",
+     "FM/CA FM 22851 (0694935072/TE001) C01 M03 S04",
+     "IFPI 3V42",
+     "FM/CA FM 22851 (0694935072/TE001) C01 M03 S03",
+     "IFPI 3V15",
+     "FM/CA FM 22851 (0694935072/TE001) C01 M02 S07",
+     "IFPI 3V36",
+     "FM/CA FM 22851 (0694935072/TE001) C01 M01 S01",
+     "IFPI 3V04",
+     "FM/CA FM 22851 (0694935072/TE001) C02 M02 S02",
+     "IFPI 3V18",
+     "FM/CA FM 22851 (0694935072/TE001) C01 M02 S04",
+     "IFPI 3V17",
+     "FM/CA FM 22851 (0694935072/TE001) C02 M01 S04",
+     "IFPI 3V22"
+    ],
+    "master_id": 42476,
+    "master_url": "https://api.discogs.com/masters/42476",
+    "uri": "/master/42476-Nirvana-Nirvana",
+    "catno": "0694935072",
+    "title": "Nirvana - Nirvana",
+    "thumb": "https://i.discogs.com/8aBENWXMv5PcGJ_YIQT1PA0ep2e64gjTyrKAM1audJM/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NzYx/NC0xMTQzMDAxNjMy/LmpwZWc.jpeg",
+    "cover_image": "https://i.discogs.com/G9aRdNnZUwH1uehJ6i6w06triCGAQ2U1oIbjjV1Dg0g/rs:fit/g:sm/q:90/h:297/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTY0NzYx/NC0xMTQzMDAxNjMy/LmpwZWc.jpeg",
+    "resource_url": "https://api.discogs.com/masters/42476",
+    "community": {
+     "want": 20602,
+     "have": 93656
+    },
+    "user_data": {
+     "in_wantlist": false,
+     "in_collection": false
+    }
+   }
+  ]
+ }
+}

@@ -1,7 +1,7 @@
-"""Discogs client and tool tests.
+"""Discogs client and tool tests, against responses recorded from the live API (December 2026).
 
-The Discogs fixtures are synthetic (see the note in each file): no token was available
-when they were written. Re-record with scripts/record_fixtures.py --discogs.
+Re-record with:
+    DISCOGS_TOKEN=... uv run python scripts/record_fixtures.py --discogs --no-musicbrainz
 """
 
 from __future__ import annotations
@@ -13,7 +13,7 @@ import pytest
 import respx
 from fastmcp import Client
 
-from rights_mcp.clients.discogs import DiscogsClient, parse_result
+from rights_mcp.clients.discogs import DiscogsClient, parse_result, split_barcodes
 from rights_mcp.config import load_settings
 from rights_mcp.server import mcp
 from tests.conftest import FakeClock
@@ -40,19 +40,43 @@ async def call(args: dict[str, Any]) -> dict[str, Any]:
     return result.structured_content
 
 
-def test_parse_result_handles_sparse_fields() -> None:
+def test_parse_result_on_recorded_releases() -> None:
     items = body_for("discogs", "type=release")["results"]
-    full = parse_result(items[0], "release")
-    assert full.label == "EMI"
-    assert full.catalogue_number == "EMTC 103"
-    assert full.barcodes[0] == "5 099906 400417"
-    assert full.format == "Vinyl, LP, Album, Stereo"
-    assert full.discogs_url == "https://www.discogs.com/release/1191545-Queen-A-Night-At-The-Opera"
-    sparse = parse_result(items[2], "release")
+    reissue = parse_result(items[0], "release")
+    assert reissue.label == "Hollywood Records"
+    assert reissue.catalogue_number == "D000262001"
+    # Discogs lists the barcode twice (UPC-A and EAN-13 spellings): it comes back once.
+    assert reissue.barcodes == ["050087128760"]
+    assert reissue.format == "Vinyl, LP, Album, Reissue, Remastered"
+    assert (
+        reissue.discogs_url == "https://www.discogs.com/release/2170885-Queen-A-Night-At-The-Opera"
+    )
+    original = parse_result(items[1], "release")
+    assert original.year == "1975" and original.label == "EMI"
+    # The 1975 LP has no barcode, only matrix etchings: none of them pose as barcodes.
+    assert original.barcodes == []
+    assert "YAX.5063" in original.other_identifiers
+    assert len(original.labels) == len(set(original.labels))
+
+
+def test_parse_result_handles_sparse_fields() -> None:
+    sparse = parse_result({"id": 9, "title": "Untitled"}, "release")
     assert sparse.year is None and sparse.label is None and sparse.barcodes == []
+    assert sparse.discogs_url == "https://www.discogs.com/release/9"
     minimal = parse_result({"id": 7, "barcode": "123", "uri": "https://x/y"}, "master")
-    assert minimal.type == "master" and minimal.barcodes == ["123"]
+    assert minimal.type == "master" and minimal.barcodes == []
+    assert minimal.other_identifiers == ["123"]
     assert minimal.discogs_url == "https://x/y"
+
+
+def test_split_barcodes() -> None:
+    barcodes, other = split_barcodes(
+        ["7 2064-24425-1 7", "720642442517", "0720642442517", "5099902987124", " BMI ", "BMI",
+         "IFPI LG33", "4006381333931"]
+    )  # fmt: skip
+    # Same UPC three ways counts once; 5099902987124 fails its check digit.
+    assert barcodes == ["720642442517", "4006381333931"]
+    assert other == ["5099902987124", "BMI", "IFPI LG33"]
 
 
 def test_client_needs_token() -> None:
@@ -76,7 +100,8 @@ async def test_search_releases(token: str, discogs_server: FixtureServer) -> Non
     data = await call({"query": "Queen A Night At The Opera", "limit": 3})
     assert data["error"] is None
     assert len(data["results"]) == 3
-    assert data["results"][1]["barcodes"] == ["602527643444"]
+    assert data["results"][0]["barcodes"] == ["050087128760"]
+    assert data["results"][2]["barcodes"] == ["602537327713"]
     assert data["sources"][0]["name"] == "Discogs"
     assert data["sources"][0]["url"].startswith("https://www.discogs.com/search/")
 

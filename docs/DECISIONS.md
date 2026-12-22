@@ -146,11 +146,17 @@ current libraries required something different from what the PRD says.
 
 ## Discogs
 
-- **The Discogs fixtures are synthetic.** No `DISCOGS_TOKEN` was available during the
-  build. `tests/fixtures/discogs/*.json` are hand-written from the documented
-  `/database/search` response shape and carry a `note` saying so. The parser tolerates
-  missing fields. Re-record them with
+- **The Discogs fixtures are recorded from the live API** (December 2026). The first
+  version used hand-written fixtures because no token was available, and they hid a real
+  problem (next point). Re-record them with
   `DISCOGS_TOKEN=... uv run python scripts/record_fixtures.py --discogs --no-musicbrainz`.
-- `discogs_search` returns `label` (the first label) and `labels` (all of them), and
-  `barcodes` as a list, because Discogs returns lists.
+- **Discogs's `barcode` field is not just barcodes.** In search results it holds every
+  identifier printed on a release: the UPC/EAN, but also matrix/runout etchings, IFPI SID
+  codes and rights societies (the 1975 *A Night At The Opera* LP lists 84 such codes and no
+  barcode). `barcodes` therefore keeps only 12- or 13-digit codes with a valid GS1 check
+  digit, as digits, once each (a UPC-A and its EAN-13 spelling count once). Everything else
+  goes into `other_identifiers`, which rights administrators can still use.
+- `discogs_search` returns `label` (the first label) and `labels` (all of them, once each).
+  Discogs mixes labels with studios, publishers and pressing plants in that list and the
+  search API does not say which is which, so they are not filtered further.
 - A 401 from Discogs is reported as `not_configured` with a hint to check the token.

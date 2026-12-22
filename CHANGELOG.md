@@ -4,6 +4,17 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+- `discogs_search` reported every code Discogs lists with a release as a barcode, including
+  matrix/runout etchings, IFPI codes and rights societies. `barcodes` now holds only valid
+  UPC/EAN codes (digits only, once each), and the other codes are in a new
+  `other_identifiers` field. Repeated labels are listed once.
+
+### Changed
+- Discogs test fixtures are now recorded from the live API instead of hand-written.
+
 ## [0.1.1] - 2026-12-22
 
 ### Added

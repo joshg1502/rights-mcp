@@ -1,0 +1,320 @@
+{
+ "url": "https://api.discogs.com/database/search?page=1&per_page=3&q=Queen+A+Night+At+The+Opera&type=release",
+ "status": 200,
+ "body": {
+  "pagination": {
+   "page": 1,
+   "pages": 424,
+   "per_page": 3,
+   "items": 1272,
+   "urls": {
+    "last": "https://api.discogs.com/database/search?page=424&per_page=3&q=Queen+A+Night+At+The+Opera&type=release",
+    "next": "https://api.discogs.com/database/search?page=2&per_page=3&q=Queen+A+Night+At+The+Opera&type=release"
+   }
+  },
+  "results": [
+   {
+    "country": "USA & Canada",
+    "year": "2008",
+    "format": [
+     "Vinyl",
+     "LP",
+     "Album",
+     "Reissue",
+     "Remastered"
+    ],
+    "label": [
+     "Hollywood Records",
+     "Queen on Vinyl Collector's Edition",
+     "Hollywood Records",
+     "Sarm East Studios",
+     "Roundhouse Studios",
+     "Olympic Studios",
+     "Rockfield Studios",
+     "Scorpio Studios",
+     "Lansdowne Studios",
+     "Sarm East Studios",
+     "Hollywood Records",
+     "B. Feldman",
+     "Trident Music",
+     "Hollywood Records, Inc.",
+     "Hollywood Records, Inc.",
+     "United Record Pressing"
+    ],
+    "type": "release",
+    "genre": [
+     "Rock"
+    ],
+    "style": [
+     "Hard Rock",
+     "Pop Rock",
+     "Classic Rock"
+    ],
+    "id": 2170885,
+    "barcode": [
+     "0 50087 12876 0",
+     "0050087128760",
+     "D00026200-1 A RE A NIGHT ⓤ",
+     "D000262-0̷01B RE-1 B ⓤ *"
+    ],
+    "master_id": 5863,
+    "master_url": "https://api.discogs.com/masters/5863",
+    "uri": "/release/2170885-Queen-A-Night-At-The-Opera",
+    "catno": "D000262001",
+    "title": "Queen - A Night At The Opera",
+    "thumb": "https://i.discogs.com/noLRINidW_6v-iSEKCJLs9JdtvD3HBnvC5JGqVufTrE/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzA4/ODUtMTQxNzYzMTIw/MC0xNzg2LmpwZWc.jpeg",
+    "cover_image": "https://i.discogs.com/vzcIT3z-LQJDvV7ypdky0vL_wPXnxjPhAjgfzmrhRRY/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIxNzA4/ODUtMTQxNzYzMTIw/MC0xNzg2LmpwZWc.jpeg",
+    "resource_url": "https://api.discogs.com/releases/2170885",
+    "community": {
+     "want": 1922,
+     "have": 15841
+    },
+    "format_quantity": 1,
+    "formats": [
+     {
+      "name": "Vinyl",
+      "qty": "1",
+      "text": "Gatefold, 180 Gram",
+      "descriptions": [
+       "LP",
+       "Album",
+       "Reissue",
+       "Remastered"
+      ]
+     }
+    ],
+    "user_data": {
+     "in_wantlist": false,
+     "in_collection": false
+    }
+   },
+   {
+    "country": "UK",
+    "year": "1975",
+    "format": [
+     "Vinyl",
+     "LP",
+     "Album",
+     "Stereo"
+    ],
+    "label": [
+     "EMI",
+     "EMI",
+     "Queen",
+     "EMI Records Ltd.",
+     "Sarm East Studios",
+     "Roundhouse Studios",
+     "Olympic Studios",
+     "Rockfield Studios",
+     "Scorpio Studios",
+     "Lansdowne Studios",
+     "Sarm East Studios",
+     "B. Feldman",
+     "Trident Music",
+     "Garrod & Lofthouse Ltd.",
+     "Garrod & Lofthouse Ltd.",
+     "EMI Records"
+    ],
+    "type": "release",
+    "genre": [
+     "Rock"
+    ],
+    "style": [
+     "Hard Rock",
+     "Pop Rock",
+     "Art Rock",
+     "Glam",
+     "Prog Rock",
+     "Classic Rock"
+    ],
+    "id": 612780,
+    "barcode": [
+     "YAX.5063",
+     "YAX.5064",
+     "★",
+     "EMTC 103 (I)",
+     "YAX 5063-2 L T 3 BLAIR'S",
+     "YAX 5064-2  P 1 BLAIR'S",
+     "YAX 5063-2 TG BLAIR'S",
+     "YAX 5064-2 GTM 2 BLAIR'S ",
+     "YAX 5063-2 RMH 3 BLAIR'S",
+     "YAX 5064-3 RHP 1 BLAIR'S",
+     "YAX 5063-2 HH BLAIR'S",
+     "YAX 5064-2 OR BLAIR'S",
+     "YAX 5063-2 GDG BLAIR'S",
+     "YAX 5064-2 RAM BLAIR'S",
+     "YAX 5063-3 BLAIR'S",
+     "YAX 5064-3 BLAIR'S",
+     "YAX 5063-4 BLAIR'S ",
+     "YAX 5064-4 BLAIR'S",
+     "YAX 5063-2 LD BLAIR'S",
+     "YAX 5064-2 HO 4 BLAIR'S",
+     "YAX 5063-2 GHM 3 BLAIR'S ",
+     "YAX 5064-3 GOH 1 BLAIR'S",
+     "YAX 5063-2 GGP 4 BLAIR'S",
+     "YAX 6063 2 GH 3 BLAIR'S",
+     "YAX 5063-2 GL 4 BLAIR'S",
+     "YAX 5064-2 RM 4 BLAIR'S",
+     "YAX 5063-3 ROP 2 BLAIR'S",
+     "YAX 5064-3 GPP 1 BLAIR'S",
+     "YAX 5063-2 ARG BLAIR'S",
+     "YAX 5064-3 APP BLAIR'S",
+     "YAX 5063-2 HP BLAIR'S",
+     "YAX 5064-2 GTT 5 BLAIR'S",
+     "YAX 5063-2 RAD 5 BLAIR'S",
+     "YAX 5064-2 RPG 5 BLAIR'S",
+     "YAX 5063-2 GLG BLAIR'S ",
+     "YAX 5064-3 1 RDM BLAIR'S ",
+     "YAX 5063-4 MLR  3 BLAIR'S",
+     "YAX 5064-4 PD  2 BLAIR'S",
+     "YAX 5063-2 GAP 1 BLAIR'S",
+     "YAX 5064-2 GPR 5 BLAIR'S",
+     "YAX 5063-2 ATG 3 BLAIRS",
+     "YAX 5064-3 MRO 2 BLAIR'S",
+     "YAX 5063-2 3 LR BLAIR'S",
+     "YAX 5064-2 RRG 4 BLAIR'S",
+     "YAX 5063-2 ATA 2 1 BLAIR'S",
+     "YAX 5064-3 MOD 2 BLAIR'S",
+     "YAX 5063-2 GPD 4 BLAIR'S",
+     "YAX 5064-3 RTR 3 BLAIR'S",
+     "YAX 5063-4 MHT 3 BLAIR'S",
+     "YAX 5064-4 MO 3 BLAIR'S",
+     "YAX 5063-2 OD 3 BLAIR'S",
+     "YAX 5064-2 GDD 5 BLAIR'S",
+     "YAX 5063-2 RAT 5 BLAIR'S",
+     "YAX 5064-2 ROH 4 BLAIR'S",
+     "YAX 5063-2 RDA 4 BLAIR'S",
+     "YAX 5064-2 RRG 4 BLAIR'S",
+     "YAX 5063-2 GR 1 BLAIR'S",
+     "YAX 5064-2 GM 1 BLAIR'S",
+     "YAX 5063-2 G P P 4 BLAIR'S",
+     "YAX 5064-2 A D R BLAIR'S ",
+     "YAX 5063-2 RTA BLAIR’S ",
+     "YAX 5064-3 APO BLAIR’S",
+     "YAX 5063-2 O H 3 BLAIRS",
+     "YAX 5064-2 GPO BLAIRS",
+     "YAX 5063-2 AAG 3 BLAIR’S",
+     "YAX 5063-3 MRA 5 BLAIR'S",
+     "YAX 5063-2 GOG BLAIR'S",
+     "YAX 5064-3 GTO BLAIR'S",
+     "YAX 5063-2 RML 4 BLAIR'S",
+     "YAX 5064-3 RLP 3 BLAIR'S",
+     "YAX 5063-2 PD BLAIR'S",
+     "YAX 5064-2 RDL 4 BLAIR'S",
+     "YAX 5063-2 APA 4 BLAIR'S",
+     "YAX 5064-3 MMA 4 BLAIR'S",
+     "YAX 5063-2 5 RTM BLAIR'S ",
+     "YAX 5064-3 3 RTT BLAIR'S ",
+     "YAX 5064-3 3 AOG BLAIR'S",
+     "YAX 5063-2 3 RHG BLAIR'S",
+     "YAX 5063-2 1 TPX BLAIR'S",
+     "YAX 5064-2 5 HT BLAIR'S",
+     "YAX 5063-2 BLAIR'S 5 RDD",
+     "YAX 5064-3 BLAIR'S 2 AGG",
+     "YAX 5063-3 1 PO BLAIR'S",
+     "YAX 5064-2 5 HT BLAIR'S",
+     "YAX 5063-4 2 P 11 11 2 BLAIR'S",
+     "YAX 5064-4  LT BLAIR'S 4"
+    ],
+    "master_id": 5863,
+    "master_url": "https://api.discogs.com/masters/5863",
+    "uri": "/release/612780-Queen-A-Night-At-The-Opera",
+    "catno": "EMTC 103",
+    "title": "Queen - A Night At The Opera",
+    "thumb": "https://i.discogs.com/Tc5D9XglGkI0MK2WaFKhIvlRDhDHm66y8SVSrAFoBx0/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjc4/MC0xNzc1MzY0Mzk3/LTEyMDIuanBlZw.jpeg",
+    "cover_image": "https://i.discogs.com/8BU4sZ7XB6g6xddrT7cNBnpEFTAWtDx7l-qKUqphQ_I/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYxMjc4/MC0xNzc1MzY0Mzk3/LTEyMDIuanBlZw.jpeg",
+    "resource_url": "https://api.discogs.com/releases/612780",
+    "community": {
+     "want": 11839,
+     "have": 30292
+    },
+    "format_quantity": 1,
+    "formats": [
+     {
+      "name": "Vinyl",
+      "qty": "1",
+      "text": "Embossed Gatefold, Blair's/Blair's Cut",
+      "descriptions": [
+       "LP",
+       "Album",
+       "Stereo"
+      ]
+     }
+    ],
+    "user_data": {
+     "in_wantlist": false,
+     "in_collection": false
+    }
+   },
+   {
+    "country": "Europe",
+    "year": "2013",
+    "format": [
+     "Blu-ray",
+     "Blu-ray Audio",
+     "Album",
+     "Reissue",
+     "Remastered",
+     "Multichannel"
+    ],
+    "label": [
+     "Island Records",
+     "High Fidelity Pure Audio",
+     "Queen Productions Ltd.",
+     "Queen Productions Ltd.",
+     "Universal International Music B.V.",
+     "QOL",
+     "Queen Music Ltd.",
+     "EMI Music"
+    ],
+    "type": "release",
+    "genre": [
+     "Rock"
+    ],
+    "style": [
+     "Hard Rock",
+     "Prog Rock"
+    ],
+    "id": 5588236,
+    "barcode": [
+     "6 02537 32771 3",
+     "602537327713",
+     "QOL BD - QUEEN - A NIGHT AT THE OPERA 00668BA00035",
+     "IFPI LZ09",
+     "IFPI LY25",
+     "IFPI LY04"
+    ],
+    "master_id": 5863,
+    "master_url": "https://api.discogs.com/masters/5863",
+    "uri": "/release/5588236-Queen-A-Night-At-The-Opera",
+    "catno": "00602537327713",
+    "title": "Queen - A Night At The Opera",
+    "thumb": "https://i.discogs.com/b5hGcMLjgPVAQMW-jbe_fEcbJ90L1-9tJeS4iyuQ34c/rs:fit/g:sm/q:40/h:150/w:150/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODgy/MzYtMTM5NzM2MTI1/NC01ODE2LmpwZWc.jpeg",
+    "cover_image": "https://i.discogs.com/-Kdxl1FuO3FlJpoJxLULSCaFmYLRifn9Itif6GnQCw8/rs:fit/g:sm/q:90/h:751/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU1ODgy/MzYtMTM5NzM2MTI1/NC01ODE2LmpwZWc.jpeg",
+    "resource_url": "https://api.discogs.com/releases/5588236",
+    "community": {
+     "want": 683,
+     "have": 719
+    },
+    "format_quantity": 1,
+    "formats": [
+     {
+      "name": "Blu-ray",
+      "qty": "1",
+      "descriptions": [
+       "Blu-ray Audio",
+       "Album",
+       "Reissue",
+       "Remastered",
+       "Multichannel"
+      ]
+     }
+    ],
+    "user_data": {
+     "in_wantlist": false,
+     "in_collection": false
+    }
+   }
+  ]
+ }
+}
