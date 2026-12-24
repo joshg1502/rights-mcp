@@ -48,3 +48,20 @@ def test_registry_server_json_matches_package() -> None:
     assert [p["version"] for p in server["packages"]] == [__version__]
     assert len(server["description"]) <= 100
     assert f"mcp-name: {server['name']}" in (root / "README.md").read_text(encoding="utf-8")
+
+
+def test_claude_plugin_pins_one_released_version() -> None:
+    """plugin/ (the Claude directory plugin) agrees with itself.
+
+    It can only lock a version already on PyPI, so it is updated after each release and may
+    trail __version__.
+    """
+    plugin = EXTENSION.parent / "plugin"
+    manifest = json.loads((plugin / ".claude-plugin" / "plugin.json").read_text(encoding="utf-8"))
+    project = tomllib.loads((plugin / "pyproject.toml").read_text(encoding="utf-8"))["project"]
+    lock = tomllib.loads((plugin / "uv.lock").read_text(encoding="utf-8"))
+    locked = {p["name"]: p["version"] for p in lock["package"]}
+    version = manifest["version"]
+    assert project["version"] == version
+    assert project["dependencies"] == [f"rights-mcp=={version}"]
+    assert locked["rights-mcp"] == version

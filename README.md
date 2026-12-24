@@ -177,7 +177,7 @@ The recorder resumes where it stopped if interrupted; pass `--fresh` to start ov
 
 ### Releasing
 
-Bump `__version__` in `src/rights_mcp/__init__.py`, the `version` in `extension/manifest.json`, and both the `version` and the `rights-mcp==` pin in `extension/pyproject.toml` (a test checks they agree). Add a `CHANGELOG.md` entry, then push a matching `v*` tag. The release workflow publishes to PyPI, builds the Claude Desktop extension (`extension/`, packed with `npx @anthropic-ai/mcpb pack`), and creates the GitHub release with the changelog notes and all files attached. Design choices and deviations from the original spec are in [`docs/DECISIONS.md`](docs/DECISIONS.md).
+Bump `__version__` in `src/rights_mcp/__init__.py`, the `version` in `extension/manifest.json`, and both the `version` and the `rights-mcp==` pin in `extension/pyproject.toml`, and both `version` fields in `server.json` (a test checks they agree). Add a `CHANGELOG.md` entry, then push a matching `v*` tag. Once the release is on PyPI, update the Claude plugin (`plugin/`): set the version in `.claude-plugin/plugin.json` and the `version` and `rights-mcp==` pin in `pyproject.toml`, run `uv lock` in `plugin/`, check with `claude plugin validate plugin`, and push. The Claude directory picks up the push. The release workflow publishes to PyPI, builds the Claude Desktop extension (`extension/`, packed with `npx @anthropic-ai/mcpb pack`), publishes to the MCP Registry, and creates the GitHub release with the changelog notes and all files attached. Design choices and deviations from the original spec are in [`docs/DECISIONS.md`](docs/DECISIONS.md).
 
 ## Licence
 
