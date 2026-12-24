@@ -65,3 +65,10 @@ def test_claude_plugin_pins_one_released_version() -> None:
     assert project["version"] == version
     assert project["dependencies"] == [f"rights-mcp=={version}"]
     assert locked["rights-mcp"] == version
+
+
+def test_license_files_are_not_empty() -> None:
+    """Directories such as Glama refuse a project whose LICENSE is empty."""
+    root = EXTENSION.parent
+    for path in (root / "LICENSE", root / "plugin" / "LICENSE"):
+        assert "MIT License" in path.read_text(encoding="utf-8"), path
