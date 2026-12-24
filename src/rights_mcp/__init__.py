@@ -1,3 +1,3 @@
 """rights-mcp: a music metadata and rights MCP server."""
 
-__version__ = "0.1.3"
+__version__ = "0.1.4"
