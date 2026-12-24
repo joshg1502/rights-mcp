@@ -4,6 +4,15 @@ All notable changes to this project are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.3] - 2026-12-24
+
+### Added
+- Listed in the official MCP Registry as `io.github.joshg1502/rights-mcp` (`server.json`).
+  Each release now publishes to the registry automatically.
+
+### Fixed
+- The demo GIF in the README now shows on PyPI (it was linked by a relative path).
+
 ## [0.1.2] - 2026-12-22
 
 ### Fixed

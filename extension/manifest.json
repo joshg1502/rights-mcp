@@ -2,7 +2,7 @@
   "manifest_version": "0.4",
   "name": "rights-mcp",
   "display_name": "rights-mcp: music catalogue checks",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Check ISRCs, ISWCs, barcodes and writer splits against MusicBrainz and Discogs instead of guessing.",
   "long_description": "rights-mcp lets Claude check music catalogue data. It validates ISRC, ISWC, UPC/EAN, IPI and MusicBrainz IDs offline, looks recordings and works up in MusicBrainz, checks split sheets add up, and reconciles a whole catalogue CSV, writing a report next to it without changing your file. Every database answer links to its source record. It only reads data: it never writes to MusicBrainz or Discogs, and it sends at most one request a second to each.",
   "author": {

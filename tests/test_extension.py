@@ -38,3 +38,13 @@ async def test_manifest_lists_every_tool() -> None:
     async with Client(mcp) as client:
         tools = {tool.name for tool in await client.list_tools()}
     assert {tool["name"] for tool in load_manifest()["tools"]} == tools
+
+
+def test_registry_server_json_matches_package() -> None:
+    """server.json (the MCP Registry entry) names this version and is verifiable on PyPI."""
+    root = EXTENSION.parent
+    server = json.loads((root / "server.json").read_text(encoding="utf-8"))
+    assert server["version"] == __version__
+    assert [p["version"] for p in server["packages"]] == [__version__]
+    assert len(server["description"]) <= 100
+    assert f"mcp-name: {server['name']}" in (root / "README.md").read_text(encoding="utf-8")
