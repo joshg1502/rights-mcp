@@ -1,7 +1,7 @@
 {
   "name": "rights-mcp",
   "displayName": "rights-mcp: music catalogue checks",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Check ISRCs, ISWCs, barcodes and writer splits against MusicBrainz and Discogs instead of guessing.",
   "author": {
     "name": "Joshua Grant",
