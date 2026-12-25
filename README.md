@@ -2,6 +2,8 @@
 
 <!-- mcp-name: io.github.joshg1502/rights-mcp -->
 
+[![rights-mcp MCP server](https://glama.ai/mcp/servers/joshg1502/rights-mcp/badges/score.svg)](https://glama.ai/mcp/servers/joshg1502/rights-mcp)
+
 An MCP server that lets Claude and other AI assistants check music catalogue data (ISRCs, ISWCs, barcodes, writer splits) against MusicBrainz and Discogs instead of guessing.
 
 ![Demo: rights-mcp validating identifiers and reconciling a catalogue](https://raw.githubusercontent.com/joshg1502/rights-mcp/main/docs/demo.gif)
@@ -151,6 +153,10 @@ All settings are optional environment variables.
 - **Suggested fills are suggestions.** Check any ISWC or ISRC rights-mcp suggests against your collecting society or publisher before using it.
 - rights-mcp only reads data. It never writes to MusicBrainz or Discogs, and it does not contact PRS, ASCAP, CISAC or other society portals.
 - IPI numbers are checked for format (9 to 11 digits) only; their check digits are not verified in this version.
+
+## Directory listings
+
+rights-mcp is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.joshg1502/rights-mcp) and on [Glama](https://glama.ai/mcp/servers/joshg1502/rights-mcp), where you can browse its tools and quality score before installing.
 
 ## Development
 
